@@ -10,7 +10,7 @@
 
 <br/><br/>
 
-[**🌐 Official Landing Page (صفحة التحميل الرسمية)**](https://mohamedredaaa.github.io/mo-alarm/) • [**⬇️ Download Android APK (`v1.4.3` — `app-release.apk`)**](https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.3/app-release.apk) • [**🍎 Download iPhone IPA (`v1.4.3` — `MoAlarm-iOS-v1.4.3.ipa`)**](https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.3/MoAlarm-iOS-v1.4.3.ipa) • [**📦 View All GitHub Releases**](https://github.com/Mohamedredaaa/mo-alarm/releases/tag/v1.4.3)
+[**🌐 Official Landing Page (صفحة التحميل الرسمية)**](https://mohamedredaaa.github.io/mo-alarm/) • [**⬇️ Download Android APK (`v1.4.4` — `app-release.apk`)**](https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.4/app-release.apk) • [**🍎 Download iPhone IPA (`v1.4.4` — `MoAlarm-iOS-v1.4.4.ipa`)**](https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.4/MoAlarm-iOS-v1.4.4.ipa) • [**📦 View All GitHub Releases**](https://github.com/Mohamedredaaa/mo-alarm/releases/tag/v1.4.4)
 
 <br/>
 
@@ -78,12 +78,20 @@ Mo Alarm is crafted around an **OLED-first Sanctuary Obsidian & Champagne Gold**
   - **University of Islamic Sciences, Karachi** (جامعة العلوم الإسلامية بكراتشي)
   - Standard (**Shafi'i / Maliki / Hanbali**) and **Hanafi** Asr ratios, **Middle of Night / One-Seventh / Angle-Based** high-latitude rules, per-prayer offsets (`-30` to `+30` min), and Hijri adjustment (`-2` to `+2` days).
 
-### 2. Un-Bypassable Fajr & Tahajjud Wake-Up System • منظومة الاستيقاظ غير القابلة للتجاوز
-- **Strict Wake-Up Challenge Enforcement:** When `Wake-Up Alarm` rings, direct `"Stop Sound"`, `"Mark Prayed"`, notification swipe-dismissal, in-app banner stop, hardware volume keys, and Back gestures are all locked out—both the notification `"Solve Challenge • حل التحدي"` action and the in-app ringing banner route exclusively to `WakeUpAlarmActivity`.
-- **4 Dismissal Challenges:** Configurable **Math Equations (`معادلات حسابية`)**, **Phone Shake (`هزّ الهاتف`)**, **Dhikr Verification (`تحدي الذكر`)**, or **Slide to Wake (`سحب للاستيقاظ`)**.
+### 2. Full-Screen Adhan for All 5 Prayers & Un-Bypassable Wake-Up System • شاشة الأذان الكاملة ومنظومة الاستيقاظ
+- **Full-Screen Adhan Across All 5 Obligatory Prayers (Default `Slide to Dismiss • سحب لإيقاف الأذان`):** Every obligatory prayer (**Fajr, Dhuhr, Asr, Maghrib, and Isha**) wakes the screen with a serene, high-visibility full-screen sanctuary display and a smooth RTL/LTR **`Slide to Dismiss`** pill by default (`WakeUpChallengeType.SLIDE`), plus one-tap **`Mute Sound Only • كتم الصوت فقط`** and **`Snooze • غفوة`** without cluttering notifications.
+- **Strict Wake-Up Challenge Enforcement:** When a challenge (`Math`, `Shake`, `Dhikr`, or `Slide`) is active, notification swipe-dismissal, in-app banner stop, hardware volume keys, and Back gestures are locked out until completed—both the notification action and the in-app ringing banner route directly to `WakeUpAlarmActivity`.
+- **4 Dismissal Challenges:** Configurable **Slide to Dismiss (`سحب لإيقاف المنبّه` — Default)**, **Math Equations (`معادلات حسابية`)**, **Phone Shake (`هزّ الهاتف`)**, or **Dhikr Verification (`تحدي الذكر`)**.
 - **Sunrise-Guarded Smart Snooze (`حارس الشروق`):** `"Snooze 5m • غفوة ٥ د"` is offered only when `SmartSnoozePolicy` confirms enough time remains before Sunrise and within the snooze cap (`maxSnoozes = 2`).
 - **Post-Dismissal Fajr Awake Check (`تأكيد الاستيقاظ بعد الفجر`):** Optional follow-up verification check 5 minutes after solving the Fajr wake-up challenge (automatically skipped for advance `preremind_*` alerts and cancelled once Fajr is marked prayed).
-- **Pre-Prayer Reminders & Gentle Rising Volume:** Optional `5–60` minute advance alerts before prayer, smooth volume ramp, and automatic audio silencing only during active incoming phone/VoIP calls.
+- **Pre-Prayer Reminders, Per-Prayer Volume & Gentle Rising Volume:** Optional `5–60` minute advance alerts before prayer, customizable per-prayer alarm volume (`10%–100%`) and gradual volume fade-in, plus automatic audio silencing only during active incoming phone/VoIP calls.
+
+### 2B. 1-Tap Daily Regular Alarms & Smart Prayer-Conflict Guard • المنبّهات اليومية وحارس تعارض الصلاة
+- **1-Tap Everyday Presets (`قوالب المنبّه اليومي`):** Schedule routine daily alarms in a single tap (**Work Morning `7:30 AM`**, **Post-Dhuhr Power Nap `+20m`**, **Post-Asr Medicine/Reminder `+15m`**, **Night Review `9:00 PM`**).
+- **Smart Prayer-Conflict Guard (`حارس تعارض الصلاة`):** Automatically detects if any custom alarm time overlaps within `5` minutes before through `25` minutes after obligatory prayer Adhan/Iqamah times and suggests the closest safe prayer-relative offset so your daily schedule never clashes with Salah.
+
+### 2C. Smart Scenic `1080×1350` Share Cards • بطاقات المشاركة الطبيعية الذكية
+- **8 Scenic Presets + Custom Photo Auto-Layout:** Generate and share `1080×1350` (`4:5`) emoji-free, footer-free PNG cards via `FileProvider` across **8 built-in nature & mosque backdrops** (Milky Way Peaks, Dawn Forest, Sunset Sea, Mosque Dusk, Sahara Dunes, Calm Horizon, Moonlit Lake, Green Aurora) or pick any custom gallery photo — an on-device **Bitmap Composition Analyzer** automatically places the Ayah/Hadith in the quietest sky/side/split zone and selects dark or light ink + scrim harmony so focal subjects stay clear (also showcased on the [Official Landing Page](https://mohamedredaaa.github.io/mo-alarm/#share-cards)).
 
 ### 3. Categorized Interactive Adhkar & Persistent Digital Tasbih • الأذكار التفاعلية والسبحة الإلكترونية
 - **121 Complete Authentic Adhkar Across 6 Categories (Top of `الأذكار` Tab — Sourced from [IslamBook Azkar](https://www.islambook.com/azkar)):**
@@ -106,7 +114,7 @@ Mo Alarm is crafted around an **OLED-first Sanctuary Obsidian & Champagne Gold**
 - **Sanctuary Qibla Compass:** Real-time sensor-fused Qibla bearing (`°` from True North), turn-direction delta, alignment haptics, and great-circle distance (`km`) to Makkah.
 
 ### 6. Home Screen & Lock Screen Widgets • ويدجت الشاشة الرئيسية وشاشة القفل
-- **2×1 Transparent 2×3 Prayer Grid Widget & Live `Chronometer` Countdown Widget** for the Android Home Screen.
+- **2×1 Transparent 2×3 Prayer Grid Widget & Multi-Phase Live `Chronometer` Countdown Widget:** Seamlessly transitions across three live countdown phases around every prayer (**1. Before Adhan → Next Prayer Adhan**, **2. After Adhan → Iqamah Countdown (`الإقامة بعد ...`)**, and **3. After Iqamah → Prayer Window / Congregation End (`انتهاء الصلاة بعد ...`)**, including Friday Jumu'ah window awareness) with exact `+1s` boundary rollovers across the Home Screen Widget, Dashboard Hero Card, Lock Screen Notification, and iOS WidgetKit / Dynamic Island Live Activity.
 - **Zero-Overhead Lock Screen Notification Card** without any invasive background services.
 - **Non-Destructive Transparent Lock Screen Table (`الجدول الشفاف فوق شاشة القفل`):** Composites the 2×3 prayer schedule onto your **existing** Lock Screen wallpaper—or onto a custom photo you pick from Gallery—without replacing your background with a predefined image, updating the highlighted prayer automatically at every prayer transition and restoring your original wallpaper cleanly when disabled.
 
@@ -122,16 +130,16 @@ You can share and install the release APK directly on any Android phone (**Andro
 ### Step 1: Install the APK • تثبيت ملف التطبيق
 1. **Download directly from the Official Landing Page or GitHub Releases:**
    - [**🌐 Official Landing Page (`mohamedredaaa.github.io/mo-alarm`)**](https://mohamedredaaa.github.io/mo-alarm/)
-   - [**⬇️ Direct Download: `app-release.apk` (`v1.4.3`)**](https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.3/app-release.apk)
-   - Or from the [Releases page](https://github.com/Mohamedredaaa/mo-alarm/releases/tag/v1.4.3) (or locally at `app/build/outputs/apk/release/app-release.apk` when building from source).
+   - [**⬇️ Direct Download: `app-release.apk` (`v1.4.4`)**](https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.4/app-release.apk)
+   - Or from the [Releases page](https://github.com/Mohamedredaaa/mo-alarm/releases/tag/v1.4.4) (or locally at `app/build/outputs/apk/release/app-release.apk` when building from source).
 2. Open `app-release.apk` on your phone to install.
 3. If prompted by Android, allow **"Install unknown apps"** (`تثبيت التطبيقات غير المعروفة`) for your browser or file manager.
 
 ### Step 1B: Install on iPhone (iOS 17+ — Free `.ipa` via Sideloadly / AltStore / SideStore) • التثبيت على الأيفون مجاناً
-1. **Download the iOS `.ipa` package (`MoAlarm-iOS-v1.4.3.ipa`):**
-   - [**🍎 Direct Download: `MoAlarm-iOS-v1.4.3.ipa`**](https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.3/MoAlarm-iOS-v1.4.3.ipa) (compiled automatically by [`.github/workflows/ios-build.yml`](.github/workflows/ios-build.yml)).
+1. **Download the iOS `.ipa` package (`MoAlarm-iOS-v1.4.4.ipa`):**
+   - [**🍎 Direct Download: `MoAlarm-iOS-v1.4.4.ipa`**](https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.4/MoAlarm-iOS-v1.4.4.ipa) (compiled automatically by [`.github/workflows/ios-build.yml`](.github/workflows/ios-build.yml)).
 2. **Sideload for Free using your Apple ID:**
-   - Open [**Sideloadly**](https://sideloadly.io) (Windows / macOS) or [**AltStore / SideStore**](https://altstore.io), connect your iPhone, and drag `MoAlarm-iOS-v1.4.3.ipa` into the window using your free Apple ID.
+   - Open [**Sideloadly**](https://sideloadly.io) (Windows / macOS) or [**AltStore / SideStore**](https://altstore.io), connect your iPhone, and drag `MoAlarm-iOS-v1.4.4.ipa` into the window using your free Apple ID.
 3. **Trust on iPhone:**
    - On your iPhone, open `Settings → General → VPN & Device Management` (`الإعدادات ← عام ← VPN وإدارة الجهاز`), tap **Trust** (`الوثوق`) on your Apple ID certificate, and enable `Developer Mode` (`وضع المطور`) on iOS 17+.
 
@@ -232,7 +240,7 @@ flowchart TD
     DI -. injects .-> PREFS
 ```
 
-- **Strict Modular File Budget:** Every Kotlin source file is decomposed and maintained strictly under **350 lines** (`PrayerDashboardComponents.kt`, `AdhkarComponents.kt`, `AdhkarCatalog.kt`, `AlarmNotificationActionsPolicy.kt`, `DndController.kt`).
+- **Strict Modular File Budget & Automated CI:** Every Kotlin, Swift, and helper Python source file is decomposed and maintained strictly under **350 lines** (`verify_ios_project.py --all`), continuously gated on pull requests and pushes by [`.github/workflows/android-build.yml`](.github/workflows/android-build.yml) and [`ios/ci/ios-build.yml`](ios/ci/ios-build.yml).
 - **UI Layer:** 100% Jetpack Compose with Material 3, bilingual RTL/LTR (`العربية` & `English`), 120Hz high-refresh window support, and custom Sanctuary Obsidian & Champagne Gold theme ([`ui/theme/`](app/src/main/java/com/moalarm/ui/theme)).
 - **Dependency Injection:** **Dagger Hilt 2.52** (`@HiltAndroidApp`, `@HiltViewModel`, `@AndroidEntryPoint`) across activities, services, and broadcast receivers ([`di/AppModule.kt`](app/src/main/java/com/moalarm/di/AppModule.kt)).
 - **Persistence:** Jetpack DataStore paired with Direct-Boot-aware `SharedPreferences` ([`LocalPrefs.kt`](app/src/main/java/com/moalarm/data/prefs/LocalPrefs.kt)) so alarms, DND state, Lock Screen wallpaper metadata, and Adhkar/Tasbih counters work seamlessly across reboots and `LOCKED_BOOT_COMPLETED` (see [`ADR-0001`](docs/adr/0001-hybrid-preferences-direct-boot.md)).

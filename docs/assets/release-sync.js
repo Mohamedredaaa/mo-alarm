@@ -1,4 +1,4 @@
-(function initReleaseSync() {
+﻿(function initReleaseSync() {
   'use strict';
 
   const RELEASE_CACHE_KEY = 'mo_alarm_release_cache_v3';
@@ -8,8 +8,8 @@
   const DEFAULT_APK_URL = 'https://github.com/Mohamedredaaa/mo-alarm/releases/latest/download/app-release.apk';
   const DEFAULT_IPA_URL = 'https://github.com/Mohamedredaaa/mo-alarm/releases/latest/download/MoAlarm-iOS.ipa';
   const DEFAULT_RELEASE_URL = 'https://github.com/Mohamedredaaa/mo-alarm/releases/latest';
-  const DEFAULT_TAG = 'v1.4.2';
-  const DEFAULT_APK_SIZE_MB = '17.0 MB';
+  const DEFAULT_TAG = 'v1.4.4';
+  const DEFAULT_APK_SIZE_MB = '17.7 MB';
   const DEFAULT_IPA_SIZE_MB = '24.8 MB';
   const BYTES_PER_MB = 1048576;
   const POST_DOWNLOAD_REFRESH_MS = 4000;
@@ -96,8 +96,8 @@
       ? 'Free Download ' + tag + ' (Android & iPhone)'
       : 'تحميل الإصدار ' + tag + ' مجاناً (أندرويد وأيفون)');
     setTextById('feat-tag-text', isEn
-      ? 'Release ' + tag + ' • 6 Smart Worship Systems'
-      : 'الإصدار ' + tag + ' • ٦ منظومات ذكية');
+      ? 'Release ' + tag + ' • 8 Smart Worship Systems'
+      : 'الإصدار ' + tag + ' • ٨ منظومات ذكية');
     setTextById('cmp-ver-cell', isEn
       ? '✓ Fully supported in ' + tag
       : '✓ مدعوم بالكامل في الإصدار ' + tag);

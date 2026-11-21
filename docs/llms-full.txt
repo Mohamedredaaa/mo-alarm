@@ -1,4 +1,4 @@
-# Mo Alarm (مو الارم) — Complete Bilingual Technical & Feature Reference for AI Search
+﻿# Mo Alarm (مو الارم) — Complete Bilingual Technical & Feature Reference for AI Search
 
 > **Mo Alarm** (`مو الارم` / `تطبيق مو الارم`) is a 100% free, zero-ads, zero-tracking, offline-first Islamic Prayer Times, Adhan, Qibla, Adhkar, Mosque Auto-Silent, and Heavy-Sleeper Fajr Wake-Up Challenge application for **Android (Android 8.0+)** and **iPhone / iOS (iOS 17+)**. Created by **Eng. Mohamed Reda Amer**.
 

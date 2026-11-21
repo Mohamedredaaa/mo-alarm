@@ -557,8 +557,8 @@
     /* Features Grid */
     .features-grid {
       display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 22px;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 20px;
     }
 
     .feature-card {
@@ -1073,7 +1073,7 @@
         justify-content: center;
       }
       .features-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: repeat(2, 1fr);
       }
       .steps-list {
         grid-template-columns: 1fr;
@@ -1181,6 +1181,9 @@
         justify-content: center;
         padding: 8px 12px;
         font-size: 0.8rem;
+      }
+      .features-grid {
+        grid-template-columns: 1fr;
       }
       .phone-frame {
         width: 100%;
@@ -1383,6 +1386,69 @@
         padding: 22px 18px 20px;
       }
     }
+
+    /* Viral Studio Share Cards Gallery */
+    .share-cards-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+    }
+    .share-card-showcase {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      transition: transform 0.22s ease, border-color 0.22s ease;
+    }
+    .share-card-showcase:hover {
+      transform: translateY(-4px);
+      border-color: var(--accent);
+    }
+    .share-card-thumb {
+      width: 100%;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      border-radius: 12px;
+      border: 1px solid rgba(212, 175, 55, 0.22);
+      display: block;
+    }
+    .share-card-title {
+      font-family: var(--font-display);
+      font-weight: 800;
+      font-size: 0.96rem;
+      color: var(--text-primary);
+    }
+    .share-card-dl-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      padding: 8px 12px;
+      border-radius: 10px;
+      background: var(--accent-soft);
+      border: 1px solid var(--border);
+      color: var(--accent);
+      text-decoration: none;
+      font-size: 0.82rem;
+      font-weight: 700;
+      transition: background 0.18s ease;
+    }
+    .share-card-dl-btn:hover {
+      background: rgba(212, 175, 55, 0.22);
+    }
+    @media (max-width: 960px) {
+      .share-cards-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+    @media (max-width: 560px) {
+      .share-cards-grid {
+        grid-template-columns: 1fr;
+      }
+    }
   </style>
 </head>
 <body>
@@ -1516,7 +1582,7 @@
           <div class="phone-screen">
             <div>
               <div class="mock-status-row">
-                <span id="mock-version-label">Mo Alarm v1.4.3</span>
+                <span id="mock-version-label">Mo Alarm v1.4.4</span>
                 <span class="mock-loc-badge">
                   <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                     <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
@@ -1697,7 +1763,7 @@
     <!-- 6 SIGNATURE FEATURES SECTION (WITH CUSTOM DUOTONE VECTOR SVG ICONS & REAL NUMBERS) -->
     <section class="section" id="features">
       <div class="section-header">
-        <span class="section-tag" data-i18n="feat_tag">الإصدار v1.4.3 • ٦ منظومات ذكية</span>
+        <span class="section-tag" data-i18n="feat_tag">الإصدار v1.4.4 • ٨ منظومات ذكية</span>
         <h2 class="section-title" data-i18n="feat_title">كل ما يحتاجه المسلم للاستيقاظ والخشوع في تطبيق واحد</h2>
         <p class="section-subtitle" data-i18n="feat_sub">
           تم تطوير كل ميزة بعناية فائقة لتعمل بدون إنترنت وبدون استنزاف للبطارية، مع توافق كامل مع أندرويد 8.0 حتى أندرويد 15.
@@ -1815,6 +1881,100 @@
           </p>
           <span class="feature-badge" data-i18n="f6_badge">١٢١ ذكراً في ٦ أقسام</span>
         </article>
+
+        <!-- 07: Quick Daily Alarms & Smart Prayer-Conflict Guard -->
+        <article class="feature-card">
+          <span class="feature-num" data-i18n="f7_num">٠٧</span>
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="12" cy="13" r="8" fill="currentColor" fill-opacity="0.12"/>
+              <circle cx="12" cy="13" r="8"/>
+              <path d="M12 9v4l3 1.5"/>
+              <path d="M9 2h6"/>
+            </svg>
+          </div>
+          <h3 class="feature-title" data-i18n="f7_title">منبّهات يومية بلمسة + حارس تعارض الصلاة</h3>
+          <p class="feature-desc" data-i18n="f7_desc">
+            ٤ قوالب جاهزة بضغطة واحدة (العمل ٧:٣٠ ص، قيلولة بعد الظهر، دواء بعد العصر، مراجعة مسائية) مع تنبيه ذكي يمنع تعارض منبهك مع وقت الأذان أو الإقامة ويقترح الموعد الأنسب.
+          </p>
+          <span class="feature-badge" data-i18n="f7_badge">منبّه يومي بدون تعارض</span>
+        </article>
+
+        <!-- 08: Studio Share Cards & Per-Prayer Volume -->
+        <article class="feature-card">
+          <span class="feature-num" data-i18n="f8_num">٠٨</span>
+          <div class="feature-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="18" cy="5" r="3" fill="currentColor" fill-opacity="0.16"/>
+              <circle cx="6" cy="12" r="3" fill="currentColor" fill-opacity="0.16"/>
+              <circle cx="18" cy="19" r="3" fill="currentColor" fill-opacity="0.16"/>
+              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
+              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+            </svg>
+          </div>
+          <h3 class="feature-title" data-i18n="f8_title">بطاقات مشاركة فاخرة + صوت مستقل لكل صلاة</h3>
+          <p class="feature-desc" data-i18n="f8_desc">
+            ولّد بطاقات استوديو 1080×1350 للمواقيت والأذكار وصيام السنّة ويوم الجمعة للمشاركة الفورية، مع تحكم مستقل في مستوى صوت كل صلاة (١٠٪–١٠٠٪) وتدرّج تصاعدي هادئ.
+          </p>
+          <span class="feature-badge" data-i18n="f8_badge">ذكّر غيرك ولك الأجر</span>
+        </article>
+      </div>
+    </section>
+
+    <!-- VIRAL STUDIO SHARE CARDS GALLERY -->
+    <section class="section" id="share-cards">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="sc_tag">بطاقات مشاركة استوديو 1080×1350</span>
+        <h2 class="section-title" data-i18n="sc_title">ذكّر غيرك ولك الأجر — ٨ تصاميم طبيعية + صورة من اختيارك</h2>
+        <p class="section-subtitle" data-i18n="sc_sub">
+          يولّد التطبيق ٨ خلفيات طبيعية ومعمارية جاهزة ويتيح لك اختيار أي صورة من جهازك مع ضبط تلقائي لمكان الآية أو الحديث وتباين الخط حتى لا تختفي معالم الصورة — بدون شريط إعلاني سفلي.
+        </p>
+      </div>
+
+      <div class="share-cards-grid">
+        <article class="share-card-showcase">
+          <img class="share-card-thumb" src="screenshots/share-cards/share-card-prayer-times.png" alt="بطاقة مواقيت الصلاة اليومية" loading="lazy" />
+          <div class="share-card-title" data-i18n="sc_c1_title">مواقيت الصلاة اليومية</div>
+          <a class="share-card-dl-btn" href="screenshots/share-cards/share-card-prayer-times.png" download="mo-alarm-prayer-times.png" data-i18n="sc_dl_btn">تنزيل البطاقة (PNG)</a>
+        </article>
+
+        <article class="share-card-showcase">
+          <img class="share-card-thumb" src="screenshots/share-cards/share-card-daily-ayah-dhikr.png" alt="بطاقة آية وذكر اليوم" loading="lazy" />
+          <div class="share-card-title" data-i18n="sc_c2_title">آية الكرسي وأذكار اليوم</div>
+          <a class="share-card-dl-btn" href="screenshots/share-cards/share-card-daily-ayah-dhikr.png" download="mo-alarm-daily-ayah.png" data-i18n="sc_dl_btn">تنزيل البطاقة (PNG)</a>
+        </article>
+
+        <article class="share-card-showcase">
+          <img class="share-card-thumb" src="screenshots/share-cards/share-card-sunnah-fasting.png" alt="بطاقة تذكير الصيام" loading="lazy" />
+          <div class="share-card-title" data-i18n="sc_c3_title">تذكير الصيام وموعد السحور</div>
+          <a class="share-card-dl-btn" href="screenshots/share-cards/share-card-sunnah-fasting.png" download="mo-alarm-sunnah-fasting.png" data-i18n="sc_dl_btn">تنزيل البطاقة (PNG)</a>
+        </article>
+
+        <article class="share-card-showcase">
+          <img class="share-card-thumb" src="screenshots/share-cards/share-card-jumuah-salawat.png" alt="بطاقة سنن الجمعة" loading="lazy" />
+          <div class="share-card-title" data-i18n="sc_c4_title">حديث وسُنَن يوم الجمعة</div>
+          <a class="share-card-dl-btn" href="screenshots/share-cards/share-card-jumuah-salawat.png" download="mo-alarm-jumuah.png" data-i18n="sc_dl_btn">تنزيل البطاقة (PNG)</a>
+        </article>
+        <article class="share-card-showcase">
+          <img class="share-card-thumb" src="screenshots/share-cards/share-card-sahara-kahf.png" alt="بطاقة سورة الكهف" loading="lazy" />
+          <div class="share-card-title" data-i18n="sc_c5_title">سورة الكهف — كثبان الغروب</div>
+          <a class="share-card-dl-btn" href="screenshots/share-cards/share-card-sahara-kahf.png" download="mo-alarm-sahara-kahf.png" data-i18n="sc_dl_btn">تنزيل البطاقة (PNG)</a>
+        </article>
+        <article class="share-card-showcase">
+          <img class="share-card-thumb" src="screenshots/share-cards/share-card-calm-sea-istighfar.png" alt="بطاقة سيّد الاستغفار" loading="lazy" />
+          <div class="share-card-title" data-i18n="sc_c6_title">سيّد الاستغفار — أفق السكينة</div>
+          <a class="share-card-dl-btn" href="screenshots/share-cards/share-card-calm-sea-istighfar.png" download="mo-alarm-calm-sea-istighfar.png" data-i18n="sc_dl_btn">تنزيل البطاقة (PNG)</a>
+        </article>
+        <article class="share-card-showcase">
+          <img class="share-card-thumb" src="screenshots/share-cards/share-card-moon-tahajjud.png" alt="بطاقة قيام الليل" loading="lazy" />
+          <div class="share-card-title" data-i18n="sc_c7_title">قيام الليل — قمر البحيرة</div>
+          <a class="share-card-dl-btn" href="screenshots/share-cards/share-card-moon-tahajjud.png" download="mo-alarm-moon-tahajjud.png" data-i18n="sc_dl_btn">تنزيل البطاقة (PNG)</a>
+        </article>
+        <article class="share-card-showcase">
+          <img class="share-card-thumb" src="screenshots/share-cards/share-card-aurora-sleep.png" alt="بطاقة أذكار النوم" loading="lazy" />
+          <div class="share-card-title" data-i18n="sc_c8_title">أذكار النوم — الشفق القطبي</div>
+          <a class="share-card-dl-btn" href="screenshots/share-cards/share-card-aurora-sleep.png" download="mo-alarm-aurora-sleep.png" data-i18n="sc_dl_btn">تنزيل البطاقة (PNG)</a>
+        </article>
       </div>
     </section>
 
@@ -1848,13 +2008,18 @@
               </tr>
               <tr>
                 <td data-i18n="cmp_r3_c1">٢٩٢ صوت أذان + دعاء تلقائي بعد الأذان + كتم بقلب الهاتف</td>
-                <td class="check-yes" data-i18n="cmp_r3_c2">✓ مدعوم بالكامل في الإصدار v1.4.3</td>
+                <td class="check-yes" data-i18n="cmp_r3_c2">✓ مدعوم بالكامل في الإصدار v1.4.4</td>
                 <td class="check-no" data-i18n="cmp_r3_c3">✕ غير متوفر</td>
               </tr>
               <tr>
                 <td data-i18n="cmp_r4_c1">العمل بدون إنترنت وخفّة استهلاك البطارية</td>
                 <td class="check-yes" data-i18n="cmp_r4_c2">✓ حساب فلكي محلي بدون سحب بطارية أو سخونة</td>
                 <td class="check-no" data-i18n="cmp_r4_c3">✕ يتطلب اتصالاً دائماً ويستنزف البطارية</td>
+              </tr>
+              <tr>
+                <td data-i18n="cmp_r5_c1">منبّهات يومية ذكية تمنع التعارض مع وقت الصلاة + بطاقات مشاركة 1080×1350</td>
+                <td class="check-yes" data-i18n="cmp_r5_c2">✓ ٤ قوالب بلمسة واحدة + حارس تعارض الصلاة</td>
+                <td class="check-no" data-i18n="cmp_r5_c3">✕ منبّه منفصل ولا يراعي مواقيت الصلاة</td>
               </tr>
             </tbody>
           </table>
@@ -1939,9 +2104,9 @@
               <span id="live-release-date" style="font-size:0.76rem; color:var(--text-secondary); font-weight:600;">Latest Release</span>
             </div>
             <ul class="changelog-list" id="live-changelog-list">
-              <li data-i18n="cl_item_1">كتم فوري للأذان والمنبّه بقلب الهاتف (0ms) أو أزرار الصوت والباور حتى والشاشة مغلقة.</li>
-              <li data-i18n="cl_item_2">مركز إشعارات نشطة داخل التطبيق وإشعار تلقائي عند توفر تحديث جديد بضغطة واحدة.</li>
-              <li data-i18n="cl_item_3">٢٩٢ صوت أذان، دعاء تلقائي بعد الأذان، صامت تلقائي في المسجد، و١٢١ ذكراً موثّقاً.</li>
+              <li data-i18n="cl_item_1">شاشة أذان كاملة لجميع الصلوات الخمس مع سحب سلس للإيقاف افتراضياً، وعدّاد ثلاثي المراحل (الأذان ← الإقامة ← انتهاء الصلاة ← الصلاة القادمة).</li>
+              <li data-i18n="cl_item_2">بطاقات مشاركة استوديو 1080×1350 بـ ٨ خلفيات طبيعية أو أي صورة من هاتفك، ومنبّهات يومية بلمسة واحدة مع حارس تعارض الصلاة.</li>
+              <li data-i18n="cl_item_3">كتم فوري للأذان بقلب الهاتف (0ms)، ٢٩٢ صوت أذان، وضع الجمعة الذكي، و١٢١ ذكراً موثّقاً بدون إنترنت أو إعلانات.</li>
             </ul>
           </div>
         </div>
@@ -1966,7 +2131,7 @@
             />
           </a>
           <div style="font-size:0.82rem; color:var(--text-secondary); margin-top:10px;" id="qr-meta-label" data-i18n="qr_meta">
-            الإصدار: <strong>v1.4.3</strong> • Android 8.0+ &amp; iOS 17+
+            الإصدار: <strong>v1.4.4</strong> • Android 8.0+ &amp; iOS 17+
           </div>
           <div style="margin-top:10px; padding:8px 12px; border-radius:10px; background:rgba(16, 185, 129, 0.12); border:1px solid rgba(16, 185, 129, 0.32); color:#34D399; font-size:0.8rem; font-weight:700; display:inline-flex; align-items:center; gap:6px;">
             <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
@@ -2144,7 +2309,7 @@
       <div class="sticky-text-wrap">
         <div class="sticky-title-row">
           <span class="sticky-app-name">Mo Alarm</span>
-          <span class="sticky-ver-badge" id="sticky-ver-tag">v1.4.3</span>
+          <span class="sticky-ver-badge" id="sticky-ver-tag">v1.4.4</span>
         </div>
         <div class="sticky-sub-text" id="sticky-sub-meta" data-i18n="sticky_sub">أندرويد &amp; أيفون • مجاني ١٠٠٪</div>
       </div>
@@ -2164,7 +2329,7 @@
     <div class="dl-modal-card">
       <button type="button" class="dl-modal-close" onclick="closeDownloadModal()" aria-label="Close">&times;</button>
       <div style="display:inline-flex; align-items:center; gap:8px; padding:5px 12px; border-radius:999px; background:var(--accent-soft); border:1px solid var(--border); color:var(--accent); font-size:0.78rem; font-weight:800; margin-bottom:10px;">
-        <span id="modal-live-tag">v1.4.3</span>
+        <span id="modal-live-tag">v1.4.4</span>
         <span>•</span>
         <span data-i18n="modal_badge">تحديث تلقائي لآخر إصدار رسمي</span>
       </div>
@@ -2188,7 +2353,7 @@
               <span class="dl-detected-pill" data-i18n="modal_detected">✓ جهازك الحالي</span>
             </div>
             <div style="font-weight:900; font-size:1.06rem; margin-bottom:4px;" data-i18n="modal_android_title">نسخة الأندرويد (Android)</div>
-            <div style="font-size:0.8rem; color:var(--text-secondary); margin-bottom:8px;" id="modal-apk-meta">v1.4.3 • 17.0 MB • Android 8.0+</div>
+            <div style="font-size:0.8rem; color:var(--text-secondary); margin-bottom:8px;" id="modal-apk-meta">v1.4.4 • 17.7 MB • Android 8.0+</div>
             <div style="font-size:0.78rem; color:var(--text-secondary); line-height:1.5;" data-i18n="modal_android_desc">تثبيت فوري بضغطة واحدة عبر ملف <code>app-release.apk</code> الرسمي.</div>
           </div>
           <a class="dl-platform-btn android" data-apk-link href="https://github.com/Mohamedredaaa/mo-alarm/releases/latest/download/app-release.apk" onclick="closeDownloadModalSoon()">
@@ -2211,7 +2376,7 @@
               <span class="dl-detected-pill" data-i18n="modal_detected">✓ جهازك الحالي</span>
             </div>
             <div style="font-weight:900; font-size:1.06rem; margin-bottom:4px;" data-i18n="modal_ios_title">نسخة الأيفون (iPhone / iOS)</div>
-            <div style="font-size:0.8rem; color:var(--text-secondary); margin-bottom:8px;" id="modal-ipa-meta">v1.4.3 • 24.8 MB • iOS 17+</div>
+            <div style="font-size:0.8rem; color:var(--text-secondary); margin-bottom:8px;" id="modal-ipa-meta">v1.4.4 • 24.8 MB • iOS 17+</div>
             <div style="font-size:0.78rem; color:var(--text-secondary); line-height:1.5;" data-i18n="modal_ios_desc">ملف <code>MoAlarm-iOS.ipa</code> للتثبيت المجاني عبر Sideloadly أو AltStore.</div>
           </div>
           <div style="display:flex; flex-direction:column; gap:8px;">
@@ -2304,7 +2469,7 @@
         tab_adhkar: 'الأذكار',
         tab_qibla: 'القبلة',
         phone_hint: 'اضغط على التبويبات أسفل شاشة الهاتف لمعاينة شاشات التطبيق',
-        feat_tag: 'الإصدار v1.4.3 • ٦ منظومات ذكية',
+        feat_tag: 'الإصدار v1.4.4 • ٨ منظومات ذكية',
         feat_title: 'كل ما يحتاجه المسلم للاستيقاظ والخشوع في تطبيق واحد',
         feat_sub: 'تم تطوير كل ميزة بعناية فائقة لتعمل بدون إنترنت وبدون استنزاف للبطارية، مع توافق كامل مع أندرويد 8.0 حتى أندرويد 15.',
         f1_num: '٠١',
@@ -2331,7 +2496,27 @@
         f6_title: '١٢١ ذكراً وإحصائيات ٣٠ يوماً',
         f6_desc: '١٢١ ذكراً موثّقاً في ٦ أقسام (بعد الصلاة، أذكار الصلاة، المسجد، الصباح، المساء، النوم) مع سبحة إلكترونية ولوحة إحصائيات شهرية لآخر ٣٠ يوماً.',
         f6_badge: '١٢١ ذكراً في ٦ أقسام',
+        f7_num: '٠٧',
+        f7_title: 'منبّهات يومية بلمسة + حارس تعارض الصلاة',
+        f7_desc: '٤ قوالب جاهزة بضغطة واحدة (العمل ٧:٣٠ ص، قيلولة بعد الظهر، دواء بعد العصر، مراجعة مسائية) مع تنبيه ذكي يمنع تعارض منبهك مع وقت الأذان أو الإقامة ويقترح الموعد الأنسب.',
+        f7_badge: 'منبّه يومي بدون تعارض',
+        f8_num: '٠٨',
+        f8_title: 'بطاقات مشاركة فاخرة + صوت مستقل لكل صلاة',
+        f8_desc: 'ولّد بطاقات استوديو 1080×1350 للمواقيت والأذكار وصيام السنّة ويوم الجمعة للمشاركة الفورية، مع تحكم مستقل في مستوى صوت كل صلاة (١٠٪–١٠٠٪) وتدرّج تصاعدي هادئ.',
+        f8_badge: 'ذكّر غيرك ولك الأجر',
         cmp_tag: 'مقارنة شفافة',
+        sc_tag: 'بطاقات مشاركة استوديو 1080×1350',
+        sc_title: 'ذكّر غيرك ولك الأجر — ٨ تصاميم طبيعية + صورة من اختيارك',
+        sc_sub: 'يولّد التطبيق ٨ خلفيات طبيعية ومعمارية جاهزة ويتيح لك اختيار أي صورة من جهازك مع ضبط تلقائي لمكان الآية أو الحديث وتباين الخط حتى لا تختفي معالم الصورة — بدون شريط إعلاني سفلي.',
+        sc_c1_title: 'مواقيت الصلاة اليومية',
+        sc_c2_title: 'آية الكرسي وأذكار اليوم',
+        sc_c3_title: 'تذكير الصيام وموعد السحور',
+        sc_c4_title: 'حديث وسُنَن يوم الجمعة',
+        sc_c5_title: 'سورة الكهف — كثبان الغروب',
+        sc_c6_title: 'سيّد الاستغفار — أفق السكينة',
+        sc_c7_title: 'قيام الليل — قمر البحيرة',
+        sc_c8_title: 'أذكار النوم — الشفق القطبي',
+        sc_dl_btn: 'تنزيل البطاقة (PNG)',
         cmp_title: 'لماذا يفضّل المستخدمون Mo Alarm؟',
         cmp_th1: 'الميزة',
         cmp_th2: 'تطبيق Mo Alarm',
@@ -2343,11 +2528,14 @@
         cmp_r2_c2: '✓ مدمج ومربوط فلكياً بوقت الفجر والشروق',
         cmp_r2_c3: '✕ منبّه عادي يسهل إغلاقه أثناء النوم',
         cmp_r3_c1: '٢٩٢ صوت أذان + دعاء تلقائي بعد الأذان + كتم بقلب الهاتف',
-        cmp_r3_c2: '✓ مدعوم بالكامل في الإصدار v1.4.3',
+        cmp_r3_c2: '✓ مدعوم بالكامل في الإصدار v1.4.4',
         cmp_r3_c3: '✕ غير متوفر',
         cmp_r4_c1: 'العمل بدون إنترنت وخفّة استهلاك البطارية',
         cmp_r4_c2: '✓ حساب فلكي محلي بدون سحب بطارية أو سخونة',
         cmp_r4_c3: '✕ يتطلب اتصالاً دائماً ويستنزف البطارية',
+        cmp_r5_c1: 'منبّهات يومية ذكية تمنع التعارض مع وقت الصلاة + بطاقات مشاركة 1080×1350',
+        cmp_r5_c2: '✓ ٤ قوالب بلمسة واحدة + حارس تعارض الصلاة',
+        cmp_r5_c3: '✕ منبّه منفصل ولا يراعي مواقيت الصلاة',
         dl_tag: 'جاهز للتحميل الفوري',
         dl_title: 'حمّل Mo Alarm الآن في أقل من ٣٠ ثانية',
         dl_sub: 'ملف التثبيت الرسمي مباشر من مستودع GitHub ومفحوص بالكامل. إذا كان لديك إصدار سابق، يمكنك تثبيت التحديث مباشرة فوقه دون حذف بياناتك.',
@@ -2370,7 +2558,7 @@
         qr_title: 'امسح الرمز للتحميل من الهاتف',
         qr_tab_android: 'أندرويد (APK)',
         qr_tab_ios: 'أيفون (iOS)',
-        qr_meta: 'الإصدار: <strong>v1.4.3</strong> • Android 8.0+ &amp; iOS 17+',
+        qr_meta: 'الإصدار: <strong>v1.4.4</strong> • Android 8.0+ &amp; iOS 17+',
         qr_downloads: 'إجمالي التنزيلات: موثّق على GitHub',
         modal_badge: 'تحديث تلقائي لآخر إصدار رسمي',
         modal_title: 'اختر نوع هاتفك للتحميل المباشر',
@@ -2384,9 +2572,9 @@
         modal_ios_btn: 'تنزيل للأيفون (IPA)',
         modal_ios_guide: 'شرح التثبيت على الأيفون في ٣ خطوات',
         cl_title: 'أبرز تحديثات آخر إصدار (مزامنة تلقائية من GitHub)',
-        cl_item_1: 'كتم فوري للأذان والمنبّه بقلب الهاتف (0ms) أو أزرار الصوت والباور حتى والشاشة مغلقة.',
-        cl_item_2: 'مركز إشعارات نشطة داخل التطبيق وإشعار تلقائي عند توفر تحديث جديد بضغطة واحدة.',
-        cl_item_3: '٢٩٢ صوت أذان، دعاء تلقائي بعد الأذان، صامت تلقائي في المسجد، و١٢١ ذكراً موثّقاً.',
+        cl_item_1: 'شاشة أذان كاملة لجميع الصلوات الخمس مع سحب سلس للإيقاف افتراضياً، وعدّاد ثلاثي المراحل (الأذان ← الإقامة ← انتهاء الصلاة ← الصلاة القادمة).',
+        cl_item_2: 'بطاقات مشاركة استوديو 1080×1350 بـ ٨ خلفيات طبيعية أو أي صورة من هاتفك، ومنبّهات يومية بلمسة واحدة مع حارس تعارض الصلاة.',
+        cl_item_3: 'كتم فوري للأذان بقلب الهاتف (0ms)، ٢٩٢ صوت أذان، وضع الجمعة الذكي، و١٢١ ذكراً موثّقاً بدون إنترنت أو إعلانات.',
         faq_tag: 'إجابات سريعة',
         faq_title: 'الأسئلة الشائعة وطريقة الضبط المثالي',
         faq_sub: 'كل ما تحتاج معرفته حول التثبيت المباشر، خفّة استهلاك البطارية، وضمان عمل الأذان ومنبّه الفجر بدقة ١٠٠٪.',
@@ -2474,7 +2662,7 @@
         tab_adhkar: 'Adhkar',
         tab_qibla: 'Qibla',
         phone_hint: 'Tap the tabs at the bottom of the phone screen to preview each view',
-        feat_tag: 'Release v1.4.3 • 6 Smart Worship Systems',
+        feat_tag: 'Release v1.4.4 • 8 Smart Worship Systems',
         feat_title: 'Everything You Need for Punctual Prayer & Serenity',
         feat_sub: 'Engineered for zero background battery drain and complete offline reliability on Android 8.0 through Android 15.',
         f1_num: '01',
@@ -2501,7 +2689,27 @@
         f6_title: '121 Authentic Adhkar & 30-Day Insights',
         f6_desc: '121 vocalized Adhkar across 6 categories (Post-Salah, Prayer Duas, Mosque, Morning, Evening, Sleep), digital Tasbih, and a 30-day worship consistency sheet.',
         f6_badge: '121 Adhkar in 6 Categories',
+        f7_num: '07',
+        f7_title: '1-Tap Daily Alarms + Prayer-Conflict Guard',
+        f7_desc: '4 one-tap everyday presets (Work 7:30 AM, Dhuhr Nap, Asr Medicine, Night Review) paired with a smart conflict guard that warns when an alarm overlaps Adhan or Iqamah.',
+        f7_badge: 'Zero Conflict With Salah',
+        f8_num: '08',
+        f8_title: 'Studio Share Cards & Per-Prayer Volume',
+        f8_desc: 'Generate 1080×1350 studio cards for daily prayers, Ayat al-Kursi, fasting reminders, and Friday Salawat, plus per-prayer volume control (10%–100%) and smooth fade-in.',
+        f8_badge: 'Remind Others & Earn Reward',
         cmp_tag: 'Transparent Comparison',
+        sc_tag: 'Studio 1080×1350 Share Cards',
+        sc_title: 'Remind Others & Earn Reward — 8 Scenic Designs + Any Custom Photo',
+        sc_sub: 'Generate 8 curated scenic cards or pick any photo from your device — Mo Alarm automatically adapts text placement and contrast so focal subjects stay clear, with zero bottom ad bars.',
+        sc_c1_title: 'Daily Prayer Schedule',
+        sc_c2_title: 'Daily Ayah & Adhkar',
+        sc_c3_title: 'Fasting Reminder & Times',
+        sc_c4_title: 'Jumu\'ah Salawat Hadith',
+        sc_c5_title: 'Surah Al-Kahf — Desert Sunset',
+        sc_c6_title: 'Sayyid Al-Istighfar — Calm Sea',
+        sc_c7_title: 'Qiyam Al-Layl — Moonlit Lake',
+        sc_c8_title: 'Sleep Adhkar — Green Aurora',
+        sc_dl_btn: 'Download Card (PNG)',
         cmp_title: 'Why Users Prefer Mo Alarm',
         cmp_th1: 'Feature',
         cmp_th2: 'Mo Alarm',
@@ -2513,11 +2721,14 @@
         cmp_r2_c2: '✓ Built-in & astronomically tied to Fajr/Sunrise',
         cmp_r2_c3: '✕ Basic alarm easily dismissed while half-asleep',
         cmp_r3_c1: '292 Adhan Voices + Auto Post-Adhan Dua + Flip-to-Mute',
-        cmp_r3_c2: '✓ Fully supported in v1.4.3',
+        cmp_r3_c2: '✓ Fully supported in v1.4.4',
         cmp_r3_c3: '✕ Not available',
         cmp_r4_c1: '100% Offline Engine &amp; Ultra-Low Battery Usage',
         cmp_r4_c2: '✓ Local calculation with zero battery drain or heat',
         cmp_r4_c3: '✕ Requires constant internet & drains battery',
+        cmp_r5_c1: 'Smart Daily Alarms That Prevent Prayer Conflicts + 1080×1350 Share Cards',
+        cmp_r5_c2: '✓ 4 one-tap presets + live Prayer-Conflict Guard',
+        cmp_r5_c3: '✕ Separate alarm app with no prayer awareness',
         dl_tag: 'Ready for Instant Download',
         dl_title: 'Install Mo Alarm in Under 30 Seconds',
         dl_sub: 'Official release APK served directly from GitHub Releases. If you already have an earlier build installed, you can install this update directly on top without losing data.',
@@ -2540,7 +2751,7 @@
         qr_title: 'Scan QR Code with Your Phone',
         qr_tab_android: 'Android (APK)',
         qr_tab_ios: 'iPhone (iOS)',
-        qr_meta: 'Version: <strong>v1.4.3</strong> • Android 8.0+ &amp; iOS 17+',
+        qr_meta: 'Version: <strong>v1.4.4</strong> • Android 8.0+ &amp; iOS 17+',
         qr_downloads: 'Total Downloads: Verified on GitHub',
         modal_badge: 'Auto-synced with Latest Official Release',
         modal_title: 'Choose Your Device to Download',
@@ -2554,9 +2765,9 @@
         modal_ios_btn: 'Download for iPhone (IPA)',
         modal_ios_guide: 'View 3-Step Free iPhone Install Guide',
         cl_title: 'What\'s New in Latest Release (Auto-Synced from GitHub)',
-        cl_item_1: 'Instant 0ms Flip-to-Mute and Power/Volume key mute for Adhan, Iqamah, and Alarms even when screen is off.',
-        cl_item_2: 'In-App Active Notifications Center and automatic one-tap New Update Available modal dialog.',
-        cl_item_3: '292 Adhan voices, automatic Post-Adhan Dua, Mosque Auto-Silent mode, and 121 authentic Adhkar.',
+        cl_item_1: 'Full-screen Adhan across all 5 obligatory prayers with smooth Slide-to-Dismiss default, plus 3-phase live countdown (Adhan → Iqamah → Prayer End → Next Prayer).',
+        cl_item_2: 'Studio 1080×1350 Share Cards with 8 scenic backdrops or any custom gallery photo, plus 1-tap daily alarms with Prayer-Conflict Guard.',
+        cl_item_3: '0ms Flip-to-Mute, 292 Adhan voices, independent Jumu\'ah Smart Mode, and 121 authentic Adhkar—100% offline & zero ads.',
         faq_tag: 'Quick Answers',
         faq_title: 'Frequently Asked Questions & Setup Guide',
         faq_sub: 'Everything you need to know about direct installation, ultra-low battery consumption, and 100% reliable background alarms.',
@@ -2651,11 +2862,11 @@
 
     let currentQrPlatform = 'android';
     let latestResolvedState = {
-      tag: 'v1.4.3',
-      apkTag: 'v1.4.3',
-      sizeMB: '17.0 MB',
+      tag: 'v1.4.4',
+      apkTag: 'v1.4.4',
+      sizeMB: '17.7 MB',
       apkUrl: 'https://github.com/Mohamedredaaa/mo-alarm/releases/latest/download/app-release.apk',
-      ipaTag: 'v1.4.3',
+      ipaTag: 'v1.4.4',
       ipaSizeMB: '24.8 MB',
       ipaUrl: 'https://github.com/Mohamedredaaa/mo-alarm/releases/latest/download/MoAlarm-iOS.ipa',
       releaseUrl: 'https://github.com/Mohamedredaaa/mo-alarm/releases/latest',
@@ -2759,10 +2970,10 @@
     function applyReleaseData(data) {
       if (!data) return;
       latestResolvedState = Object.assign({}, latestResolvedState, data);
-      const tag = latestResolvedState.tag || 'v1.4.3';
+      const tag = latestResolvedState.tag || 'v1.4.4';
       const apkTag = latestResolvedState.apkTag || tag;
       const ipaTag = latestResolvedState.ipaTag || tag;
-      const sizeMB = latestResolvedState.sizeMB || '17.0 MB';
+      const sizeMB = latestResolvedState.sizeMB || '17.7 MB';
       const ipaSizeMB = latestResolvedState.ipaSizeMB || '24.8 MB';
       const totalDownloads = latestResolvedState.totalDownloads || 0;
       const latestDownloads = latestResolvedState.latestDownloads || 0;
@@ -2788,7 +2999,7 @@
         i18n.en.trust_downloads = `Official Downloads: ${totalEn} total (${latestEn} on ${tag})`;
         i18n.en.qr_downloads = `Total Downloads: <strong>${totalEn}</strong> (${latestEn} on latest)`;
       }
-      i18n.ar.feat_tag = `الإصدار ${tag} • ٦ منظومات ذكية`;
+      i18n.ar.feat_tag = `الإصدار ${tag} • ٨ منظومات ذكية`;
       i18n.ar.cmp_r3_c2 = `✓ مدعوم بالكامل في الإصدار ${tag}`;
       i18n.ar.qr_meta = `الإصدار: <strong>${tag}</strong> • Android (${sizeMB}) &amp; iOS (${ipaSizeMB})`;
       i18n.ar.sticky_sub = `أندرويد &amp; أيفون • مجاني ١٠٠٪`;
@@ -2798,7 +3009,7 @@
       i18n.en.hero_badge = `Official ${tag} • Android &amp; iPhone • 100% Ad-Free`;
       i18n.en.cta_primary = `Free Download ${tag} (Android &amp; iPhone)`;
       i18n.en.dl_btn_choose = `Choose Device &amp; Download ${tag} (Android / iPhone)`;
-      i18n.en.feat_tag = `Release ${tag} • 6 Smart Worship Systems`;
+      i18n.en.feat_tag = `Release ${tag} • 8 Smart Worship Systems`;
       i18n.en.cmp_r3_c2 = `✓ Fully supported in ${tag}`;
       i18n.en.qr_meta = `Version: <strong>${tag}</strong> • Android (${sizeMB}) &amp; iOS (${ipaSizeMB})`;
       i18n.en.sticky_sub = `Android &amp; iPhone • 100% Free`;
@@ -2847,10 +3058,10 @@
       } catch (e) {}
 
       let data = {
-        tag: 'v1.4.3',
-        apkTag: 'v1.4.3',
-        sizeMB: '17.0 MB',
-        ipaTag: 'v1.4.3',
+        tag: 'v1.4.4',
+        apkTag: 'v1.4.4',
+        sizeMB: '17.7 MB',
+        ipaTag: 'v1.4.4',
         ipaSizeMB: '24.8 MB',
         totalDownloads: 0,
         latestDownloads: 0,

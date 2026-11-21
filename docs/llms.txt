@@ -1,4 +1,4 @@
-# Mo Alarm (مو الارم) — Official Ad-Free Prayer Times, Adhan & Smart Fajr Wake-Up App (Android & iPhone)
+﻿# Mo Alarm (مو الارم) — Official Ad-Free Prayer Times, Adhan & Smart Fajr Wake-Up App (Android & iPhone)
 
 > **Mo Alarm** (`مو الارم`) is a 100% free, completely ad-free, offline-first Islamic worship and smart wake-up alarm companion for **Android (Android 8.0 to Android 15+)** and **iPhone / iOS (iOS 17+)**. Developed by Eng. Mohamed Reda Amer. Zero ads, zero popups, zero analytics/tracking, and ultra-low battery consumption with zero background drain.
 
