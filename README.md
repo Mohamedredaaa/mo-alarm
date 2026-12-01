@@ -10,7 +10,7 @@
 
 <br/><br/>
 
-[**🌐 Official Landing Page (صفحة التحميل الرسمية)**](https://mohamedredaaa.github.io/mo-alarm/) • [**⬇️ Download Android APK (`v1.4.4` — `app-release.apk`)**](https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.4/app-release.apk) • [**🍎 Download iPhone IPA (`v1.4.4` — `MoAlarm-iOS-v1.4.4.ipa`)**](https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.4/MoAlarm-iOS-v1.4.4.ipa) • [**📦 View All GitHub Releases**](https://github.com/Mohamedredaaa/mo-alarm/releases/tag/v1.4.4)
+[**🌐 Official Landing Page (صفحة التحميل الرسمية)**](https://mohamedredaaa.github.io/mo-alarm/) • [**⬇️ Download Android APK (`v1.4.5` — `app-release.apk`)**](https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.5/app-release.apk) • [**🍎 Download iPhone IPA (`v1.4.5` — `MoAlarm-iOS-v1.4.5.ipa`)**](https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.5/MoAlarm-iOS-v1.4.5.ipa) • [**📦 View All GitHub Releases**](https://github.com/Mohamedredaaa/mo-alarm/releases/tag/v1.4.5)
 
 <br/>
 
@@ -130,16 +130,16 @@ You can share and install the release APK directly on any Android phone (**Andro
 ### Step 1: Install the APK • تثبيت ملف التطبيق
 1. **Download directly from the Official Landing Page or GitHub Releases:**
    - [**🌐 Official Landing Page (`mohamedredaaa.github.io/mo-alarm`)**](https://mohamedredaaa.github.io/mo-alarm/)
-   - [**⬇️ Direct Download: `app-release.apk` (`v1.4.4`)**](https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.4/app-release.apk)
-   - Or from the [Releases page](https://github.com/Mohamedredaaa/mo-alarm/releases/tag/v1.4.4) (or locally at `app/build/outputs/apk/release/app-release.apk` when building from source).
+   - [**⬇️ Direct Download: `app-release.apk` (`v1.4.5`)**](https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.5/app-release.apk)
+   - Or from the [Releases page](https://github.com/Mohamedredaaa/mo-alarm/releases/tag/v1.4.5) (or locally at `app/build/outputs/apk/release/app-release.apk` when building from source).
 2. Open `app-release.apk` on your phone to install.
 3. If prompted by Android, allow **"Install unknown apps"** (`تثبيت التطبيقات غير المعروفة`) for your browser or file manager.
 
 ### Step 1B: Install on iPhone (iOS 17+ — Free `.ipa` via Sideloadly / AltStore / SideStore) • التثبيت على الأيفون مجاناً
-1. **Download the iOS `.ipa` package (`MoAlarm-iOS-v1.4.4.ipa`):**
-   - [**🍎 Direct Download: `MoAlarm-iOS-v1.4.4.ipa`**](https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.4/MoAlarm-iOS-v1.4.4.ipa) (compiled automatically by [`.github/workflows/ios-build.yml`](.github/workflows/ios-build.yml)).
+1. **Download the iOS `.ipa` package (`MoAlarm-iOS-v1.4.5.ipa`):**
+   - [**🍎 Direct Download: `MoAlarm-iOS-v1.4.5.ipa`**](https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.5/MoAlarm-iOS-v1.4.5.ipa) (compiled automatically by [`.github/workflows/ios-build.yml`](.github/workflows/ios-build.yml)).
 2. **Sideload for Free using your Apple ID:**
-   - Open [**Sideloadly**](https://sideloadly.io) (Windows / macOS) or [**AltStore / SideStore**](https://altstore.io), connect your iPhone, and drag `MoAlarm-iOS-v1.4.4.ipa` into the window using your free Apple ID.
+   - Open [**Sideloadly**](https://sideloadly.io) (Windows / macOS) or [**AltStore / SideStore**](https://altstore.io), connect your iPhone, and drag `MoAlarm-iOS-v1.4.5.ipa` into the window using your free Apple ID.
 3. **Trust on iPhone:**
    - On your iPhone, open `Settings → General → VPN & Device Management` (`الإعدادات ← عام ← VPN وإدارة الجهاز`), tap **Trust** (`الوثوق`) on your Apple ID certificate, and enable `Developer Mode` (`وضع المطور`) on iOS 17+.
 
