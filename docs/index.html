@@ -1,3194 +1,834 @@
 <!DOCTYPE html>
-<html lang="ar" dir="rtl">
+<html lang="ar" dir="rtl" data-page-mode="bilingual">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
-  <meta http-equiv="Pragma" content="no-cache" />
-  <meta http-equiv="Expires" content="0" />
-  <title>Mo Alarm | صلاتك، أذكارك، ومنبّه يومك الذكي في تطبيق واحد خفيف</title>
-  <meta name="description" content="تطبيق واحد خفيف يغنيك عن ثلاثة: مواقيت صلاة فلكية بدون إنترنت، حصن المسلم والسبحة، ومنبّه ذكي يربط مواعيد يومك والفجر حول الصلاة. مجاني ١٠٠٪، بدون إعلانات، ولا يستنزف البطارية." />
-  <meta name="theme-color" content="#090D16" />
+  <title>Mo Alarm | منبّه الصلاة والفجر الذكي — أندرويد وآيفون بدون إعلانات</title>
+  <meta name="description" content="Mo Alarm — تطبيق أصلي للأندرويد (Kotlin Compose) والآيفون (SwiftUI): مواقيت صلاة فلكية بدون إنترنت، منبّه فجر بـ 4 تحديات استيقاظ، 292 صوت أذان، 121 ذكراً من حصن المسلم، وبوصلة قبلة. مجاني 100% وبدون إعلانات." />
+  <meta name="author" content="Mohamed Reda Amer" />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+  <meta name="theme-color" content="#0D1417" />
+  <link rel="canonical" href="https://mohamedredaaa.github.io/mo-alarm/" />
+  <link rel="alternate" hreflang="ar" href="https://mohamedredaaa.github.io/mo-alarm/" />
+  <link rel="alternate" hreflang="en" href="https://mohamedredaaa.github.io/mo-alarm/en/" />
+  <link rel="alternate" hreflang="x-default" href="https://mohamedredaaa.github.io/mo-alarm/" />
+  <link rel="icon" type="image/png" href="screenshots/app-icon.png" />
+  <link rel="apple-touch-icon" href="screenshots/app-icon.png" />
+  <link rel="manifest" href="manifest.webmanifest" />
+
   <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Mo Alarm" />
   <meta property="og:url" content="https://mohamedredaaa.github.io/mo-alarm/" />
-  <meta property="og:title" content="صلاتك، أذكارك، ومنبّه يومك الذكي — Mo Alarm" />
-  <meta property="og:description" content="تطبيق واحد خفيف يغنيك عن ثلاثة — يربط مواعيدك ومنبهاتك بمواقيت الصلاة بدون تعارض، يعمل بدون إنترنت، وبدون إعلانات أو استنزاف للبطارية (أندرويد وآيفون)." />
+  <meta property="og:title" content="Mo Alarm — صلاتك، أذكارك، ومنبّه الفجر الذي لا يُفوّت" />
+  <meta property="og:description" content="تطبيق أصلي للأندرويد والآيفون: مواقيت صلاة أوفلاين، منبّه فجر بـ 4 تحديات، 292 صوت أذان، 121 ذكراً، وبوصلة قبلة — مجاني 100% وبدون إعلانات." />
   <meta property="og:image" content="https://mohamedredaaa.github.io/mo-alarm/og-preview.jpg" />
-  <meta property="og:image:secure_url" content="https://mohamedredaaa.github.io/mo-alarm/og-preview.jpg" />
-  <meta property="og:image:type" content="image/jpeg" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="Mo Alarm — صلاتك، أذكارك، ومنبّه يومك الذكي في تطبيق واحد خفيف" />
+  <meta property="og:locale" content="ar_AR" />
+  <meta property="og:locale:alternate" content="en_US" />
   <meta name="twitter:card" content="summary_large_image" />
-  <meta name="twitter:title" content="Mo Alarm — Your Prayers, Adhkar & Smart Day Alarm in One Light App" />
-  <meta name="twitter:description" content="One ultra-light app replaces three: offline astronomical prayer times, Hisn al-Muslim & Tasbih, and prayer-aware alarms. 100% Free, Zero Ads, Zero Battery Drain." />
+  <meta name="twitter:title" content="Mo Alarm — Offline Prayer Times & Zero-Miss Fajr Alarm" />
+  <meta name="twitter:description" content="Dual-native Android & iOS prayer times, un-bypassable Fajr wake-up engine, 292 Adhan voices & 121 Adhkar. 100% Free, Zero Ads." />
   <meta name="twitter:image" content="https://mohamedredaaa.github.io/mo-alarm/og-preview.jpg" />
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23090D16' stroke='%23D4AF37' stroke-width='2'/%3E%3Cpath d='M23.5 17.2A7.8 7.8 0 1 1 14.8 8.5a6 6 0 0 0 8.7 8.7z' fill='none' stroke='%23D4AF37' stroke-width='2' stroke-linecap='round'/%3E%3Cpath d='M20.5 8L21.2 9.8L23 10.5L21.2 11.2L20.5 13L19.8 11.2L18 10.5L19.8 9.8Z' fill='%2310B981'/%3E%3C/svg%3E" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap" rel="stylesheet" />
-  <style>
-    :root {
-      --bg-primary: #090D16;
-      --bg-secondary: #111827;
-      --bg-card: rgba(20, 28, 46, 0.78);
-      --bg-card-solid: #141C2E;
-      --text-primary: #F8FAFC;
-      --text-secondary: #94A3B8;
-      --text-muted: #64748B;
-      --accent: #D4AF37;
-      --accent-glow: rgba(212, 175, 55, 0.28);
-      --accent-soft: rgba(212, 175, 55, 0.12);
-      --accent-2: #10B981;
-      --accent-2-soft: rgba(16, 185, 129, 0.14);
-      --border: rgba(212, 175, 55, 0.18);
-      --border-subtle: rgba(255, 255, 255, 0.08);
-      --radius-xl: 28px;
-      --radius-lg: 20px;
-      --radius-md: 14px;
-      --shadow-luxury: 0 24px 60px rgba(0, 0, 0, 0.55), 0 0 0 1px var(--border);
-      --font-sans: 'IBM Plex Sans Arabic', 'Cairo', 'Plus Jakarta Sans', sans-serif;
-      --font-display: 'Cairo', 'IBM Plex Sans Arabic', 'Plus Jakarta Sans', sans-serif;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html {
-      scroll-behavior: smooth;
-    }
-
-    body {
-      font-family: var(--font-sans);
-      background-color: var(--bg-primary);
-      color: var(--text-primary);
-      line-height: 1.7;
-      overflow-x: hidden;
-      background-image:
-        radial-gradient(circle at 18% 12%, var(--accent-soft), transparent 38%),
-        radial-gradient(circle at 82% 28%, var(--accent-2-soft), transparent 42%);
-    }
-
-    /* Geometric Subtle Background Pattern */
-    .islamic-grid-overlay {
-      position: fixed;
-      inset: 0;
-      pointer-events: none;
-      z-index: 0;
-      opacity: 0.045;
-      background-image: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' stroke='%23D4AF37' stroke-width='1'%3E%3Cpath d='M40 0L50 30L80 40L50 50L40 80L30 50L0 40L30 30Z'/%3E%3Ccircle cx='40' cy='40' r='18'/%3E%3C/g%3E%3C/svg%3E");
-    }
-
-    .ico {
-      width: 18px;
-      height: 18px;
-      flex-shrink: 0;
-      display: inline-block;
-      vertical-align: middle;
-    }
-
-    .ico-sm {
-      width: 15px;
-      height: 15px;
-      flex-shrink: 0;
-      display: inline-block;
-      vertical-align: middle;
-    }
-
-    /* Sticky Main Navigation */
-    .navbar-wrap {
-      position: sticky;
-      top: 0;
-      z-index: 100;
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      background: rgba(9, 13, 22, 0.86);
-      border-bottom: 1px solid var(--border);
-    }
-
-    .navbar {
-      max-width: 1240px;
-      margin: 0 auto;
-      padding: 16px 24px;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 16px;
-    }
-
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      text-decoration: none;
-      color: var(--text-primary);
-    }
-
-    .brand-icon {
-      width: 48px;
-      height: 48px;
-      border-radius: 15px;
-      background: linear-gradient(145deg, #162038, #0B0F17);
-      border: 1.5px solid var(--accent);
-      display: grid;
-      place-items: center;
-      box-shadow: 0 10px 25px var(--accent-glow);
-      flex-shrink: 0;
-    }
-
-    .brand-title {
-      font-family: var(--font-display);
-      font-weight: 800;
-      font-size: 1.35rem;
-      line-height: 1.2;
-      letter-spacing: -0.01em;
-    }
-
-    .brand-subtitle {
-      font-size: 0.78rem;
-      color: var(--text-secondary);
-      font-weight: 500;
-    }
-
-    .nav-links {
-      display: flex;
-      align-items: center;
-      gap: 24px;
-      list-style: none;
-    }
-
-    .nav-links a {
-      text-decoration: none;
-      color: var(--text-secondary);
-      font-weight: 600;
-      font-size: 0.94rem;
-      transition: color 0.2s ease;
-    }
-
-    .nav-links a:hover {
-      color: var(--accent);
-    }
-
-    .nav-actions {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .lang-toggle-btn {
-      border: 1px solid rgba(212, 175, 55, 0.35);
-      background: rgba(212, 175, 55, 0.1);
-      color: #FDE68A;
-      font-family: var(--font-sans);
-      font-size: 0.84rem;
-      font-weight: 800;
-      padding: 9px 16px;
-      border-radius: 999px;
-      cursor: pointer;
-      transition: all 0.2s ease;
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-    }
-
-    .lang-toggle-btn:hover {
-      background: var(--accent);
-      color: #090D16;
-    }
-
-    .nav-cta {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      background: linear-gradient(135deg, var(--accent), #B8860B);
-      color: #090D16;
-      font-weight: 800;
-      font-size: 0.9rem;
-      padding: 10px 20px;
-      border-radius: 999px;
-      text-decoration: none;
-      box-shadow: 0 8px 24px var(--accent-glow);
-      transition: transform 0.2s ease, box-shadow 0.2s ease;
-    }
-
-    .nav-cta:hover {
-      transform: translateY(-2px);
-    }
-
-    /* Container */
-    .container {
-      position: relative;
-      z-index: 5;
-      max-width: 1240px;
-      margin: 0 auto;
-      padding: 0 24px;
-    }
-
-    /* HERO SECTION */
-    .hero {
-      padding: 52px 0 76px;
-      display: grid;
-      grid-template-columns: 1.15fr 0.85fr;
-      gap: 48px;
-      align-items: center;
-    }
-
-    .hero-eyebrow {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      padding: 7px 16px;
-      border-radius: 999px;
-      background: var(--accent-soft);
-      border: 1px solid var(--border);
-      color: var(--accent);
-      font-size: 0.86rem;
-      font-weight: 700;
-      margin-bottom: 22px;
-    }
-
-    .hero-title {
-      font-family: var(--font-display);
-      font-size: clamp(2.2rem, 4.4vw, 3.65rem);
-      font-weight: 900;
-      line-height: 1.22;
-      margin-bottom: 20px;
-      letter-spacing: -0.02em;
-    }
-
-    .hero-title .gold-highlight {
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-    }
-
-    .hero-lead {
-      font-size: 1.14rem;
-      color: var(--text-secondary);
-      margin-bottom: 32px;
-      max-width: 640px;
-    }
-
-    .hero-actions {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      flex-wrap: wrap;
-      margin-bottom: 28px;
-    }
-
-    .btn-primary-download {
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      background: linear-gradient(135deg, var(--accent), #B8860B);
-      color: #090D16;
-      font-family: var(--font-display);
-      font-weight: 800;
-      font-size: 1.06rem;
-      padding: 16px 30px;
-      border-radius: 16px;
-      text-decoration: none;
-      box-shadow: 0 16px 36px var(--accent-glow);
-      transition: transform 0.22s ease, box-shadow 0.22s ease;
-    }
-
-    .btn-primary-download:hover {
-      transform: translateY(-3px);
-      box-shadow: 0 22px 44px var(--accent-glow);
-    }
-
-    .btn-secondary-action {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      background: var(--bg-card);
-      color: var(--text-primary);
-      border: 1px solid var(--border);
-      font-weight: 700;
-      font-size: 0.98rem;
-      padding: 16px 24px;
-      border-radius: 16px;
-      text-decoration: none;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .btn-secondary-action:hover {
-      border-color: var(--accent);
-      background: var(--accent-soft);
-    }
-
-    .hero-trust-strip {
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      flex-wrap: wrap;
-      font-size: 0.85rem;
-      color: var(--text-secondary);
-    }
-
-    .trust-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 7px 13px;
-      border-radius: 10px;
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-    }
-
-    .trust-pill svg {
-      color: var(--accent);
-    }
-
-    /* Interactive Coded Phone Mockup Showcase */
-    .phone-showcase-wrap {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      gap: 18px;
-    }
-
-    .phone-frame {
-      width: 334px;
-      max-width: 100%;
-      background: #0B0F17;
-      color: #F8FAFC;
-      border-radius: 44px;
-      padding: 14px;
-      border: 2px solid rgba(212, 175, 55, 0.38);
-      box-shadow: var(--shadow-luxury);
-      position: relative;
-    }
-
-    .phone-notch {
-      width: 110px;
-      height: 22px;
-      background: #05070B;
-      border-radius: 999px;
-      margin: 4px auto 14px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-    }
-
-    .phone-notch-cam {
-      width: 8px;
-      height: 8px;
-      border-radius: 50%;
-      background: #1E293B;
-    }
-
-    .phone-screen {
-      background: linear-gradient(180deg, #101726 0%, #090D16 100%);
-      border-radius: 32px;
-      padding: 18px 16px;
-      min-height: 525px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      border: 1px solid rgba(255, 255, 255, 0.06);
-    }
-
-    .screen-view {
-      display: none;
-      animation: fadeIn 0.28s ease;
-    }
-
-    .screen-view.active {
-      display: block;
-    }
-
-    @keyframes fadeIn {
-      from { opacity: 0; transform: translateY(6px); }
-      to { opacity: 1; transform: translateY(0); }
-    }
-
-    .mock-status-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      font-size: 0.75rem;
-      color: #94A3B8;
-      margin-bottom: 12px;
-    }
-
-    .mock-loc-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-      color: #D4AF37;
-      font-weight: 600;
-    }
-
-    .mock-hero-card {
-      background: linear-gradient(145deg, rgba(212, 175, 55, 0.18), rgba(16, 185, 129, 0.08));
-      border: 1px solid rgba(212, 175, 55, 0.35);
-      border-radius: 22px;
-      padding: 16px;
-      text-align: center;
-      margin-bottom: 14px;
-    }
-
-    .mock-next-label {
-      font-size: 0.76rem;
-      color: #D4AF37;
-      font-weight: 700;
-    }
-
-    .mock-next-prayer {
-      font-family: var(--font-display);
-      font-size: 1.55rem;
-      font-weight: 900;
-      color: #FFFFFF;
-      margin: 2px 0;
-    }
-
-    .mock-countdown {
-      font-family: 'Plus Jakarta Sans', monospace;
-      font-size: 1.35rem;
-      font-weight: 800;
-      color: #10B981;
-      letter-spacing: 0.06em;
-    }
-
-    .mock-prayer-list {
-      display: flex;
-      flex-direction: column;
-      gap: 7px;
-    }
-
-    .mock-prayer-row {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      padding: 9px 12px;
-      border-radius: 13px;
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid rgba(255, 255, 255, 0.06);
-      font-size: 0.84rem;
-    }
-
-    .mock-row-label {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .mock-row-label svg {
-      color: #D4AF37;
-    }
-
-    .mock-prayer-row.active-row {
-      background: rgba(212, 175, 55, 0.14);
-      border-color: rgba(212, 175, 55, 0.45);
-      color: #FDE68A;
-      font-weight: 700;
-    }
-
-    .phone-bottom-tabs {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 6px;
-      margin-top: 14px;
-      padding-top: 10px;
-      border-top: 1px solid rgba(255, 255, 255, 0.08);
-    }
-
-    .phone-tab-btn {
-      background: rgba(255, 255, 255, 0.04);
-      border: 1px solid transparent;
-      color: #94A3B8;
-      border-radius: 10px;
-      padding: 7px 4px;
-      font-family: var(--font-sans);
-      font-size: 0.7rem;
-      font-weight: 700;
-      cursor: pointer;
-      transition: all 0.2s ease;
-    }
-
-    .phone-tab-btn.active {
-      background: rgba(212, 175, 55, 0.18);
-      border-color: rgba(212, 175, 55, 0.4);
-      color: #D4AF37;
-    }
-
-    /* Section Headers */
-    .section {
-      padding: 72px 0;
-    }
-
-    .section-header {
-      text-align: center;
-      max-width: 720px;
-      margin: 0 auto 48px;
-    }
-
-    .section-tag {
-      display: inline-block;
-      padding: 5px 14px;
-      border-radius: 999px;
-      background: var(--accent-soft);
-      color: var(--accent);
-      border: 1px solid var(--border);
-      font-size: 0.82rem;
-      font-weight: 700;
-      margin-bottom: 12px;
-    }
-
-    .section-title {
-      font-family: var(--font-display);
-      font-size: clamp(1.75rem, 3.2vw, 2.55rem);
-      font-weight: 900;
-      margin-bottom: 12px;
-    }
-
-    .section-subtitle {
-      color: var(--text-secondary);
-      font-size: 1.02rem;
-    }
-
-    /* Features Grid */
-    .features-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 20px;
-    }
-
-    .feature-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 28px;
-      transition: transform 0.24s ease, border-color 0.24s ease;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .feature-card:hover {
-      transform: translateY(-4px);
-      border-color: var(--accent);
-    }
-
-    .feature-num {
-      position: absolute;
-      top: 20px;
-      inset-inline-end: 22px;
-      font-family: var(--font-display);
-      font-size: 1.35rem;
-      font-weight: 800;
-      color: var(--accent);
-      opacity: 0.28;
-    }
-
-    /* High-Precision Luxury Vector Icon Container */
-    .feature-icon {
-      width: 56px;
-      height: 56px;
-      border-radius: 16px;
-      background: linear-gradient(145deg, var(--accent-soft), rgba(16, 185, 129, 0.08));
-      border: 1.5px solid var(--border);
-      display: grid;
-      place-items: center;
-      color: var(--accent);
-      margin-bottom: 18px;
-      box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18), inset 0 1px 0 rgba(255, 255, 255, 0.12);
-    }
-
-    .feature-icon svg {
-      width: 28px;
-      height: 28px;
-    }
-
-    .feature-title {
-      font-family: var(--font-display);
-      font-size: 1.22rem;
-      font-weight: 800;
-      margin-bottom: 10px;
-    }
-
-    .feature-desc {
-      color: var(--text-secondary);
-      font-size: 0.94rem;
-      line-height: 1.75;
-    }
-
-    .feature-badge {
-      display: inline-block;
-      margin-top: 14px;
-      padding: 4px 11px;
-      border-radius: 8px;
-      font-size: 0.76rem;
-      font-weight: 700;
-      background: var(--accent-2-soft);
-      color: var(--accent-2);
-    }
-
-    /* Comparison / Why Mo Alarm Section */
-    .comparison-box {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-xl);
-      padding: 38px;
-      box-shadow: var(--shadow-luxury);
-    }
-
-    .comparison-table {
-      width: 100%;
-      border-collapse: collapse;
-      margin-top: 16px;
-    }
-
-    .comparison-table th,
-    .comparison-table td {
-      padding: 16px 18px;
-      text-align: start;
-      border-bottom: 1px solid var(--border-subtle);
-      font-size: 0.95rem;
-    }
-
-    .comparison-table th {
-      color: var(--accent);
-      font-weight: 800;
-      font-size: 1rem;
-    }
-
-    .check-yes {
-      color: var(--accent-2);
-      font-weight: 800;
-    }
-
-    .check-no {
-      color: var(--text-muted);
-    }
-
-    /* Installation & Download Card */
-    .download-cta-banner {
-      background: linear-gradient(135deg, var(--bg-secondary), var(--bg-card-solid));
-      border: 2px solid var(--border);
-      border-radius: var(--radius-xl);
-      padding: 48px 40px;
-      display: grid;
-      grid-template-columns: 1.3fr 0.7fr;
-      gap: 36px;
-      align-items: center;
-      box-shadow: var(--shadow-luxury);
-    }
-
-    .steps-list {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 14px;
-      margin-top: 24px;
-    }
-
-    .step-item {
-      background: var(--bg-primary);
-      border: 1px solid var(--border-subtle);
-      border-radius: var(--radius-md);
-      padding: 16px;
-    }
-
-    .step-num {
-      display: inline-flex;
-      width: 28px;
-      height: 28px;
-      border-radius: 50%;
-      background: var(--accent-soft);
-      color: var(--accent);
-      font-weight: 800;
-      font-size: 0.85rem;
-      align-items: center;
-      justify-content: center;
-      margin-bottom: 8px;
-    }
-
-    .qr-card {
-      background: var(--bg-primary);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 26px;
-      text-align: center;
-    }
-
-    .sha-box {
-      margin-top: 14px;
-      padding: 10px 14px;
-      border-radius: 10px;
-      background: rgba(0, 0, 0, 0.25);
-      border: 1px solid var(--border-subtle);
-      font-family: monospace;
-      font-size: 0.75rem;
-      color: var(--text-secondary);
-      word-break: break-all;
-      direction: ltr;
-      text-align: left;
-    }
-
-    footer {
-      padding: 48px 0 64px;
-      border-top: 1px solid var(--border-subtle);
-      text-align: center;
-      color: var(--text-secondary);
-      font-size: 0.9rem;
-    }
-
-    /* Contact / Developer Section */
-    .contact-card {
-      background: linear-gradient(145deg, rgba(17, 24, 39, 0.92), rgba(20, 28, 46, 0.88));
-      border: 1px solid var(--border);
-      border-radius: var(--radius-xl);
-      padding: 44px 38px;
-      box-shadow: var(--shadow-luxury);
-      text-align: center;
-      position: relative;
-      overflow: hidden;
-    }
-
-    .dev-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 10px;
-      padding: 6px 16px;
-      border-radius: 999px;
-      background: var(--accent-soft);
-      border: 1px solid var(--border);
-      color: var(--accent);
-      font-size: 0.84rem;
-      font-weight: 700;
-      margin-bottom: 14px;
-    }
-
-    .contact-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 16px;
-      margin-top: 30px;
-    }
-
-    .contact-link-item {
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      padding: 22px 16px;
-      border-radius: var(--radius-lg);
-      background: rgba(9, 13, 22, 0.72);
-      border: 1px solid var(--border-subtle);
-      text-decoration: none;
-      color: var(--text-primary);
-      transition: transform 0.22s ease, border-color 0.22s ease, background 0.22s ease;
-    }
-
-    .contact-link-item:hover {
-      transform: translateY(-4px);
-      border-color: var(--accent);
-      background: rgba(212, 175, 55, 0.08);
-    }
-
-    .contact-icon-box {
-      width: 48px;
-      height: 48px;
-      border-radius: 14px;
-      background: linear-gradient(145deg, var(--accent-soft), rgba(16, 185, 129, 0.08));
-      border: 1px solid var(--border);
-      display: grid;
-      place-items: center;
-      color: var(--accent);
-    }
-
-    .contact-icon-box svg {
-      width: 24px;
-      height: 24px;
-    }
-
-    .contact-platform {
-      font-family: var(--font-display);
-      font-weight: 800;
-      font-size: 1rem;
-      color: var(--text-primary);
-    }
-
-    .contact-handle {
-      font-size: 0.8rem;
-      color: var(--text-secondary);
-      direction: ltr;
-    }
-
-    .footer-social-row {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 12px;
-      flex-wrap: wrap;
-      margin-top: 16px;
-    }
-
-    .footer-social-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 7px;
-      padding: 7px 14px;
-      border-radius: 999px;
-      background: var(--bg-card);
-      border: 1px solid var(--border-subtle);
-      color: var(--text-secondary);
-      text-decoration: none;
-      font-size: 0.82rem;
-      font-weight: 600;
-      transition: all 0.2s ease;
-    }
-
-    .footer-social-pill:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-    }
-
-    /* What's New Changelog Box */
-    .changelog-box {
-      margin-top: 22px;
-      padding: 16px 20px;
-      border-radius: var(--radius-md);
-      background: rgba(9, 13, 22, 0.72);
-      border: 1px solid var(--border);
-      text-align: start;
-    }
-
-    .changelog-header {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      margin-bottom: 8px;
-      font-weight: 800;
-      font-size: 0.9rem;
-      color: var(--accent);
-    }
-
-    .changelog-list {
-      margin: 0;
-      padding-inline-start: 18px;
-      font-size: 0.85rem;
-      color: var(--text-secondary);
-      line-height: 1.7;
-    }
-
-    /* FAQ Accordion Section */
-    .faq-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 16px;
-    }
-
-    .faq-item {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 20px 24px;
-      transition: border-color 0.2s ease;
-    }
-
-    .faq-item[open] {
-      border-color: var(--accent);
-      background: rgba(20, 28, 46, 0.94);
-    }
-
-    .faq-item summary {
-      font-family: var(--font-display);
-      font-weight: 800;
-      font-size: 1.02rem;
-      color: var(--text-primary);
-      cursor: pointer;
-      list-style: none;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-    }
-
-    .faq-item summary::-webkit-details-marker {
-      display: none;
-    }
-
-    .faq-chevron {
-      width: 18px;
-      height: 18px;
-      color: var(--accent);
-      flex-shrink: 0;
-      transition: transform 0.22s ease;
-    }
-
-    .faq-item[open] .faq-chevron {
-      transform: rotate(180deg);
-    }
-
-    .faq-answer {
-      margin-top: 12px;
-      padding-top: 12px;
-      border-top: 1px solid var(--border-subtle);
-      color: var(--text-secondary);
-      font-size: 0.9rem;
-      line-height: 1.75;
-    }
-
-    /* Floating Sticky Mobile Bottom CTA Bar */
-    .mobile-sticky-bar {
-      position: fixed;
-      bottom: 12px;
-      inset-inline: 12px;
-      max-width: calc(100vw - 24px);
-      z-index: 95;
-      background: rgba(14, 20, 34, 0.96);
-      backdrop-filter: blur(18px);
-      -webkit-backdrop-filter: blur(18px);
-      border: 1.5px solid var(--accent);
-      border-radius: 18px;
-      padding: 8px 12px;
-      display: none;
-      align-items: center;
-      justify-content: space-between;
-      gap: 10px;
-      box-shadow: 0 18px 42px rgba(0, 0, 0, 0.85);
-      transform: translateY(140%);
-      transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1);
-    }
-
-    .mobile-sticky-bar.visible {
-      transform: translateY(0);
-    }
-
-    .sticky-info-group {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-      min-width: 0;
-      flex: 1;
-      overflow: hidden;
-    }
-
-    .sticky-icon {
-      width: 32px;
-      height: 32px;
-      border-radius: 9px;
-      box-shadow: none;
-      flex-shrink: 0;
-    }
-
-    .sticky-text-wrap {
-      min-width: 0;
-      flex: 1;
-      overflow: hidden;
-      display: flex;
-      flex-direction: column;
-      line-height: 1.25;
-    }
-
-    .sticky-title-row {
-      display: flex;
-      align-items: center;
-      gap: 6px;
-      min-width: 0;
-      overflow: hidden;
-    }
-
-    .sticky-app-name {
-      font-weight: 800;
-      font-size: 0.84rem;
-      color: var(--text-primary);
-      white-space: nowrap;
-    }
-
-    .sticky-ver-badge {
-      font-size: 0.68rem;
-      font-weight: 700;
-      color: #090D16;
-      background: var(--accent);
-      padding: 1px 6px;
-      border-radius: 999px;
-      white-space: nowrap;
-      flex-shrink: 0;
-    }
-
-    .sticky-sub-text {
-      font-size: 0.68rem;
-      color: var(--text-secondary);
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
-      margin-top: 2px;
-    }
-
-    .sticky-download-btn {
-      padding: 8px 14px;
-      font-size: 0.82rem;
-      flex-shrink: 0;
-      white-space: nowrap;
-      border-radius: 999px;
-      gap: 6px;
-    }
-
-    @media (max-width: 960px) {
-      .navbar {
-        flex-wrap: wrap;
-        padding: 12px 18px 10px;
-        gap: 8px;
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@700;800&family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/site.css" />
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebSite",
+        "@id": "https://mohamedredaaa.github.io/mo-alarm/#website",
+        "url": "https://mohamedredaaa.github.io/mo-alarm/",
+        "name": "Mo Alarm",
+        "inLanguage": ["ar", "en"],
+        "publisher": { "@id": "https://mohamedredaaa.github.io/mo-alarm/#developer" }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://mohamedredaaa.github.io/mo-alarm/#developer",
+        "name": "Mohamed Reda Amer",
+        "alternateName": "محمد رضا عامر",
+        "url": "https://github.com/Mohamedredaaa",
+        "sameAs": [
+          "https://github.com/Mohamedredaaa",
+          "https://www.linkedin.com/in/mohamed-amer-2b5754190/"
+        ]
+      },
+      {
+        "@type": "MobileApplication",
+        "@id": "https://mohamedredaaa.github.io/mo-alarm/#app",
+        "name": "Mo Alarm",
+        "description": "Dual-native Android (Kotlin Jetpack Compose) & iOS (SwiftUI) offline-first Islamic prayer times, un-bypassable Fajr wake-up engine, 292 Adhan voices, 121 Adhkar & Qibla compass.",
+        "applicationCategory": "LifestyleApplication",
+        "operatingSystem": "Android 8.0+, iOS 17.0+",
+        "softwareVersion": "1.4.9",
+        "fileSize": "17.8 MB",
+        "inLanguage": ["ar", "en"],
+        "url": "https://mohamedredaaa.github.io/mo-alarm/",
+        "downloadUrl": "https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.9/MoAlarm-v1.4.9.apk",
+        "image": "https://mohamedredaaa.github.io/mo-alarm/og-preview.jpg",
+        "author": { "@id": "https://mohamedredaaa.github.io/mo-alarm/#developer" },
+        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
       }
-      .nav-links {
-        order: 3;
-        width: 100%;
-        justify-content: space-between;
-        gap: 6px;
-        padding-top: 9px;
-        border-top: 1px solid rgba(255, 255, 255, 0.07);
-        overflow-x: auto;
-        scrollbar-width: none;
-      }
-      .nav-links::-webkit-scrollbar {
-        display: none;
-      }
-      .nav-links a {
-        font-size: 0.78rem;
-        white-space: nowrap;
-        padding: 4px 8px;
-        border-radius: 8px;
-        background: rgba(255, 255, 255, 0.03);
-      }
-      .hero,
-      .download-cta-banner {
-        grid-template-columns: 1fr;
-        text-align: center;
-      }
-      .hero-lead {
-        margin-inline: auto;
-      }
-      .hero-actions,
-      .hero-trust-strip {
-        justify-content: center;
-      }
-      .features-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .steps-list {
-        grid-template-columns: 1fr;
-      }
-      .contact-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-      .faq-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-
-    /* Dedicated Mobile Header & Hero Optimization */
-    @media (max-width: 640px) {
-      .container {
-        padding: 0 16px;
-      }
-      .navbar {
-        padding: 10px 14px;
-        gap: 8px;
-      }
-      .brand {
-        gap: 9px;
-        min-width: 0;
-      }
-      .brand-icon {
-        width: 38px;
-        height: 38px;
-        border-radius: 11px;
-      }
-      .brand-icon svg {
-        width: 22px;
-        height: 22px;
-      }
-      .brand-title {
-        font-size: 1.08rem;
-        white-space: nowrap;
-      }
-      .brand-subtitle {
-        display: none;
-      }
-      .nav-actions {
-        gap: 6px;
-        flex-shrink: 0;
-      }
-      .lang-toggle-btn {
-        padding: 7px 11px;
-        font-size: 0.76rem;
-        white-space: nowrap;
-      }
-      .nav-cta {
-        padding: 8px 13px;
-        font-size: 0.78rem;
-        white-space: nowrap;
-        gap: 5px;
-      }
-      .nav-cta .ico {
-        width: 15px;
-        height: 15px;
-      }
-      .hero {
-        padding: 22px 0 44px;
-        gap: 28px;
-      }
-      .hero-eyebrow {
-        font-size: 0.75rem;
-        padding: 6px 12px;
-        gap: 6px;
-        margin-bottom: 14px;
-        max-width: 100%;
-        justify-content: center;
-        line-height: 1.45;
-      }
-      .hero-title {
-        font-size: clamp(1.65rem, 6.8vw, 2.1rem);
-        line-height: 1.3;
-        margin-bottom: 14px;
-      }
-      .hero-lead {
-        font-size: 0.94rem;
-        line-height: 1.68;
-        margin-bottom: 20px;
-      }
-      .hero-actions {
-        flex-direction: column;
-        width: 100%;
-        gap: 10px;
-        margin-bottom: 20px;
-      }
-      .btn-primary-download,
-      .btn-secondary-action {
-        width: 100%;
-        justify-content: center;
-        padding: 14px 16px;
-        font-size: 0.94rem;
-        border-radius: 14px;
-      }
-      .hero-trust-strip {
-        display: grid;
-        grid-template-columns: 1fr;
-        gap: 8px;
-        width: 100%;
-      }
-      .trust-pill {
-        justify-content: center;
-        padding: 8px 12px;
-        font-size: 0.8rem;
-      }
-      .features-grid {
-        grid-template-columns: 1fr;
-      }
-      .phone-frame {
-        width: 100%;
-        max-width: 326px;
-        border-radius: 38px;
-        padding: 11px;
-      }
-      .phone-screen {
-        border-radius: 28px;
-        padding: 14px 12px;
-        min-height: 490px;
-      }
-      .section {
-        padding: 48px 0;
-      }
-      .comparison-box,
-      .download-cta-banner,
-      .contact-card {
-        padding: 24px 18px;
-      }
-      .contact-grid {
-        grid-template-columns: 1fr;
-      }
-      .mobile-sticky-bar {
-        display: flex;
-      }
-      footer {
-        padding-bottom: 96px;
-      }
-    }
-
-    /* Platform Chooser Modal (Android APK vs iPhone IPA) */
-    .dl-modal-backdrop {
-      position: fixed;
-      inset: 0;
-      z-index: 9999;
-      background: rgba(5, 8, 15, 0.82);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 18px;
-      opacity: 0;
-      transition: opacity 0.2s ease;
-    }
-    .dl-modal-backdrop.open {
-      display: flex;
-      opacity: 1;
-    }
-    .dl-modal-card {
-      width: 100%;
-      max-width: 610px;
-      background: linear-gradient(165deg, #121928 0%, #0B0F19 100%);
-      border: 1px solid rgba(212, 175, 55, 0.38);
-      border-radius: 26px;
-      padding: 28px 26px 24px;
-      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.72), 0 0 40px rgba(212, 175, 55, 0.12);
-      position: relative;
-      max-height: 92vh;
-      overflow-y: auto;
-    }
-    .dl-modal-close {
-      position: absolute;
-      top: 18px;
-      inset-inline-end: 18px;
-      width: 36px;
-      height: 36px;
-      border-radius: 50%;
-      border: 1px solid rgba(255, 255, 255, 0.14);
-      background: rgba(255, 255, 255, 0.05);
-      color: var(--text-secondary);
-      font-size: 1.2rem;
-      line-height: 1;
-      cursor: pointer;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      transition: all 0.18s ease;
-    }
-    .dl-modal-close:hover {
-      background: rgba(212, 175, 55, 0.18);
-      color: var(--accent);
-      border-color: var(--accent);
-    }
-    .dl-platform-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 16px;
-      margin-top: 20px;
-    }
-    .dl-platform-option {
-      background: rgba(255, 255, 255, 0.03);
-      border: 1px solid rgba(255, 255, 255, 0.1);
-      border-radius: 20px;
-      padding: 20px 18px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 12px;
-      transition: transform 0.2s ease, border-color 0.2s ease, background 0.2s ease;
-      position: relative;
-    }
-    .dl-platform-option:hover,
-    .dl-platform-option.recommended {
-      border-color: rgba(212, 175, 55, 0.55);
-      background: rgba(212, 175, 55, 0.06);
-      transform: translateY(-2px);
-    }
-    .dl-detected-pill {
-      display: none;
-      align-self: flex-start;
-      font-size: 0.72rem;
-      font-weight: 800;
-      padding: 3px 10px;
-      border-radius: 999px;
-      background: rgba(16, 185, 129, 0.16);
-      border: 1px solid rgba(16, 185, 129, 0.4);
-      color: #34D399;
-    }
-    .dl-platform-option.recommended .dl-detected-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-    }
-    .dl-platform-icon {
-      width: 48px;
-      height: 48px;
-      border-radius: 14px;
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .dl-platform-icon.android {
-      background: rgba(16, 185, 129, 0.14);
-      color: #34D399;
-      border: 1px solid rgba(16, 185, 129, 0.32);
-    }
-    .dl-platform-icon.ios {
-      background: rgba(212, 175, 55, 0.14);
-      color: #FDE68A;
-      border: 1px solid rgba(212, 175, 55, 0.35);
-    }
-    .dl-platform-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      width: 100%;
-      padding: 12px 14px;
-      border-radius: 12px;
-      font-weight: 800;
-      font-size: 0.9rem;
-      text-decoration: none;
-      transition: transform 0.18s ease, box-shadow 0.18s ease;
-    }
-    .dl-platform-btn.android {
-      background: linear-gradient(135deg, #10B981, #059669);
-      color: #06130E;
-      box-shadow: 0 8px 20px rgba(16, 185, 129, 0.25);
-    }
-    .dl-platform-btn.ios {
-      background: linear-gradient(135deg, var(--accent), #B8860B);
-      color: #090D16;
-      box-shadow: 0 8px 20px rgba(212, 175, 55, 0.25);
-    }
-    .dl-platform-btn:hover {
-      transform: translateY(-1px);
-    }
-    .qr-platform-switch {
-      display: inline-flex;
-      background: rgba(255, 255, 255, 0.05);
-      border: 1px solid rgba(255, 255, 255, 0.12);
-      border-radius: 999px;
-      padding: 3px;
-      gap: 4px;
-      margin-bottom: 12px;
-    }
-    .qr-switch-btn {
-      border: none;
-      background: transparent;
-      color: var(--text-secondary);
-      font-family: var(--font-sans);
-      font-size: 0.76rem;
-      font-weight: 800;
-      padding: 5px 12px;
-      border-radius: 999px;
-      cursor: pointer;
-      transition: all 0.18s ease;
-    }
-    .qr-switch-btn.active {
-      background: var(--accent);
-      color: #090D16;
-    }
-    @media (max-width: 600px) {
-      .dl-platform-grid {
-        grid-template-columns: 1fr;
-      }
-      .dl-modal-card {
-        padding: 22px 18px 20px;
-      }
-    }
-
-    /* Viral Studio Share Cards Gallery */
-    .share-cards-grid {
-      display: grid;
-      grid-template-columns: repeat(4, 1fr);
-      gap: 18px;
-    }
-    .share-card-showcase {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 14px;
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      transition: transform 0.22s ease, border-color 0.22s ease;
-    }
-    .share-card-showcase:hover {
-      transform: translateY(-4px);
-      border-color: var(--accent);
-    }
-    .share-card-thumb {
-      width: 100%;
-      aspect-ratio: 4 / 5;
-      object-fit: cover;
-      border-radius: 12px;
-      border: 1px solid rgba(212, 175, 55, 0.22);
-      display: block;
-    }
-    .share-card-title {
-      font-family: var(--font-display);
-      font-weight: 800;
-      font-size: 0.96rem;
-      color: var(--text-primary);
-    }
-    .share-card-dl-btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 6px;
-      padding: 8px 12px;
-      border-radius: 10px;
-      background: var(--accent-soft);
-      border: 1px solid var(--border);
-      color: var(--accent);
-      text-decoration: none;
-      font-size: 0.82rem;
-      font-weight: 700;
-      transition: background 0.18s ease;
-    }
-    .share-card-dl-btn:hover {
-      background: rgba(212, 175, 55, 0.22);
-    }
-    @media (max-width: 960px) {
-      .share-cards-grid {
-        grid-template-columns: repeat(2, 1fr);
-      }
-    }
-    @media (max-width: 560px) {
-      .share-cards-grid {
-        grid-template-columns: 1fr;
-      }
-    }
-  </style>
+    ]
+  }
+  </script>
 </head>
 <body>
-  <div class="islamic-grid-overlay"></div>
+  <a class="skip-link" href="#main-content" data-i18n="skip_main">انتقل إلى المحتوى الرئيسي</a>
 
-  <!-- Sticky Header Navigation -->
-  <div class="navbar-wrap">
-    <header class="navbar">
-      <a href="#" class="brand">
-        <div class="brand-icon" aria-hidden="true">
-          <svg width="30" height="30" viewBox="0 0 24 24" fill="none">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-            <path d="M17.5 4.5L18.2 6.3L20 7L18.2 7.7L17.5 9.5L16.8 7.7L15 7L16.8 6.3L17.5 4.5Z" fill="#10B981"/>
-          </svg>
-        </div>
-        <div>
-          <div class="brand-title">Mo Alarm</div>
-          <div class="brand-subtitle" data-i18n="brand_sub">مؤذّن ومنبّه الفجر الذكي</div>
-        </div>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand-link" href="#main-content">
+        <img class="brand-icon-img" src="screenshots/app-icon.png" alt="Mo Alarm" width="42" height="42" />
+        <span class="brand-text">
+          <span class="brand-name-row">
+            <span class="brand-name">Mo Alarm</span>
+            <span class="version-pill tnum" data-version-tag>v1.4.9</span>
+          </span>
+          <span class="brand-role" data-i18n="brand_role">مؤذّن ومنبّه الفجر الذكي</span>
+        </span>
       </a>
 
-      <ul class="nav-links">
-        <li><a href="#features" data-i18n="nav_features">المميزات الذكية</a></li>
-        <li><a href="#compare" data-i18n="nav_compare">لماذا Mo Alarm؟</a></li>
-        <li><a href="#install" data-i18n="nav_install">طريقة التثبيت</a></li>
-        <li><a href="#faq" data-i18n="nav_faq">الأسئلة الشائعة</a></li>
-        <li><a href="#contact" data-i18n="nav_contact">تواصل معي</a></li>
-        <li><a href="https://github.com/Mohamedredaaa/mo-alarm" target="_blank" rel="noopener">GitHub</a></li>
-      </ul>
+      <nav aria-label="Main navigation">
+        <ul class="nav-links">
+          <li><a href="#capabilities" data-i18n="nav_capabilities">نقاط القوة</a></li>
+          <li><a href="#gallery" data-i18n="nav_gallery">شاشات التطبيق</a></li>
+          <li><a href="#share-cards" data-i18n="nav_cards">بطاقات المشاركة</a></li>
+          <li><a href="#install" data-i18n="nav_install">التحميل</a></li>
+          <li><a href="https://github.com/Mohamedredaaa/mo-alarm" target="_blank" rel="noopener">GitHub</a></li>
+        </ul>
+      </nav>
 
       <div class="nav-actions">
-        <button class="lang-toggle-btn" onclick="toggleLanguage()" id="lang-btn" type="button">
-          <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <button class="btn btn-ghost" id="lang-toggle" type="button">
+          <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="10"/>
             <line x1="2" y1="12" x2="22" y2="12"/>
             <path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/>
           </svg>
-          <span id="lang-btn-label">English</span>
+          <span id="lang-toggle-label">English</span>
         </button>
 
-        <button class="nav-cta" type="button" onclick="openDownloadModal(event)" style="border:none; cursor:pointer; font-family:var(--font-sans);">
-          <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+        <button class="btn btn-primary btn-nav-cta" type="button" data-open-download>
+          <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
             <polyline points="7 10 12 15 17 10"/>
             <line x1="12" y1="15" x2="12" y2="3"/>
           </svg>
-          <span data-i18n="nav_download">تحميل التطبيق</span>
+          <span data-i18n="nav_download">تحميل مجاني</span>
         </button>
       </div>
-    </header>
-  </div>
+    </div>
+  </header>
 
-  <main class="container">
-    <!-- HERO SECTION -->
-    <section class="hero">
-      <div class="hero-content">
-        <div class="hero-eyebrow">
-          <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-          </svg>
-          <span data-i18n="hero_badge">٣ تطبيقات في ١ • أندرويد وآيفون • بدون إعلانات أو سحب بطارية</span>
-        </div>
-
-        <h1 class="hero-title" data-i18n="hero_title">
-          صلاتك، أذكارك، <span class="gold-highlight">ومنبّه يومك الذكي</span> في تطبيق واحد خفيف
+  <main id="main-content" class="container">
+    <!-- HERO: THE DAWN SANCTUARY -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-copy">
+        <h1 class="hero-title" id="hero-heading">
+          <span data-i18n="hero_title_before">صلاتك، أذكارك، </span><span class="accent" data-i18n="hero_title_accent">ومنبّه الفجر الذي لا يُفوّت</span><span data-i18n="hero_title_after"> في تطبيق واحد هادئ</span>
         </h1>
 
-        <p class="hero-lead" data-i18n="hero_lead">
-          يغنيك <strong>Mo Alarm</strong> عن ٣ تطبيقات منفصلة؛ يجمع مواقيت الصلاة الفلكية بدون إنترنت، وحصن المسلم والسبحة التفاعلية، ومنبّه الفجر والمواعيد الذي يرتّب يومك حول صلاتك دون تعارض—بهدوء تام، وبدون أي إعلانات أو استنزاف وسخونة للبطارية.
+        <p class="hero-lead">
+          <span data-i18n="hero_lead_1">تطبيق أصلي بالكامل لكل من </span><strong data-i18n="hero_lead_strong_1">أندرويد (Kotlin Compose) وآيفون (SwiftUI)</strong><span data-i18n="hero_lead_2"> يجمع مواقيت الصلاة الفلكية بدون إنترنت، ومنظومة استيقاظ للفجر بـ 4 تحديات، و292 صوت أذان، و121 ذكراً من حصن المسلم، وبوصلة قبلة دقيقة — مجاني 100% بدون إعلانات أو تتبّع أو استنزاف للبطارية.</span>
         </p>
 
         <div class="hero-actions">
-          <button class="btn-primary-download" type="button" onclick="openDownloadModal(event)" style="border:none; cursor:pointer; font-family:var(--font-sans);">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+          <button class="btn btn-primary" type="button" data-open-download>
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+              <polyline points="7 10 12 15 17 10"/>
+              <line x1="12" y1="15" x2="12" y2="3"/>
             </svg>
-            <span data-i18n="cta_primary">تحميل التطبيق مجاناً (أندرويد &amp; أيفون)</span>
+            <span data-i18n="cta_download">تحميل التطبيق مجاناً (أندرويد &amp; آيفون)</span>
           </button>
 
-          <button class="btn-secondary-action" onclick="shareApp()" type="button">
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <a class="btn btn-secondary" href="https://github.com/Mohamedredaaa/mo-alarm" target="_blank" rel="noopener">
+            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/>
+              <path d="M9 18c-4.51 2-5-2-7-2"/>
+            </svg>
+            <span data-i18n="cta_github">عرض على GitHub</span>
+          </a>
+
+          <button class="btn btn-ghost" type="button" data-share-btn>
+            <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <circle cx="18" cy="5" r="3"/>
               <circle cx="6" cy="12" r="3"/>
               <circle cx="18" cy="19" r="3"/>
               <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
               <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
             </svg>
-            <span id="share-btn-text" data-i18n="cta_share">مشاركة الرابط مع أصدقائك</span>
+            <span data-share-label data-i18n="cta_share">مشاركة الرابط</span>
           </button>
         </div>
 
-        <div class="hero-trust-strip">
-          <span class="trust-pill">
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-              <polyline points="9 12 11 14 15 10"/>
-            </svg>
-            <span data-i18n="trust_1">صفر إعلانات وخفيف على البطارية</span>
-          </span>
-          <span class="trust-pill">
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
-            </svg>
-            <span data-i18n="trust_2">دعم شاشات 120Hz وويدجت القفل</span>
-          </span>
-          <span class="trust-pill">
-            <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <div class="hero-provenance">
+          <span class="prov-item tnum"><bdi dir="ltr" data-i18n="prov_platforms">Android 8–15 &amp; iOS 17+</bdi></span>
+          <span class="prov-item" data-i18n="prov_offline">أوفلاين 100% • صفر إعلانات</span>
+          <span class="prov-item verified tnum">
+            <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
               <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/>
               <polyline points="22 4 12 14.01 9 11.01"/>
             </svg>
-            <span data-i18n="trust_3">٢٩٢ مؤذناً و١٢١ ذكراً موثّقاً</span>
-          </span>
-          <span class="trust-pill" style="border-color: rgba(16, 185, 129, 0.35); background: rgba(16, 185, 129, 0.1);">
-            <svg class="ico" style="color: var(--accent-2);" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-              <polyline points="7 10 12 15 17 10"/>
-              <line x1="12" y1="15" x2="12" y2="3"/>
-            </svg>
-            <span data-i18n="trust_downloads">إجمالي التحميلات الرسمية: موثّق على GitHub</span>
+            <span data-downloads-stat>موثّق على GitHub Releases</span>
           </span>
         </div>
       </div>
 
-      <!-- INTERACTIVE CODED PHONE MOCKUP (WITH HIGH-PRECISION SVG ICONS) -->
-      <div class="phone-showcase-wrap">
-        <div class="phone-frame" aria-label="Mo Alarm Interactive Screen Preview">
-          <div class="phone-notch">
-            <span class="phone-notch-cam"></span>
-          </div>
-
-          <div class="phone-screen">
-            <div>
-              <div class="mock-status-row">
-                <span id="mock-version-label">Mo Alarm v1.4.9</span>
-                <span class="mock-loc-badge">
-                  <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/>
-                    <circle cx="12" cy="10" r="3"/>
-                  </svg>
-                  <span data-i18n="mock_loc">القاهرة • هيئة المساحة</span>
-                </span>
-              </div>
-
-              <!-- Screen 1: Prayers Dashboard -->
-              <div class="screen-view active" id="mock-screen-prayers">
-                <div class="mock-hero-card">
-                  <div class="mock-next-label" data-i18n="mock_next_lbl">الصلاة القادمة • الفجر</div>
-                  <div class="mock-next-prayer" data-i18n="mock_fajr_time">٠٤:١٨ ص</div>
-                  <div class="mock-countdown" id="live-countdown">03:42:19</div>
-                  <div style="font-size:0.74rem; color:#CBD5E1; margin-top:6px;" data-i18n="mock_next_sub">تحدي الاستيقاظ + دعاء بعد الأذان مفعّل</div>
-                </div>
-
-                <div class="mock-prayer-list">
-                  <div class="mock-prayer-row active-row">
-                    <span class="mock-row-label">
-                      <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 18a5 5 0 0 0-10 0"/><line x1="12" y1="2" x2="12" y2="9"/><line x1="4.22" y1="10.22" x2="5.64" y2="11.64"/><line x1="1" y1="18" x2="3" y2="18"/><line x1="21" y1="18" x2="23" y2="18"/><line x1="18.36" y1="11.64" x2="19.78" y2="10.22"/></svg>
-                      <span data-i18n="p_fajr">الفجر</span>
-                    </span>
-                    <span data-i18n="p_fajr_val">٠٤:١٨ ص • منبّه ذكي</span>
-                  </div>
-                  <div class="mock-prayer-row">
-                    <span class="mock-row-label">
-                      <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
-                      <span data-i18n="p_sunrise">الشروق</span>
-                    </span>
-                    <span data-i18n="p_sunrise_val">٠٥:٤٩ ص • إشعار</span>
-                  </div>
-                  <div class="mock-prayer-row">
-                    <span class="mock-row-label">
-                      <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg>
-                      <span data-i18n="p_dhuhr">الظهر</span>
-                    </span>
-                    <span data-i18n="p_dhuhr_val">١١:٥٤ ص • أذان كامل</span>
-                  </div>
-                  <div class="mock-prayer-row">
-                    <span class="mock-row-label">
-                      <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="M20 12h2"/><path d="m19.07 4.93-1.41 1.41"/><path d="M15.947 12.65a4 4 0 0 0-5.925-4.128"/><path d="M13 22H7a5 5 0 1 1 4.9-6H13a3 3 0 0 1 0 6Z"/></svg>
-                      <span data-i18n="p_asr">العصر</span>
-                    </span>
-                    <span data-i18n="p_asr_val">٠٣:٢٩ م • أذان كامل</span>
-                  </div>
-                  <div class="mock-prayer-row">
-                    <span class="mock-row-label">
-                      <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 18a5 5 0 0 0-10 0"/><line x1="12" y1="9" x2="12" y2="2"/><line x1="4.22" y1="10.22" x2="5.64" y2="11.64"/><line x1="1" y1="18" x2="23" y2="18"/></svg>
-                      <span data-i18n="p_maghrib">المغرب</span>
-                    </span>
-                    <span data-i18n="p_maghrib_val">٠٦:١٩ م • أذان + دعاء</span>
-                  </div>
-                  <div class="mock-prayer-row">
-                    <span class="mock-row-label">
-                      <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-                      <span data-i18n="p_isha">العشاء</span>
-                    </span>
-                    <span data-i18n="p_isha_val">٠٧:٣٩ م • أذان كامل</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Screen 2: Fajr Wake-Up Challenge -->
-              <div class="screen-view" id="mock-screen-alarm">
-                <div class="mock-hero-card" style="border-color:#10B981;">
-                  <div class="mock-next-label" style="color:#10B981;" data-i18n="s2_tag">منبّه الفجر الذكي</div>
-                  <div class="mock-next-prayer" data-i18n="s2_title">تحدّي الاستيقاظ</div>
-                  <div style="font-size:0.82rem; color:#E2E8F0; margin-top:6px;" data-i18n="s2_sub">
-                    لا يتوقف الرنين حتى تحلّ المسألة الحسابية أو تكمل هزّ الهاتف لضمان استيقاظك الكامل
-                  </div>
-                </div>
-                <div class="mock-prayer-list">
-                  <div class="mock-prayer-row active-row">
-                    <span class="mock-row-label">
-                      <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="16" y1="14" x2="16" y2="18"/><path d="M16 10h.01M12 10h.01M8 10h.01M12 14h.01M8 14h.01M12 18h.01M8 18h.01"/></svg>
-                      <span data-i18n="s2_r1_k">مسألة: (١٤ × ٣) + ٨ = ؟</span>
-                    </span>
-                    <span data-i18n="s2_r1_v">٥٠</span>
-                  </div>
-                  <div class="mock-prayer-row">
-                    <span class="mock-row-label">
-                      <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07"/></svg>
-                      <span data-i18n="s2_r2_k">صوت متدرّج تصاعدي</span>
-                    </span>
-                    <span data-i18n="s2_r2_v">٢٥٪ ← ١٠٠٪</span>
-                  </div>
-                  <div class="mock-prayer-row">
-                    <span class="mock-row-label">
-                      <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
-                      <span data-i18n="s2_r3_k">اقلب الهاتف لكتم الصوت المؤقت</span>
-                    </span>
-                    <span data-i18n="s2_r3_v">مفعّل</span>
-                  </div>
-                  <div class="mock-prayer-row">
-                    <span class="mock-row-label">
-                      <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
-                      <span data-i18n="s2_r4_k">صامت تلقائي في المسجد</span>
-                    </span>
-                    <span data-i18n="s2_r4_v">٢٥ دقيقة</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Screen 3: Adhkar & Insights -->
-              <div class="screen-view" id="mock-screen-adhkar">
-                <div class="mock-hero-card">
-                  <div class="mock-next-label" data-i18n="s3_tag">١٢١ ذكراً في ٦ أقسام</div>
-                  <div class="mock-next-prayer" data-i18n="s3_title">٣٠ يوماً من المواظبة</div>
-                  <div style="font-size:0.8rem; color:#CBD5E1; margin-top:4px;" data-i18n="s3_sub">سبحة إلكترونية (٠–١٠٠) بتغذية لمسية + إحصائيات شهرية</div>
-                </div>
-                <div class="mock-prayer-list">
-                  <div class="mock-prayer-row active-row">
-                    <span class="mock-row-label">
-                      <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="3" r="1.5"/><circle cx="19" cy="7" r="1.5"/><circle cx="5" cy="7" r="1.5"/></svg>
-                      <span data-i18n="s3_r1_k">أذكار ما بعد الصلاة</span>
-                    </span>
-                    <span data-i18n="s3_r1_v">٣٣ / ٣٣</span>
-                  </div>
-                  <div class="mock-prayer-row">
-                    <span class="mock-row-label">
-                      <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M2 12h2M20 12h2"/></svg>
-                      <span data-i18n="s3_r2_k">أذكار الصباح والمساء</span>
-                    </span>
-                    <span data-i18n="s3_r2_v">تذكير تلقائي</span>
-                  </div>
-                  <div class="mock-prayer-row">
-                    <span class="mock-row-label">
-                      <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
-                      <span data-i18n="s3_r3_k">تذكير صيام الإثنين والخميس</span>
-                    </span>
-                    <span data-i18n="s3_r3_v">مع منبّه سحور</span>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Screen 4: Qibla -->
-              <div class="screen-view" id="mock-screen-qibla">
-                <div class="mock-hero-card">
-                  <div class="mock-next-label" data-i18n="s4_tag">بوصلة القبلة الفلكية</div>
-                  <div class="mock-next-prayer" data-i18n="s4_title">١٣٦.٢° جنوب شرق</div>
-                  <div style="font-size:0.8rem; color:#10B981; margin-top:4px;" data-i18n="s4_sub">✓ الهاتف متّجه نحو الكعبة المشرفة</div>
-                </div>
-                <div style="display:grid; place-items:center; padding:24px 0;">
-                  <div style="width:152px; height:152px; border-radius:50%; border:2.5px solid #D4AF37; display:grid; place-items:center; box-shadow:0 0 32px rgba(212,175,55,0.22); position:relative;">
-                    <!-- Precision Vector Kaaba & Compass Needle SVG -->
-                    <svg width="68" height="68" viewBox="0 0 64 64" fill="none">
-                      <polygon points="32,6 37,20 27,20" fill="#10B981"/>
-                      <path d="M16 24L32 17L48 24V48L32 55L16 48V24Z" fill="#141C2E" stroke="#D4AF37" stroke-width="2.5" stroke-linejoin="round"/>
-                      <path d="M16 31L32 37L48 31" stroke="#D4AF37" stroke-width="3" stroke-linecap="round"/>
-                      <path d="M32 37V55" stroke="#D4AF37" stroke-width="2"/>
-                    </svg>
-                  </div>
-                </div>
-              </div>
-            </div>
-
-            <!-- Interactive Screen Switcher inside Phone -->
-            <div class="phone-bottom-tabs">
-              <button class="phone-tab-btn active" onclick="showMockScreen('prayers', this)" data-i18n="tab_prayers" type="button">المواقيت</button>
-              <button class="phone-tab-btn" onclick="showMockScreen('alarm', this)" data-i18n="tab_alarm" type="button">منبّه الفجر</button>
-              <button class="phone-tab-btn" onclick="showMockScreen('adhkar', this)" data-i18n="tab_adhkar" type="button">الأذكار</button>
-              <button class="phone-tab-btn" onclick="showMockScreen('qibla', this)" data-i18n="tab_qibla" type="button">القبلة</button>
-            </div>
+      <!-- INTERACTIVE REAL-APP LIVE STAGE (SINGLE ACTIVE IMG, ZERO DOUBLE BEZEL) -->
+      <div class="hero-stage" aria-label="Live v1.4.9 app preview">
+        <div class="phone-bezel">
+          <div class="phone-viewport">
+            <img
+              class="phone-active-img"
+              id="hero-phone-img"
+              src="screenshots/01-prayer-dashboard.png"
+              alt="Mo Alarm v1.4.9 Prayer Times Dashboard"
+              width="464"
+              height="981"
+              fetchpriority="high"
+            />
           </div>
         </div>
-        <div style="font-size:0.82rem; color:var(--text-secondary); display:inline-flex; align-items:center; gap:7px;">
-          <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <rect x="5" y="2" width="14" height="20" rx="2" ry="2"/>
-            <line x1="12" y1="18" x2="12.01" y2="18"/>
-          </svg>
-          <span data-i18n="phone_hint">اضغط على التبويبات أسفل شاشة الهاتف لمعاينة شاشات التطبيق</span>
+
+        <div class="screen-tabs" role="tablist" data-phone-tablist aria-label="Preview screens">
+          <button
+            class="screen-tab"
+            type="button"
+            role="tab"
+            aria-selected="true"
+            data-src-ar="screenshots/01-prayer-dashboard.png"
+            data-src-en="screenshots/09-english-dashboard-ltr.png"
+            data-alt-ar="لقطة شاشة مواقيت الصلاة في Mo Alarm v1.4.9"
+            data-alt-en="Mo Alarm v1.4.9 Prayer Times Dashboard"
+            data-caption-ar="لقطة حية من الإصدار v1.4.9 • لوحة المواقيت والعدّاد المباشر"
+            data-caption-en="Live v1.4.9 capture • Prayer schedule & live countdown"
+            data-i18n="tab_prayers"
+          >المواقيت</button>
+          <button
+            class="screen-tab"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            tabindex="-1"
+            data-src-ar="screenshots/03-fajr-wakeup-challenge.png"
+            data-src-en="screenshots/03-fajr-wakeup-challenge.png"
+            data-alt-ar="شاشة منبّه الفجر الكاملة وحارس الشروق"
+            data-alt-en="Mo Alarm v1.4.9 Full-Screen Fajr Wake-Up Lock Screen"
+            data-caption-ar="شاشة الفجر الكاملة مع حارس الشروق والغفوة الذكية"
+            data-caption-en="Full-screen Fajr lock screen with Sunrise Guard & Smart Snooze"
+            data-i18n="tab_fajr"
+          >الفجر</button>
+          <button
+            class="screen-tab"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            tabindex="-1"
+            data-src-ar="screenshots/06-adhkar-and-tasbih.png"
+            data-src-en="screenshots/06-adhkar-and-tasbih.png"
+            data-alt-ar="121 ذكراً من حصن المسلم والسبحة التفاعلية"
+            data-alt-en="Mo Alarm v1.4.9 121 Adhkar & Hisn Al-Muslim"
+            data-caption-ar="121 ذكراً من حصن المسلم مع بحث فوري وسبحة تفاعلية"
+            data-caption-en="121 authentic Hisn Al-Muslim Adhkar, search & haptic Tasbih"
+            data-i18n="tab_adhkar"
+          >الأذكار</button>
+          <button
+            class="screen-tab"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            tabindex="-1"
+            data-src-ar="screenshots/04-qibla-and-streak.png"
+            data-src-en="screenshots/04-qibla-and-streak.png"
+            data-alt-ar="بوصلة القبلة الفلكية والمسافة إلى مكة"
+            data-alt-en="Mo Alarm v1.4.9 Offline Qibla Compass"
+            data-caption-ar="بوصلة القبلة الفلكية أوفلاين مع زاوية الدوران والمسافة لمكة"
+            data-caption-en="Offline Qibla compass with live turn guide & distance to Makkah"
+            data-i18n="tab_qibla"
+          >القبلة</button>
         </div>
+
+        <p class="stage-caption" id="stage-caption">لقطة حية من الإصدار v1.4.9 • لوحة المواقيت والعدّاد المباشر</p>
       </div>
     </section>
 
-    <!-- 6 SIGNATURE FEATURES SECTION (WITH CUSTOM DUOTONE VECTOR SVG ICONS & REAL NUMBERS) -->
-    <section class="section" id="features">
-      <div class="section-header">
-        <span class="section-tag" data-i18n="feat_tag">الإصدار v1.4.9 • ٨ منظومات ذكية</span>
-        <h2 class="section-title" data-i18n="feat_title">كل ما يحتاجه المسلم للاستيقاظ والخشوع في تطبيق واحد</h2>
-        <p class="section-subtitle" data-i18n="feat_sub">
-          تم تطوير كل ميزة بعناية فائقة لتعمل بدون إنترنت وبدون استنزاف للبطارية، مع توافق كامل مع أندرويد 8.0 حتى أندرويد 15.
-        </p>
+    <!-- PROOF STRIP -->
+    <section class="proof-band" aria-label="Product and engineering metrics">
+      <div class="proof-cell">
+        <div class="proof-value tnum" data-i18n="proof_1_val">292 صوت أذان</div>
+        <div class="proof-label" data-i18n="proof_1_lbl">تعمل أوفلاين + دعاء تلقائي بعد الأذان وتحكم مستقل لكل صلاة</div>
+      </div>
+      <div class="proof-cell">
+        <div class="proof-value mint tnum" data-i18n="proof_2_val">121 ذكراً موثّقاً</div>
+        <div class="proof-label" data-i18n="proof_2_lbl">6 أقسام من حصن المسلم + قارئ صفحات + سبحة تفاعلية</div>
+      </div>
+      <div class="proof-cell">
+        <div class="proof-value tnum" data-i18n="proof_3_val">210+ اختبار آلي</div>
+        <div class="proof-label" data-i18n="proof_3_lbl">162 ملف Kotlin و71 ملف Swift ببنية نظيفة تحت 350 سطراً</div>
+      </div>
+      <div class="proof-cell">
+        <div class="proof-value mint" data-i18n="proof_4_val">صفر إعلانات</div>
+        <div class="proof-label" data-i18n="proof_4_lbl">حساب فلكي محلي بالكامل بدون حسابات سحابية أو سحب بطارية</div>
+      </div>
+    </section>
+
+    <!-- EDITORIAL CAPABILITY CHAPTERS (ASMMETRIC EVIDENCE-LED LAYOUT) -->
+    <section class="section" id="capabilities" aria-labelledby="cap-heading">
+      <div class="section-head">
+        <h2 class="section-title" id="cap-heading" data-i18n="cap_title">هندسة موثوقية مصممة لوقت الفجر والخشوع اليومي</h2>
+        <p class="section-desc" data-i18n="cap_desc">لم يُبنَ Mo Alarm كإشعارات عادية تُلغى في وضع السكون، بل كمنظومة منبّه وعبادة متكاملة تحترم هدوء الفجر وتعمل بدقة في السفر وبعد إغلاق الهاتف.</p>
       </div>
 
-      <div class="features-grid">
-        <!-- 01: Fajr Wake-Up Challenges -->
-        <article class="feature-card">
-          <span class="feature-num" data-i18n="f1_num">٠١</span>
-          <div class="feature-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="13" r="8" fill="currentColor" fill-opacity="0.12"/>
-              <circle cx="12" cy="13" r="8"/>
-              <path d="M12 9v4l2.5 2.5"/>
-              <path d="M5 3 2 6"/>
-              <path d="m22 6-3-3"/>
-              <path d="M6.38 18.7 4 21"/>
-              <path d="M17.64 18.67 20 21"/>
-            </svg>
+      <div class="chapter-stack">
+        <!-- Chapter 1: Zero-Miss Fajr & Alarm Health -->
+        <article class="chapter-row is-featured">
+          <div class="chapter-body">
+            <h3 class="chapter-heading">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="13" r="8"/>
+                <path d="M12 9v4l2 2"/>
+                <path d="M5 3 2 6"/>
+                <path d="m22 6-3-3"/>
+              </svg>
+              <span data-i18n="ch1_title">منبّه فجر لا يُفوّت مع تشخيص جاهزية 100%</span>
+            </h3>
+            <p class="chapter-copy" data-i18n="ch1_copy">يعتمد التطبيق على جدولة النظام الدقيقة AlarmClock لتجاوز قيود البطارية، مع شاشة أذان كاملة لجميع الصلوات الخمس، وبطاقة فحص جاهزية تعرض المنبّه القادم المسجّل فعلياً بالنظام وسجل دقة آخر 5 تنبيهات.</p>
+            <ul class="spec-bullets">
+              <li>
+                <svg class="ico-sm check-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="ch1_b1">4 تحديات استيقاظ غير قابلة للتجاوز: السحب (الافتراضي)، المعادلات الحسابية، هزّ الهاتف، أو تحدي الذكر.</span>
+              </li>
+              <li>
+                <svg class="ico-sm check-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="ch1_b2">حارس الشروق للغفوة الذكية + فحص التأكد من الاستيقاظ بعد 5 دقائق لمنع العودة للنوم.</span>
+              </li>
+              <li>
+                <svg class="ico-sm check-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="ch1_b3">حماية AlarmStalenessPolicy تمنع انفجار التنبيهات المتراكمة بعد إغلاق الهاتف لأيام، مع حارس صوتي 3.5 ثوانٍ.</span>
+              </li>
+            </ul>
           </div>
-          <h3 class="feature-title" data-i18n="f1_title">منبّه الفجر بـ ٤ تحديات استيقاظ</h3>
-          <p class="feature-desc" data-i18n="f1_desc">
-            اختر بين المعادلات الحسابية، هزّ الهاتف، تحدي الذكر، أو السحب للاستيقاظ، مع التحقق من الاستيقاظ بعد الفجر بـ ٥ دقائق وصوت تصاعدي هادئ يبدأ من ٢٥٪.
-          </p>
-          <span class="feature-badge" data-i18n="f1_badge">لا مزيد من تفويت الفجر</span>
+
+          <div class="chapter-media">
+            <div class="dual-phones">
+              <div class="shot-frame">
+                <img src="screenshots/03-fajr-wakeup-challenge.png" alt="Fajr Wake-Up Challenge Screen" width="464" height="981" loading="lazy" />
+              </div>
+              <div class="shot-frame">
+                <img src="screenshots/08-alarm-health-diagnostics.png" alt="100% Alarm Health Diagnostics" width="464" height="981" loading="lazy" />
+              </div>
+            </div>
+          </div>
         </article>
 
-        <!-- 02: Mosque Auto-Silent -->
-        <article class="feature-card">
-          <span class="feature-num" data-i18n="f2_num">٠٢</span>
-          <div class="feature-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9" fill="currentColor" fill-opacity="0.12"/>
-              <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
-              <path d="M8.66 3.69A6 6 0 0 1 18 8c0 2.68.67 4.78 1.41 6.32"/>
-              <path d="M6 8c0 7-3 9-3 9h11"/>
-              <line x1="2" y1="2" x2="22" y2="22"/>
-            </svg>
+        <!-- Chapter 2: Audio Studio, Mosque DND & Conflict Guard -->
+        <article class="chapter-row is-reversed">
+          <div class="chapter-body">
+            <h3 class="chapter-heading">
+              <svg class="ico mint" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
+                <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
+                <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
+              </svg>
+              <span data-i18n="ch2_title">استوديو صوت مستقل لكل صلاة وحارس تعارض المواعيد</span>
+            </h3>
+            <p class="chapter-copy" data-i18n="ch2_copy">خصّص لكل صلاة مؤذّنها من مكتبة 292 صوتاً أو ملفاً من هاتفك، وحدّد مستوى الصوت والتدرّج ووقت الإقامة بدقة، مع منبّهات يومية جاهزة تتفادى التعارض مع وقت الصلاة تلقائياً.</p>
+            <ul class="spec-bullets">
+              <li>
+                <svg class="ico-sm check-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="ch2_b1">مستوى صوت مستقل لكل صلاة (25%–100%) مع رفع تدريجي هادئ وكتم فوري بقلب الهاتف (مع تأكيد 5 قراءات ضد الكتم الخطأ).</span>
+              </li>
+              <li>
+                <svg class="ico-sm check-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="ch2_b2">وضع صلاة الجمعة الذكي (20–90 د) وصامت المسجد التلقائي (10–60 د) مع عودة تلقائية للصوت.</span>
+              </li>
+              <li>
+                <svg class="ico-sm check-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="ch2_b3">قوالب منبّهات يومية بلمسة واحدة (العمل، القيلولة، الدواء، المراجعة) مع تنبيه ذكي عند التعارض مع الأذان أو الإقامة.</span>
+              </li>
+            </ul>
           </div>
-          <h3 class="feature-title" data-i18n="f2_title">الصامت التلقائي في المسجد والجمعة</h3>
-          <p class="feature-desc" data-i18n="f2_desc">
-            يحوّل الهاتف للوضع الصامت تلقائياً وقت الصلاة (١٠–٦٠ دقيقة) أو خطبة الجمعة (٢٠–٩٠ دقيقة) ويعيد الصوت فور الانتهاء مع تذكير بدعاء الذهاب للمسجد.
-          </p>
-          <span class="feature-badge" data-i18n="f2_badge">خشوع بلا إزعاج</span>
+
+          <div class="chapter-media">
+            <div class="dual-phones">
+              <div class="shot-frame">
+                <img src="screenshots/07-prayer-audio-iqamah.png" alt="Per-Prayer Audio and Iqamah Studio" width="464" height="981" loading="lazy" />
+              </div>
+              <div class="shot-frame">
+                <img src="screenshots/02-alarms-and-mosque-silent.png" alt="Daily Alarm Presets and Prayer Conflict Guard" width="464" height="981" loading="lazy" />
+              </div>
+            </div>
+          </div>
         </article>
 
-        <!-- 03: Auto Audio Dua After Adhan & 292 Adhan Voices -->
-        <article class="feature-card">
-          <span class="feature-num" data-i18n="f3_num">٠٣</span>
-          <div class="feature-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5" fill="currentColor" fill-opacity="0.14"/>
-              <polygon points="11 5 6 9 2 9 2 15 6 15 11 19 11 5"/>
-              <path d="M15.54 8.46a5 5 0 0 1 0 7.07"/>
-              <path d="M19.07 4.93a10 10 0 0 1 0 14.14"/>
-            </svg>
+        <!-- Chapter 3: Offline Astronomy, Widgets & Nocturne Solace -->
+        <article class="chapter-row">
+          <div class="chapter-body">
+            <h3 class="chapter-heading">
+              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="3" width="7" height="7" rx="1"/>
+                <rect x="14" y="3" width="7" height="7" rx="1"/>
+                <rect x="14" y="14" width="7" height="7" rx="1"/>
+                <rect x="3" y="14" width="7" height="7" rx="1"/>
+              </svg>
+              <span data-i18n="ch3_title">دقة فلكية أوفلاين، ويدجت شفاف، ونظام ألوان Nocturne Solace</span>
+            </h3>
+            <p class="chapter-copy" data-i18n="ch3_copy">حساب فلكي محلي لـ 5 هيئات عالمية مع التوقيت الصيفي والشتوي المصري (قانون 24 لسنة 2023)، وتحديث تلقائي ذكي للموقع عند السفر، وويدجت شفاف للرئيسية وشاشة القفل متوافق مع أندرويد وآيفون.</p>
+            <ul class="spec-bullets">
+              <li>
+                <svg class="ico-sm check-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="ch3_b1">عدّاد ثلاثي المراحل (قبل الأذان ← الإقامة ← انتهاء وقت الصلاة) على الشاشة الرئيسية والويدجت وDynamic Island.</span>
+              </li>
+              <li>
+                <svg class="ico-sm check-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="ch3_b2">واجهة داكنة مريحة للعين وقت الفجر بتباين WCAG AA/AAA (8.47:1)، أرقام جدولية ثابتة tnum، ووضع الخط الكبير.</span>
+              </li>
+              <li>
+                <svg class="ico-sm check-ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg>
+                <span data-i18n="ch3_b3">نظام تحديث داخلي OTA يتحقق من بصمة الشهادة SHA-256 ونطاق GitHub الرسمي قبل أي تثبيت.</span>
+              </li>
+            </ul>
           </div>
-          <h3 class="feature-title" data-i18n="f3_title">دعاء تلقائي بعد الأذان و٢٩٢ صوت أذان</h3>
-          <p class="feature-desc" data-i18n="f3_desc">
-            تشغيل دعاء ما بعد الأذان تلقائياً فور انتهاء الأذان، مع مكتبة تضم ٢٩٢ تسجيلاً لأشهر المؤذنين وإمكانية تخصيص مستوى الصوت لكل صلاة من ٢٥٪ إلى ١٠٠٪.
-          </p>
-          <span class="feature-badge" data-i18n="f3_badge">٢٩٢ صوت أذان نقي</span>
-        </article>
 
-        <!-- 04: Flip-to-Mute Sensor -->
-        <article class="feature-card">
-          <span class="feature-num" data-i18n="f4_num">٠٤</span>
-          <div class="feature-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="5" y="2" width="14" height="20" rx="2.5" fill="currentColor" fill-opacity="0.12"/>
-              <rect x="5" y="2" width="14" height="20" rx="2.5"/>
-              <path d="M9 9c1.5-2 4.5-2 6 0"/>
-              <polyline points="15 6 15 9 12 9"/>
-              <line x1="12" y1="18" x2="12.01" y2="18"/>
-            </svg>
+          <div class="chapter-media">
+            <div class="widget-stack">
+              <div class="wide-artifact">
+                <img src="screenshots/05-home-widget-bar.png" alt="2x1 Transparent Home Screen Prayer Widget" width="760" height="240" loading="lazy" />
+              </div>
+              <div class="wide-artifact">
+                <img src="screenshots/design-system-and-lockscreen.png" alt="Nocturne Solace Design System and Lock Screen Grid" width="1600" height="580" loading="lazy" />
+              </div>
+            </div>
           </div>
-          <h3 class="feature-title" data-i18n="f4_title">اقلب الهاتف لكتم الصوت المؤقت</h3>
-          <p class="feature-desc" data-i18n="f4_desc">
-            حسّاس ذكي يتيح لك كتم صوت الأذان أو المنبّه فوراً بمجرد قلب الهاتف على وجهه على الطاولة أو الضغط على أزرار الصوت، مع حماية ذكية أثناء المكالمات.
-          </p>
-          <span class="feature-badge" data-i18n="f4_badge">تحكّم طبيعي فوري</span>
-        </article>
-
-        <!-- 05: Sunnah Fasting & Suhoor -->
-        <article class="feature-card">
-          <span class="feature-num" data-i18n="f5_num">٠٥</span>
-          <div class="feature-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" fill="currentColor" fill-opacity="0.14"/>
-              <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
-              <path d="M16.5 4.5L17.3 6.5L19.3 7.3L17.3 8.1L16.5 10.1L15.7 8.1L13.7 7.3L15.7 6.5L16.5 4.5Z"/>
-            </svg>
-          </div>
-          <h3 class="feature-title" data-i18n="f5_title">تذكير صيام السنّة ومنبّه السحور</h3>
-          <p class="feature-desc" data-i18n="f5_desc">
-            تنبيهات مسائية ذكية لصيام الإثنين والخميس والأيام البيض وعاشوراء وعرفة، مع جدولة منبّه السحور تلقائياً قبل أذان الفجر بضغطة واحدة.
-          </p>
-          <span class="feature-badge" data-i18n="f5_badge">تقويم هجري ذكي</span>
-        </article>
-
-        <!-- 06: 121 Adhkar & 30-Day Insights -->
-        <article class="feature-card">
-          <span class="feature-num" data-i18n="f6_num">٠٦</span>
-          <div class="feature-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-              <rect x="3" y="12" width="4" height="8" rx="1" fill="currentColor" fill-opacity="0.15"/>
-              <rect x="10" y="8" width="4" height="12" rx="1" fill="currentColor" fill-opacity="0.15"/>
-              <rect x="17" y="4" width="4" height="16" rx="1" fill="currentColor" fill-opacity="0.15"/>
-            </svg>
-          </div>
-          <h3 class="feature-title" data-i18n="f6_title">١٢١ ذكراً وإحصائيات ٣٠ يوماً</h3>
-          <p class="feature-desc" data-i18n="f6_desc">
-            ١٢١ ذكراً موثّقاً في ٦ أقسام (بعد الصلاة، أذكار الصلاة، المسجد، الصباح، المساء، النوم) مع سبحة إلكترونية ولوحة إحصائيات شهرية لآخر ٣٠ يوماً.
-          </p>
-          <span class="feature-badge" data-i18n="f6_badge">١٢١ ذكراً في ٦ أقسام</span>
-        </article>
-
-        <!-- 07: Quick Daily Alarms & Smart Prayer-Conflict Guard -->
-        <article class="feature-card">
-          <span class="feature-num" data-i18n="f7_num">٠٧</span>
-          <div class="feature-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="12" cy="13" r="8" fill="currentColor" fill-opacity="0.12"/>
-              <circle cx="12" cy="13" r="8"/>
-              <path d="M12 9v4l3 1.5"/>
-              <path d="M9 2h6"/>
-            </svg>
-          </div>
-          <h3 class="feature-title" data-i18n="f7_title">منبّهات يومية بلمسة + حارس تعارض الصلاة</h3>
-          <p class="feature-desc" data-i18n="f7_desc">
-            ٤ قوالب جاهزة بضغطة واحدة (العمل ٧:٣٠ ص، قيلولة بعد الظهر، دواء بعد العصر، مراجعة مسائية) مع تنبيه ذكي يمنع تعارض منبهك مع وقت الأذان أو الإقامة ويقترح الموعد الأنسب.
-          </p>
-          <span class="feature-badge" data-i18n="f7_badge">منبّه يومي بدون تعارض</span>
-        </article>
-
-        <!-- 08: Studio Share Cards & Per-Prayer Volume -->
-        <article class="feature-card">
-          <span class="feature-num" data-i18n="f8_num">٠٨</span>
-          <div class="feature-icon" aria-hidden="true">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-              <circle cx="18" cy="5" r="3" fill="currentColor" fill-opacity="0.16"/>
-              <circle cx="6" cy="12" r="3" fill="currentColor" fill-opacity="0.16"/>
-              <circle cx="18" cy="19" r="3" fill="currentColor" fill-opacity="0.16"/>
-              <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/>
-              <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
-            </svg>
-          </div>
-          <h3 class="feature-title" data-i18n="f8_title">بطاقات مشاركة فاخرة + صوت مستقل لكل صلاة</h3>
-          <p class="feature-desc" data-i18n="f8_desc">
-            ولّد بطاقات استوديو 1080×1350 للمواقيت والأذكار وصيام السنّة ويوم الجمعة للمشاركة الفورية، مع تحكم مستقل في مستوى صوت كل صلاة (١٠٪–١٠٠٪) وتدرّج تصاعدي هادئ.
-          </p>
-          <span class="feature-badge" data-i18n="f8_badge">ذكّر غيرك ولك الأجر</span>
         </article>
       </div>
     </section>
 
-    <!-- VIRAL STUDIO SHARE CARDS GALLERY -->
-    <section class="section" id="share-cards">
-      <div class="section-header">
-        <span class="section-tag" data-i18n="sc_tag">بطاقات مشاركة استوديو 1080×1350</span>
-        <h2 class="section-title" data-i18n="sc_title">ذكّر غيرك ولك الأجر — ٨ تصاميم طبيعية + صورة من اختيارك</h2>
-        <p class="section-subtitle" data-i18n="sc_sub">
-          يولّد التطبيق ٨ خلفيات طبيعية ومعمارية جاهزة ويتيح لك اختيار أي صورة من جهازك مع ضبط تلقائي لمكان الآية أو الحديث وتباين الخط حتى لا تختفي معالم الصورة — بدون شريط إعلاني سفلي.
-        </p>
+    <!-- 8-SCREEN LIVE GALLERY -->
+    <section class="section" id="gallery" aria-labelledby="gal-heading">
+      <div class="section-head">
+        <h2 class="section-title" id="gal-heading" data-i18n="gal_title">لقطات حقيقية من الإصدار v1.4.9 داخل التطبيق</h2>
+        <p class="section-desc" data-i18n="gal_desc">كل شاشة أدناه مأخوذة مباشرة من التطبيق الحقيقي بالعربية (RTL) والإنجليزية (LTR) بدون أي تصاميم وهمية.</p>
+      </div>
+
+      <div class="gallery-grid">
+        <figure class="gallery-figure">
+          <img src="screenshots/01-prayer-dashboard.png" alt="Prayer Dashboard RTL" width="464" height="981" loading="lazy" />
+          <figcaption>
+            <span class="gallery-cap-title" data-i18n="g1_t">لوحة المواقيت (عربي RTL)</span>
+            <span class="gallery-cap-sub" data-i18n="g1_s">العدّاد المباشر ومتابعة الصلوات</span>
+          </figcaption>
+        </figure>
+        <figure class="gallery-figure">
+          <img src="screenshots/02-alarms-and-mosque-silent.png" alt="Alarms and Prayer Conflict Guard" width="464" height="981" loading="lazy" />
+          <figcaption>
+            <span class="gallery-cap-title" data-i18n="g2_t">المنبّهات وحارس التعارض</span>
+            <span class="gallery-cap-sub" data-i18n="g2_s">منبّه الفجر وقوالب اليوم السريعة</span>
+          </figcaption>
+        </figure>
+        <figure class="gallery-figure">
+          <img src="screenshots/03-fajr-wakeup-challenge.png" alt="Full-Screen Fajr Wake-Up" width="464" height="981" loading="lazy" />
+          <figcaption>
+            <span class="gallery-cap-title" data-i18n="g3_t">شاشة الفجر الكاملة</span>
+            <span class="gallery-cap-sub" data-i18n="g3_s">تحدي الاستيقاظ وحارس الشروق</span>
+          </figcaption>
+        </figure>
+        <figure class="gallery-figure">
+          <img src="screenshots/04-qibla-and-streak.png" alt="Offline Qibla Compass" width="464" height="981" loading="lazy" />
+          <figcaption>
+            <span class="gallery-cap-title" data-i18n="g4_t">بوصلة القبلة الفلكية</span>
+            <span class="gallery-cap-sub" data-i18n="g4_s">الاتجاه الدقيق والمسافة لمكة</span>
+          </figcaption>
+        </figure>
+        <figure class="gallery-figure">
+          <img src="screenshots/06-adhkar-and-tasbih.png" alt="121 Adhkar and Hisn Al-Muslim" width="464" height="981" loading="lazy" />
+          <figcaption>
+            <span class="gallery-cap-title" data-i18n="g5_t">121 ذكراً وحصن المسلم</span>
+            <span class="gallery-cap-sub" data-i18n="g5_s">بحث فوري ومفضلة وسبحة تفاعلية</span>
+          </figcaption>
+        </figure>
+        <figure class="gallery-figure">
+          <img src="screenshots/07-prayer-audio-iqamah.png" alt="Per-Prayer Audio and Iqamah Studio" width="464" height="981" loading="lazy" />
+          <figcaption>
+            <span class="gallery-cap-title" data-i18n="g6_t">استوديو الصوت والإقامة</span>
+            <span class="gallery-cap-sub" data-i18n="g6_s">292 مؤذناً وتخصيص لكل صلاة</span>
+          </figcaption>
+        </figure>
+        <figure class="gallery-figure">
+          <img src="screenshots/08-alarm-health-diagnostics.png" alt="100% Alarm Health Diagnostics" width="464" height="981" loading="lazy" />
+          <figcaption>
+            <span class="gallery-cap-title" data-i18n="g7_t">جاهزية المنبّه 100%</span>
+            <span class="gallery-cap-sub" data-i18n="g7_s">فحص النظام وسجل الدقة والتحديث</span>
+          </figcaption>
+        </figure>
+        <figure class="gallery-figure">
+          <img src="screenshots/09-english-dashboard-ltr.png" alt="Native English LTR Prayer Dashboard" width="464" height="981" loading="lazy" />
+          <figcaption>
+            <span class="gallery-cap-title" data-i18n="g8_t">النسخة الإنجليزية (LTR)</span>
+            <span class="gallery-cap-sub" data-i18n="g8_s">تطابق كامل في التصميم والاتجاه</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- STUDIO SHARE CARDS -->
+    <section class="section" id="share-cards" aria-labelledby="cards-heading">
+      <div class="section-head">
+        <h2 class="section-title" id="cards-heading" data-i18n="cards_title">بطاقات مشاركة استوديو 1080×1350 تُولّد محلياً</h2>
+        <p class="section-desc" data-i18n="cards_desc">محرك رسم محلي على الهاتف يحلّل إضاءة الصورة وتكوينها تلقائياً لوضع الآية أو المواقيت بوضوح تام عبر 8 خلفيات طبيعية أو أي صورة من جهازك — بدون علامات مائية.</p>
       </div>
 
       <div class="share-cards-grid">
-        <article class="share-card-showcase">
-          <img class="share-card-thumb" src="screenshots/share-cards/share-card-prayer-times.png" alt="بطاقة مواقيت الصلاة اليومية" loading="lazy" />
-          <div class="share-card-title" data-i18n="sc_c1_title">مواقيت الصلاة اليومية</div>
-          <a class="share-card-dl-btn" href="screenshots/share-cards/share-card-prayer-times.png" download="mo-alarm-prayer-times.png" data-i18n="sc_dl_btn">تنزيل البطاقة (PNG)</a>
+        <article class="share-card-item">
+          <img class="share-card-thumb" src="screenshots/share-cards/share-card-prayer-times.png" alt="Daily Prayer Timetable Share Card" width="1080" height="1350" loading="lazy" />
+          <div class="share-card-meta">
+            <span class="share-card-name" data-i18n="sc1">مواقيت الصلاة اليومية</span>
+            <a class="share-card-dl" href="screenshots/share-cards/share-card-prayer-times.png" download="mo-alarm-prayer-times.png" data-i18n="sc_dl">تنزيل PNG</a>
+          </div>
         </article>
-
-        <article class="share-card-showcase">
-          <img class="share-card-thumb" src="screenshots/share-cards/share-card-daily-ayah-dhikr.png" alt="بطاقة آية وذكر اليوم" loading="lazy" />
-          <div class="share-card-title" data-i18n="sc_c2_title">آية الكرسي وأذكار اليوم</div>
-          <a class="share-card-dl-btn" href="screenshots/share-cards/share-card-daily-ayah-dhikr.png" download="mo-alarm-daily-ayah.png" data-i18n="sc_dl_btn">تنزيل البطاقة (PNG)</a>
+        <article class="share-card-item">
+          <img class="share-card-thumb" src="screenshots/share-cards/share-card-daily-ayah-dhikr.png" alt="Ayat Al-Kursi Share Card" width="1080" height="1350" loading="lazy" />
+          <div class="share-card-meta">
+            <span class="share-card-name" data-i18n="sc2">آية الكرسي وأذكار اليوم</span>
+            <a class="share-card-dl" href="screenshots/share-cards/share-card-daily-ayah-dhikr.png" download="mo-alarm-daily-ayah.png" data-i18n="sc_dl">تنزيل PNG</a>
+          </div>
         </article>
-
-        <article class="share-card-showcase">
-          <img class="share-card-thumb" src="screenshots/share-cards/share-card-sunnah-fasting.png" alt="بطاقة تذكير الصيام" loading="lazy" />
-          <div class="share-card-title" data-i18n="sc_c3_title">تذكير الصيام وموعد السحور</div>
-          <a class="share-card-dl-btn" href="screenshots/share-cards/share-card-sunnah-fasting.png" download="mo-alarm-sunnah-fasting.png" data-i18n="sc_dl_btn">تنزيل البطاقة (PNG)</a>
+        <article class="share-card-item">
+          <img class="share-card-thumb" src="screenshots/share-cards/share-card-sunnah-fasting.png" alt="Sunnah Fasting Share Card" width="1080" height="1350" loading="lazy" />
+          <div class="share-card-meta">
+            <span class="share-card-name" data-i18n="sc3">تذكير صيام السنّة</span>
+            <a class="share-card-dl" href="screenshots/share-cards/share-card-sunnah-fasting.png" download="mo-alarm-sunnah-fasting.png" data-i18n="sc_dl">تنزيل PNG</a>
+          </div>
         </article>
-
-        <article class="share-card-showcase">
-          <img class="share-card-thumb" src="screenshots/share-cards/share-card-jumuah-salawat.png" alt="بطاقة سنن الجمعة" loading="lazy" />
-          <div class="share-card-title" data-i18n="sc_c4_title">حديث وسُنَن يوم الجمعة</div>
-          <a class="share-card-dl-btn" href="screenshots/share-cards/share-card-jumuah-salawat.png" download="mo-alarm-jumuah.png" data-i18n="sc_dl_btn">تنزيل البطاقة (PNG)</a>
+        <article class="share-card-item">
+          <img class="share-card-thumb" src="screenshots/share-cards/share-card-jumuah-salawat.png" alt="Friday Salawat Share Card" width="1080" height="1350" loading="lazy" />
+          <div class="share-card-meta">
+            <span class="share-card-name" data-i18n="sc4">سنن يوم الجمعة</span>
+            <a class="share-card-dl" href="screenshots/share-cards/share-card-jumuah-salawat.png" download="mo-alarm-jumuah.png" data-i18n="sc_dl">تنزيل PNG</a>
+          </div>
         </article>
-        <article class="share-card-showcase">
-          <img class="share-card-thumb" src="screenshots/share-cards/share-card-sahara-kahf.png" alt="بطاقة سورة الكهف" loading="lazy" />
-          <div class="share-card-title" data-i18n="sc_c5_title">سورة الكهف — كثبان الغروب</div>
-          <a class="share-card-dl-btn" href="screenshots/share-cards/share-card-sahara-kahf.png" download="mo-alarm-sahara-kahf.png" data-i18n="sc_dl_btn">تنزيل البطاقة (PNG)</a>
+        <article class="share-card-item">
+          <img class="share-card-thumb" src="screenshots/share-cards/share-card-sahara-kahf.png" alt="Surah Al-Kahf Share Card" width="1080" height="1350" loading="lazy" />
+          <div class="share-card-meta">
+            <span class="share-card-name" data-i18n="sc5">سورة الكهف</span>
+            <a class="share-card-dl" href="screenshots/share-cards/share-card-sahara-kahf.png" download="mo-alarm-sahara-kahf.png" data-i18n="sc_dl">تنزيل PNG</a>
+          </div>
         </article>
-        <article class="share-card-showcase">
-          <img class="share-card-thumb" src="screenshots/share-cards/share-card-calm-sea-istighfar.png" alt="بطاقة سيّد الاستغفار" loading="lazy" />
-          <div class="share-card-title" data-i18n="sc_c6_title">سيّد الاستغفار — أفق السكينة</div>
-          <a class="share-card-dl-btn" href="screenshots/share-cards/share-card-calm-sea-istighfar.png" download="mo-alarm-calm-sea-istighfar.png" data-i18n="sc_dl_btn">تنزيل البطاقة (PNG)</a>
+        <article class="share-card-item">
+          <img class="share-card-thumb" src="screenshots/share-cards/share-card-calm-sea-istighfar.png" alt="Sayyid Al-Istighfar Share Card" width="1080" height="1350" loading="lazy" />
+          <div class="share-card-meta">
+            <span class="share-card-name" data-i18n="sc6">سيّد الاستغفار</span>
+            <a class="share-card-dl" href="screenshots/share-cards/share-card-calm-sea-istighfar.png" download="mo-alarm-istighfar.png" data-i18n="sc_dl">تنزيل PNG</a>
+          </div>
         </article>
-        <article class="share-card-showcase">
-          <img class="share-card-thumb" src="screenshots/share-cards/share-card-moon-tahajjud.png" alt="بطاقة قيام الليل" loading="lazy" />
-          <div class="share-card-title" data-i18n="sc_c7_title">قيام الليل — قمر البحيرة</div>
-          <a class="share-card-dl-btn" href="screenshots/share-cards/share-card-moon-tahajjud.png" download="mo-alarm-moon-tahajjud.png" data-i18n="sc_dl_btn">تنزيل البطاقة (PNG)</a>
+        <article class="share-card-item">
+          <img class="share-card-thumb" src="screenshots/share-cards/share-card-moon-tahajjud.png" alt="Tahajjud Share Card" width="1080" height="1350" loading="lazy" />
+          <div class="share-card-meta">
+            <span class="share-card-name" data-i18n="sc7">قيام الليل والتهجد</span>
+            <a class="share-card-dl" href="screenshots/share-cards/share-card-moon-tahajjud.png" download="mo-alarm-tahajjud.png" data-i18n="sc_dl">تنزيل PNG</a>
+          </div>
         </article>
-        <article class="share-card-showcase">
-          <img class="share-card-thumb" src="screenshots/share-cards/share-card-aurora-sleep.png" alt="بطاقة أذكار النوم" loading="lazy" />
-          <div class="share-card-title" data-i18n="sc_c8_title">أذكار النوم — الشفق القطبي</div>
-          <a class="share-card-dl-btn" href="screenshots/share-cards/share-card-aurora-sleep.png" download="mo-alarm-aurora-sleep.png" data-i18n="sc_dl_btn">تنزيل البطاقة (PNG)</a>
+        <article class="share-card-item">
+          <img class="share-card-thumb" src="screenshots/share-cards/share-card-aurora-sleep.png" alt="Sleep Adhkar Share Card" width="1080" height="1350" loading="lazy" />
+          <div class="share-card-meta">
+            <span class="share-card-name" data-i18n="sc8">أذكار النوم</span>
+            <a class="share-card-dl" href="screenshots/share-cards/share-card-aurora-sleep.png" download="mo-alarm-sleep-adhkar.png" data-i18n="sc_dl">تنزيل PNG</a>
+          </div>
         </article>
       </div>
     </section>
 
-    <!-- COMPARISON SECTION -->
-    <section class="section" id="compare">
-      <div class="comparison-box">
-        <div class="section-header" style="margin-bottom:24px;">
-          <span class="section-tag" data-i18n="cmp_tag">مقارنة شفافة</span>
-          <h2 class="section-title" data-i18n="cmp_title">لماذا يفضّل المستخدمون Mo Alarm؟</h2>
-        </div>
+    <!-- TRANSPARENT COMPARISON -->
+    <section class="section" id="compare" aria-labelledby="cmp-heading">
+      <div class="section-head">
+        <h2 class="section-title" id="cmp-heading" data-i18n="cmp_title">مقارنة شفافة مع تطبيقات الأذان التقليدية</h2>
+        <p class="section-desc" data-i18n="cmp_desc">بُني التطبيق ليقدّم تجربة عبادة هادئة وموثوقة دون مقاطعات إعلانية أو استنزاف للبطارية.</p>
+      </div>
 
-        <div style="overflow-x:auto;">
-          <table class="comparison-table">
-            <thead>
-              <tr>
-                <th data-i18n="cmp_th1">الميزة</th>
-                <th data-i18n="cmp_th2">تطبيق Mo Alarm</th>
-                <th data-i18n="cmp_th3">تطبيقات الآذان التقليدية</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr>
-                <td data-i18n="cmp_r1_c1">خلوّ كامل من الإعلانات المزعجة والتتبّع</td>
-                <td class="check-yes" data-i18n="cmp_r1_c2">✓ مجاني ١٠٠٪ وبدون أي إعلان</td>
-                <td class="check-no" data-i18n="cmp_r1_c3">✕ إعلانات منبثقة قبل وبعد الأذان</td>
-              </tr>
-              <tr>
-                <td data-i18n="cmp_r2_c1">منبّه فجر بـ ٤ تحديات استيقاظ + التحقق بعد ٥ دقائق</td>
-                <td class="check-yes" data-i18n="cmp_r2_c2">✓ مدمج ومربوط فلكياً بوقت الفجر والشروق</td>
-                <td class="check-no" data-i18n="cmp_r2_c3">✕ منبّه عادي يسهل إغلاقه أثناء النوم</td>
-              </tr>
-              <tr>
-                <td data-i18n="cmp_r3_c1">٢٩٢ صوت أذان + دعاء تلقائي بعد الأذان + كتم بقلب الهاتف</td>
-                <td class="check-yes" data-i18n="cmp_r3_c2">✓ مدعوم بالكامل في الإصدار v1.4.9</td>
-                <td class="check-no" data-i18n="cmp_r3_c3">✕ غير متوفر</td>
-              </tr>
-              <tr>
-                <td data-i18n="cmp_r4_c1">العمل بدون إنترنت وخفّة استهلاك البطارية</td>
-                <td class="check-yes" data-i18n="cmp_r4_c2">✓ حساب فلكي محلي بدون سحب بطارية أو سخونة</td>
-                <td class="check-no" data-i18n="cmp_r4_c3">✕ يتطلب اتصالاً دائماً ويستنزف البطارية</td>
-              </tr>
-              <tr>
-                <td data-i18n="cmp_r5_c1">منبّهات يومية ذكية تمنع التعارض مع وقت الصلاة + بطاقات مشاركة 1080×1350</td>
-                <td class="check-yes" data-i18n="cmp_r5_c2">✓ ٤ قوالب بلمسة واحدة + حارس تعارض الصلاة</td>
-                <td class="check-no" data-i18n="cmp_r5_c3">✕ منبّه منفصل ولا يراعي مواقيت الصلاة</td>
-              </tr>
-            </tbody>
-          </table>
-        </div>
+      <div class="table-wrap">
+        <table class="compare-table">
+          <thead>
+            <tr>
+              <th scope="col" data-i18n="cmp_th1">المعيار</th>
+              <th scope="col" class="col-mo" data-i18n="cmp_th2">تطبيق Mo Alarm</th>
+              <th scope="col" data-i18n="cmp_th3">التطبيقات التقليدية</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td class="cell-feature" data-i18n="cmp_r1_1">الإعلانات والخصوصية</td>
+              <td class="cell-yes"><span class="cell-inline"><svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="cmp_r1_2">مجاني 100%، صفر إعلانات، صفر تتبّع، أوفلاين بالكامل</span></span></td>
+              <td class="cell-no"><span class="cell-inline"><svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span data-i18n="cmp_r1_3">إعلانات منبثقة وفيديوهات قبل وبعد الأذان</span></span></td>
+            </tr>
+            <tr>
+              <td class="cell-feature" data-i18n="cmp_r2_1">موثوقية منبّه الفجر</td>
+              <td class="cell-yes"><span class="cell-inline"><svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="cmp_r2_2">جدولة AlarmClock + 4 تحديات + حارس شروق + تأكيد بعد 5 د</span></span></td>
+              <td class="cell-no"><span class="cell-inline"><svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span data-i18n="cmp_r2_3">إشعار عادي يسهل إغلاقه أو يوقفه النظام في الخلفية</span></span></td>
+            </tr>
+            <tr>
+              <td class="cell-feature" data-i18n="cmp_r3_1">الأذان ووضع المسجد</td>
+              <td class="cell-yes"><span class="cell-inline"><svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="cmp_r3_2">292 صوت أذان + دعاء تلقائي + قلب الهاتف للكتم + وضع الجمعة</span></span></td>
+              <td class="cell-no"><span class="cell-inline"><svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span data-i18n="cmp_r3_3">أصوات محدودة بدون تحكم مستقل أو وضع جمعة منفصل</span></span></td>
+            </tr>
+            <tr>
+              <td class="cell-feature" data-i18n="cmp_r4_1">الأداء والبطارية</td>
+              <td class="cell-yes"><span class="cell-inline"><svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="cmp_r4_2">تطبيق أصلي Kotlin &amp; SwiftUI بدون خدمات خلفية مستنزفة</span></span></td>
+              <td class="cell-no"><span class="cell-inline"><svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span data-i18n="cmp_r4_3">اتصال دائم واستهلاك مرتفع للبطارية والذاكرة</span></span></td>
+            </tr>
+            <tr>
+              <td class="cell-feature" data-i18n="cmp_r5_1">تنظيم اليوم والأذكار</td>
+              <td class="cell-yes"><span class="cell-inline"><svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="cmp_r5_2">منبّهات يومية تمنع تعارض الصلاة + 121 ذكراً + بطاقات 1080×1350</span></span></td>
+              <td class="cell-no"><span class="cell-inline"><svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg><span data-i18n="cmp_r5_3">يتطلب 3 تطبيقات منفصلة دون ربط بمواقيت الصلاة</span></span></td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </section>
 
-    <!-- DOWNLOAD & INSTALLATION SECTION -->
-    <section class="section" id="install">
-      <div class="download-cta-banner">
-        <div>
-          <span class="section-tag" data-i18n="dl_tag">جاهز للتحميل الفوري</span>
-          <h2 class="section-title" style="margin-top:8px;" data-i18n="dl_title">حمّل Mo Alarm الآن في أقل من ٣٠ ثانية</h2>
-          <p class="section-subtitle" data-i18n="dl_sub">
-            ملف التثبيت الرسمي مباشر من مستودع GitHub ومفحوص بالكامل. إذا كان لديك إصدار سابق، يمكنك تثبيت التحديث مباشرة فوقه دون حذف بياناتك.
-          </p>
+    <!-- DIRECT DOWNLOAD HUB & QR -->
+    <section class="section" id="install" aria-labelledby="inst-heading">
+      <div class="section-head">
+        <h2 class="section-title" id="inst-heading" data-i18n="inst_title">التحميل والتثبيت المباشر (أندرويد وآيفون)</h2>
+        <p class="section-desc" data-i18n="inst_desc">ملفات رسمية مباشرة من GitHub Releases ومفحوصة بالكامل. يمكنك تثبيت أي إصدار جديد فوق القديم مباشرة دون فقدان بياناتك أو سلسلتك.</p>
+      </div>
 
-          <div class="steps-list">
-            <div class="step-item">
-              <div class="step-num" data-i18n="st1_num">١</div>
-              <div style="font-weight:800; margin-bottom:4px;" data-i18n="st1_title">حمّل ملف APK</div>
-              <div style="font-size:0.84rem; color:var(--text-secondary);" data-i18n="st1_desc">اضغط على زر التحميل المباشر لتنزيل <code>MoAlarm-v1.4.9.apk</code>.</div>
+      <div class="install-layout">
+        <div class="install-main">
+          <div class="platform-grid">
+            <!-- Android Card -->
+            <div class="platform-box is-android">
+              <div>
+                <div class="platform-head">
+                  <h3 class="platform-title">
+                    <svg class="ico" style="color: var(--emerald);" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M17.523 15.341a1 1 0 1 1 0-2 1 1 0 0 1 0 2m-11.046 0a1 1 0 1 1 0-2 1 1 0 0 1 0 2m11.405-6.02 1.997-3.459a.416.416 0 1 0-.72-.416l-2.022 3.503A12.1 12.1 0 0 0 12 7.85c-1.85 0-3.59.393-5.137 1.099L4.841 5.447a.416.416 0 1 0-.72.415l1.998 3.46C2.689 11.187.343 14.659 0 18.761h24c-.344-4.102-2.689-7.574-6.118-9.44"/>
+                    </svg>
+                    <span data-i18n="and_title">نسخة الأندرويد (APK)</span>
+                  </h3>
+                </div>
+                <p class="platform-meta tnum" style="margin-top: 6px; margin-bottom: 14px;" data-apk-meta>v1.4.9 • 17.8 MB • Android 8–15</p>
+                <ol class="platform-steps">
+                  <li><span data-i18n="and_s1">اضغط على زر التحميل لحفظ ملف التثبيت الرسمي.</span> (<code data-apk-filename>MoAlarm-v1.4.9.apk</code>)</li>
+                  <li data-i18n="and_s2">افتح الملف ووافق على التثبيت من المتصفح عند الطلب.</li>
+                  <li data-i18n="and_s3">أكمل خطوات الجاهزية الثلاث داخل التطبيق لضمان دقة الفجر.</li>
+                </ol>
+              </div>
+              <a class="btn btn-primary" data-apk-link href="https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.9/MoAlarm-v1.4.9.apk">
+                <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                  <polyline points="7 10 12 15 17 10"/>
+                  <line x1="12" y1="15" x2="12" y2="3"/>
+                </svg>
+                <span data-i18n="and_btn">تنزيل للأندرويد (APK)</span>
+              </a>
             </div>
-            <div class="step-item">
-              <div class="step-num" data-i18n="st2_num">٢</div>
-              <div style="font-weight:800; margin-bottom:4px;" data-i18n="st2_title">افتح الملف وثبّته</div>
-              <div style="font-size:0.84rem; color:var(--text-secondary);" data-i18n="st2_desc">وافق على التثبيت من المتصفح عندما يطلب نظام أندرويد ذلك.</div>
-            </div>
-            <div class="step-item">
-              <div class="step-num" data-i18n="st3_num">٣</div>
-              <div style="font-weight:800; margin-bottom:4px;" data-i18n="st3_title">حدّد موقعك بلمسة</div>
-              <div style="font-size:0.84rem; color:var(--text-secondary);" data-i18n="st3_desc">افتح التطبيق من شاشتك الرئيسية واضبط منبّه الفجر.</div>
+
+            <!-- iOS Card -->
+            <div class="platform-box is-ios">
+              <div>
+                <div class="platform-head">
+                  <h3 class="platform-title">
+                    <svg class="ico" style="color: var(--gold);" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                      <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/>
+                    </svg>
+                    <span data-i18n="ios_title">نسخة الآيفون (iOS IPA)</span>
+                  </h3>
+                </div>
+                <p class="platform-meta tnum" style="margin-top: 6px; margin-bottom: 14px;" data-ipa-meta>v1.4.9 • 24.9 MB • iOS 17+</p>
+                <ol class="platform-steps">
+                  <li data-i18n="ios_s1">حمّل حزمة iOS الرسمية المبنية تلقائياً على Xcode CI.</li>
+                  <li data-i18n="ios_s2">ثبّتها مجاناً عبر Sideloadly أو AltStore بحساب Apple ID العادي.</li>
+                  <li data-i18n="ios_s3">فعّل الثقة من الإعدادات ← عام ← VPN وإدارة الجهاز.</li>
+                </ol>
+              </div>
+              <a class="btn btn-secondary" data-ipa-link href="https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.9/MoAlarm-iOS-v1.4.9.ipa">
+                <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                  <polyline points="7 10 12 15 17 10"/>
+                  <line x1="12" y1="15" x2="12" y2="3"/>
+                </svg>
+                <span data-i18n="ios_btn">تنزيل للآيفون (IPA)</span>
+              </a>
             </div>
           </div>
 
-          <div class="hero-actions" style="margin-top:28px; margin-bottom:0;">
-            <button class="btn-primary-download" type="button" onclick="openDownloadModal(event)" style="border:none; cursor:pointer; font-family:var(--font-sans);">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                <polyline points="7 10 12 15 17 10"/>
-                <line x1="12" y1="15" x2="12" y2="3"/>
-              </svg>
-              <span data-i18n="dl_btn_choose">اختر نسختك وحمّل الآن (أندرويد / أيفون)</span>
-            </button>
-            <a class="btn-secondary-action" data-release-link href="https://github.com/Mohamedredaaa/mo-alarm/releases/latest" target="_blank" rel="noopener">
-              <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
-                <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
-                <line x1="12" y1="22.08" x2="12" y2="12"/>
-              </svg>
-              <span data-i18n="dl_btn_rel">صفحة الإصدار على GitHub</span>
-            </a>
-          </div>
-
-          <div style="margin-top:16px; padding:14px 18px; border-radius:14px; background:rgba(16, 185, 129, 0.08); border:1px solid rgba(16, 185, 129, 0.28); color:var(--text-secondary); font-size:0.86rem; line-height:1.65;" data-i18n="dl_reassure">
-            <strong style="color:#34D399;">تثبيت مباشر ومطمئن:</strong> يُحمَّل التطبيق مجاناً من صفحتنا الرسمية؛ عند فتح الملف على أندرويد اضغط <strong>«تثبيت»</strong> لمرة واحدة واستمتع بتطبيق هادئ يعمل بالكامل بدون إنترنت وبدون إعلانات أو سحب بطارية.
-          </div>
-
-          <!-- iPhone (.ipa) Free Installation Guide Box -->
-          <div class="changelog-box" id="iphone-install-guide" style="margin-top:20px; border-color: rgba(212, 175, 55, 0.4);">
-            <div class="changelog-header">
-              <span style="display:inline-flex; align-items:center; gap:7px; color: var(--accent);">
-                <svg class="ico-sm" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/></svg>
-                <span data-i18n="ios_guide_title">طريقة التثبيت على الأيفون مجاناً (iOS 17+ — ملف .ipa عبر Sideloadly أو AltStore)</span>
-              </span>
-              <span style="font-size:0.75rem; color:var(--accent-2); font-weight:700;">iOS 17+ • Free</span>
+          <!-- Live Release Notes -->
+          <div class="changelog-panel">
+            <div class="changelog-head">
+              <h3 class="changelog-title" data-i18n="cl_title">أبرز تحديثات آخر إصدار (مزامنة حية من GitHub)</h3>
+              <span class="changelog-date tnum" id="live-release-date">v1.4.9</span>
             </div>
-            <ul class="changelog-list">
-              <li data-i18n="ios_step_1"><strong>١. حمّل نسخة الأيفون:</strong> اضغط على زر التحميل واختر <strong>نسخة الأيفون (iOS .ipa)</strong> لحفظ آخر إصدار تلقائياً.</li>
-              <li data-i18n="ios_step_2"><strong>٢. ثبّت عبر Sideloadly أو AltStore / SideStore (مجاناً):</strong> افتح برنامج <a href="https://sideloadly.io" target="_blank" rel="noopener" style="color:var(--accent); text-decoration:underline;">Sideloadly</a> (ويندوز/ماك) أو <a href="https://altstore.io" target="_blank" rel="noopener" style="color:var(--accent); text-decoration:underline;">AltStore</a>، وصّل الأيفون، واسحب ملف <code>.ipa</code> مع إدخال حساب Apple ID العادي (المجاني).</li>
-              <li data-i18n="ios_step_3"><strong>٣. وثّق الشهادة على الأيفون:</strong> افتح <code>الإعدادات ← عام ← VPN وإدارة الجهاز</code> (Settings → General → VPN &amp; Device Management) واضغط <strong>الوثوق (Trust)</strong>، مع تفعيل <code>وضع المطور (Developer Mode)</code> في iOS 17+.</li>
-            </ul>
-          </div>
-
-          <!-- Dynamic Live Release Changelog Box -->
-          <div class="changelog-box">
-            <div class="changelog-header">
-              <span style="display:inline-flex; align-items:center; gap:7px;">
-                <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-                <span data-i18n="cl_title">أبرز تحديثات آخر إصدار (مزامنة تلقائية من GitHub)</span>
-              </span>
-              <span id="live-release-date" style="font-size:0.76rem; color:var(--text-secondary); font-weight:600;">Latest Release</span>
-            </div>
-            <ul class="changelog-list" id="live-changelog-list">
-              <li data-i18n="cl_item_1">شاشة أذان كاملة لجميع الصلوات الخمس مع سحب سلس للإيقاف افتراضياً، وعدّاد ثلاثي المراحل (الأذان ← الإقامة ← انتهاء الصلاة ← الصلاة القادمة).</li>
-              <li data-i18n="cl_item_2">بطاقات مشاركة استوديو 1080×1350 بـ ٨ خلفيات طبيعية أو أي صورة من هاتفك، ومنبّهات يومية بلمسة واحدة مع حارس تعارض الصلاة.</li>
-              <li data-i18n="cl_item_3">كتم فوري للأذان بقلب الهاتف (0ms)، ٢٩٢ صوت أذان، وضع الجمعة الذكي، و١٢١ ذكراً موثّقاً بدون إنترنت أو إعلانات.</li>
-            </ul>
+            <ul class="changelog-list" id="live-changelog-list"></ul>
           </div>
         </div>
 
-        <div class="qr-card">
-          <div style="font-weight:800; font-size:1.05rem; margin-bottom:10px; color:var(--accent);" data-i18n="qr_title">
-            امسح الرمز للتحميل من الهاتف
+        <!-- QR Panel -->
+        <aside class="qr-panel" aria-label="Phone QR code download">
+          <h3 class="qr-title" data-i18n="qr_title">امسح الكود للتحميل مباشرة من هاتفك</h3>
+
+          <div class="qr-switch" role="tablist" aria-label="QR platform">
+            <button class="qr-switch-btn" id="qr-tab-android" type="button" role="tab" aria-selected="true" data-i18n="qr_and">أندرويد (APK)</button>
+            <button class="qr-switch-btn" id="qr-tab-ios" type="button" role="tab" aria-selected="false" data-i18n="qr_ios">آيفون (IPA)</button>
           </div>
-          <div class="qr-platform-switch" role="tablist">
-            <button type="button" class="qr-switch-btn active" id="qr-btn-android" onclick="setQrPlatform('android')" data-i18n="qr_tab_android">أندرويد (APK)</button>
-            <button type="button" class="qr-switch-btn" id="qr-btn-ios" onclick="setQrPlatform('ios')" data-i18n="qr_tab_ios">أيفون (iOS)</button>
-          </div>
-          <br/>
-          <a id="qr-code-link" data-apk-link href="https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.9/MoAlarm-v1.4.9.apk" title="Direct Download">
+
+          <a class="qr-img-box" id="qr-code-link" data-apk-link href="https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.9/MoAlarm-v1.4.9.apk">
             <img
               id="qr-code-img"
-              src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&bgcolor=0B0F17&color=D4AF37&data=https%3A%2F%2Fgithub.com%2FMohamedredaaa%2Fmo-alarm%2Freleases%2Fdownload%2Fv1.4.9%2FMoAlarm-v1.4.9.apk"
-              alt="QR Code لتحميل تطبيق Mo Alarm"
-              width="170"
-              height="170"
-              style="border-radius:16px; border:2px solid var(--border); padding:8px; background:#0B0F17;"
+              src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&bgcolor=080F12&color=E5C158&data=https%3A%2F%2Fgithub.com%2FMohamedredaaa%2Fmo-alarm%2Freleases%2Fdownload%2Fv1.4.9%2FMoAlarm-v1.4.9.apk"
+              alt="QR Code to download Mo Alarm"
+              width="180"
+              height="180"
+              loading="lazy"
             />
           </a>
-          <div style="font-size:0.82rem; color:var(--text-secondary); margin-top:10px;" id="qr-meta-label" data-i18n="qr_meta">
-            الإصدار: <strong>v1.4.9</strong> • Android 8.0+ &amp; iOS 17+
-          </div>
-          <div style="margin-top:10px; padding:8px 12px; border-radius:10px; background:rgba(16, 185, 129, 0.12); border:1px solid rgba(16, 185, 129, 0.32); color:#34D399; font-size:0.8rem; font-weight:700; display:inline-flex; align-items:center; gap:6px;">
-            <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+
+          <p class="qr-meta tnum" id="qr-meta-label">أندرويد v1.4.9 • 17.8 MB • Android 8–15</p>
+
+          <div class="qr-dl-stat tnum">
+            <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
               <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
               <polyline points="7 10 12 15 17 10"/>
               <line x1="12" y1="15" x2="12" y2="3"/>
             </svg>
-            <span data-i18n="qr_downloads">إجمالي التنزيلات: موثّق على GitHub</span>
+            <span data-downloads-stat>موثّق على GitHub Releases</span>
           </div>
-          <div class="sha-box" id="release-path-box">
-            Release: github.com/Mohamedredaaa/mo-alarm/releases/latest
-          </div>
-        </div>
+
+          <a class="btn btn-ghost" style="width: 100%;" data-release-link href="https://github.com/Mohamedredaaa/mo-alarm/releases/tag/v1.4.9" target="_blank" rel="noopener" data-i18n="qr_rel_link">
+            عرض كل الإصدارات على GitHub
+          </a>
+        </aside>
       </div>
     </section>
 
-    <!-- FAQ ACCORDION SECTION -->
-    <section class="section" id="faq">
-      <div class="section-header">
-        <span class="section-tag" data-i18n="faq_tag">إجابات سريعة</span>
-        <h2 class="section-title" data-i18n="faq_title">الأسئلة الشائعة وطريقة الضبط المثالي</h2>
-        <p class="section-subtitle" data-i18n="faq_sub">
-          كل ما تحتاج معرفته حول التثبيت المباشر، خفّة استهلاك البطارية، وضمان عمل الأذان ومنبّه الفجر بدقة ١٠٠٪.
-        </p>
+    <!-- FAQ -->
+    <section class="section" id="faq" aria-labelledby="faq-heading">
+      <div class="section-head">
+        <h2 class="section-title" id="faq-heading" data-i18n="faq_title">الأسئلة الشائعة</h2>
+        <p class="section-desc" data-i18n="faq_desc">إجابات واضحة حول الأمان، البطارية، التثبيت المباشر، والتحديثات.</p>
       </div>
 
-      <div class="faq-grid">
+      <div class="faq-list">
         <details class="faq-item" open>
           <summary>
-            <span data-i18n="faq_q1">هل التطبيق خفيف على البطارية ويحافظ على خصوصيتي بدون إنترنت؟</span>
-            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+            <span data-i18n="faq_q1">هل يعمل التطبيق بدون إنترنت وهل يستهلك البطارية؟</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
           </summary>
-          <div class="faq-answer" data-i18n="faq_a1">
-            نعم ١٠٠٪. يعمل Mo Alarm بحساب فلكي محلي بالكامل على هاتفك دون الحاجة لاتصال دائم بالإنترنت، مما يمنع استنزاف البطارية أو سخونة الهاتف، وهو خالٍ تماماً من أي إعلانات أو تتبّع للبيانات.
-          </div>
+          <div class="faq-answer" data-i18n="faq_a1">نعم يعمل أوفلاين 100%. جميع المواقيت الفلكية والقبلة والأذكار والأذان المحفوظ تُعالج محلياً على الجهاز بدون خدمات خلفية مستمرة، مما يحافظ على البطارية والخصوصية.</div>
         </details>
 
         <details class="faq-item">
           <summary>
-            <span data-i18n="faq_q2">ماذا أفعل إذا ظهرت رسالة Google Play Protect أثناء التثبيت؟</span>
-            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+            <span data-i18n="faq_q2">لماذا تظهر رسالة Play Protect عند تثبيت APK من خارج المتجر؟</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
           </summary>
-          <div class="faq-answer" data-i18n="faq_a2">
-            لأن التطبيق يُحمّل مباشرة من GitHub Releases وليس من متجر بلاي، قد يظهر تنبيه قياسي من أندرويد. اضغط على <strong>«مزيد من التفاصيل / More details»</strong> ثم اختر <strong>«التثبيت على أي حال / Install anyway»</strong>.
-          </div>
+          <div class="faq-answer" data-i18n="faq_a2">هو تنبيه قياسي من أندرويد لأي ملف يُحمّل مباشرة من GitHub. اضغط «مزيد من التفاصيل» ثم «التثبيت على أي حال»، ويمكنك مراجعة سجل الإصدارات المباشر في المستودع.</div>
         </details>
 
         <details class="faq-item">
           <summary>
-            <span data-i18n="faq_q3">كيف أضمن عدم تأخر الأذان أو منبّه الفجر في الخلفية؟</span>
-            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+            <span data-i18n="faq_q3">كيف أضمن رنين الفجر بدقة على سامسونج وشاومي وهونر؟</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
           </summary>
-          <div class="faq-answer" data-i18n="faq_a3">
-            عند فتح التطبيق لأول مرة، ستظهر لك بطاقة إعداد ذكية تتيح لك بضغطة واحدة منح إذن <strong>المنبهات الدقيقة (Exact Alarms)</strong> واستثناء التطبيق من <strong>قيود البطارية (Unrestricted Battery)</strong> ليعمل بدقة التوقيت الذري.
-          </div>
+          <div class="faq-answer" data-i18n="faq_a3">يوفر التطبيق شاشة «جاهزية المنبّه 100%» بإعداد من 3 خطوات تمنح المنبّهات الدقيقة واستثناء البطارية وتعرض إرشادات مخصصة لكل شركة هاتف وتجربة حقيقية على شاشة القفل.</div>
         </details>
 
         <details class="faq-item">
           <summary>
-            <span data-i18n="faq_q4">كيف أحصل على التحديثات الجديدة مستقبلاً؟</span>
-            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><polyline points="6 9 12 15 18 9"/></svg>
+            <span data-i18n="faq_q4">كيف تصلني التحديثات القادمة بدون فقدان الإعدادات؟</span>
+            <svg class="faq-chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
           </summary>
-          <div class="faq-answer" data-i18n="faq_a4">
-            يحتوي التطبيق على نظام تحديث داخلي تلقائي يعرض لك نافذة عند صدور أي إصدار جديد لتحميله وتثبيته مباشرة، كما أن هذه الصفحة تتحدث تلقائياً بآخر إصدار من GitHub.
-          </div>
+          <div class="faq-answer" data-i18n="faq_a4">يحتوي التطبيق على نظام تحديث داخلي يتحقق من الإصدارات الرسمية على GitHub ويفحص شهادة التوقيع SHA-256 قبل التثبيت فوق النسخة الحالية مع الحفاظ على كل بياناتك.</div>
         </details>
       </div>
     </section>
 
-    <!-- DEVELOPER & CONTACT SECTION -->
-    <section class="section" id="contact">
-      <div class="contact-card">
-        <div class="dev-badge">
-          <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
-            <circle cx="9" cy="7" r="4"/>
-            <polyline points="16 11 18 13 22 9"/>
-          </svg>
-          <span data-i18n="contact_tag">تطوير: م. محمد رضا عامر (Mohamed Reda Amer)</span>
+    <!-- CREATOR / PORTFOLIO CONTACT -->
+    <section class="section" id="contact" aria-labelledby="dev-heading">
+      <div class="creator-band">
+        <div class="creator-copy">
+          <h2 class="section-title" id="dev-heading" data-i18n="dev_title">تطوير م. محمد رضا عامر (Mohamed Reda Amer)</h2>
+          <p class="section-desc" data-i18n="dev_desc">مشروع ضمن معرض الأعمال الهندسية للتطبيقات الأصلية (Android Kotlin Compose &amp; iOS SwiftUI). يسعدني تواصلك للمقترحات أو التعاون المهني في مشاريع الهواتف والأنظمة.</p>
         </div>
 
-        <h2 class="section-title" data-i18n="contact_title">تواصل معي مباشرةً</h2>
-        <p class="section-subtitle" style="max-width:640px; margin:0 auto;" data-i18n="contact_sub">
-          يسعدني دائماً استقبال اقتراحاتكم لتطوير التطبيق، أو الإبلاغ عن أي ملاحظة، أو التواصل المهني والتعاون في المشاريع البرمجية والذكاء الاصطناعي.
-        </p>
-
-        <div class="contact-grid">
-          <!-- LinkedIn -->
-          <a class="contact-link-item" href="https://www.linkedin.com/in/mohamed-amer-2b5754190/" target="_blank" rel="noopener">
-            <div class="contact-icon-box" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" fill="currentColor" fill-opacity="0.14"/>
-                <rect x="2" y="9" width="4" height="12"/>
-                <circle cx="4" cy="4" r="2"/>
-              </svg>
-            </div>
-            <div class="contact-platform" data-i18n="c_linkedin_lbl">حساب LinkedIn</div>
-            <div class="contact-handle">in/mohamed-amer</div>
-          </a>
-
-          <!-- GitHub Profile -->
-          <a class="contact-link-item" href="https://github.com/Mohamedredaaa" target="_blank" rel="noopener">
-            <div class="contact-icon-box" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4" fill="currentColor" fill-opacity="0.12"/>
-                <path d="M9 18c-4.51 2-5-2-7-2"/>
-              </svg>
-            </div>
-            <div class="contact-platform" data-i18n="c_github_lbl">حساب GitHub</div>
-            <div class="contact-handle">@Mohamedredaaa</div>
-          </a>
-
-          <!-- Direct Email -->
-          <a class="contact-link-item" href="mailto:moamer.work@gmail.com">
-            <div class="contact-icon-box" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="2" y="4" width="20" height="16" rx="2.5" fill="currentColor" fill-opacity="0.14"/>
-                <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/>
-              </svg>
-            </div>
-            <div class="contact-platform" data-i18n="c_email_lbl">البريد الإلكتروني</div>
-            <div class="contact-handle">moamer.work@gmail.com</div>
-          </a>
-
-          <!-- Suggestions & Issues -->
-          <a class="contact-link-item" href="https://github.com/Mohamedredaaa/mo-alarm/issues" target="_blank" rel="noopener">
-            <div class="contact-icon-box" aria-hidden="true">
-              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" fill="currentColor" fill-opacity="0.14"/>
-                <line x1="9" y1="10" x2="15" y2="10"/>
-                <line x1="12" y1="7" x2="12" y2="13"/>
-              </svg>
-            </div>
-            <div class="contact-platform" data-i18n="c_issues_lbl">اقتراح ميزة أو دعم</div>
-            <div class="contact-handle" data-i18n="c_issues_handle">GitHub Issues</div>
-          </a>
+        <div class="creator-links">
+          <a class="btn btn-secondary" href="https://github.com/Mohamedredaaa" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn btn-ghost" href="https://www.linkedin.com/in/mohamed-amer-2b5754190/" target="_blank" rel="noopener">LinkedIn</a>
+          <a class="btn btn-ghost" href="mailto:moamer.work@gmail.com">moamer.work@gmail.com</a>
+          <a class="btn btn-ghost" href="https://github.com/Mohamedredaaa/mo-alarm/issues" target="_blank" rel="noopener" data-i18n="dev_issues">اقتراح ميزة / دعم</a>
         </div>
       </div>
     </section>
   </main>
 
-  <footer>
+  <footer class="site-footer">
     <div class="container">
-      <p style="font-weight:700; color:var(--text-primary); margin-bottom:6px;" data-i18n="footer_title">
-        Mo Alarm — مؤذّن ومنبّه الفجر الذكي
-      </p>
-      <p data-i18n="footer_sub">
-        مجاني بالكامل لوجه الله • تطوير م. محمد رضا عامر © 2026
-      </p>
-      <div class="footer-social-row">
-        <a class="footer-social-pill" href="https://www.linkedin.com/in/mohamed-amer-2b5754190/" target="_blank" rel="noopener">
-          <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-          <span>LinkedIn</span>
-        </a>
-        <a class="footer-social-pill" href="https://github.com/Mohamedredaaa" target="_blank" rel="noopener">
-          <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-          <span>GitHub</span>
-        </a>
-        <a class="footer-social-pill" href="mailto:moamer.work@gmail.com">
-          <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-          <span>Email</span>
-        </a>
-      </div>
+      <p><strong>Mo Alarm</strong> • <span data-i18n="footer_copy">مجاني بالكامل لوجه الله • صُمّم وهُندس بواسطة م. محمد رضا عامر © 2026</span></p>
     </div>
   </footer>
 
-  <!-- Floating Mobile Sticky Download Bar -->
-  <div class="mobile-sticky-bar" id="mobile-sticky-bar">
-    <div class="sticky-info-group">
-      <div class="brand-icon sticky-icon">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
-          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z" stroke="#D4AF37" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Mobile Sticky Download Bar -->
+  <div class="mobile-sticky" id="mobile-sticky">
+    <div class="sticky-meta">
+      <img src="screenshots/app-icon.png" alt="Mo Alarm" width="36" height="36" />
+      <div>
+        <div class="sticky-name">Mo Alarm <span class="tnum" data-version-tag>v1.4.9</span></div>
+        <div class="sticky-sub" data-i18n="sticky_sub">مجاني • أندرويد وآيفون</div>
+      </div>
+    </div>
+    <button class="btn btn-primary" type="button" data-open-download data-i18n="sticky_btn">تحميل</button>
+  </div>
+
+  <!-- Native Accessible <dialog> Platform Chooser (MWG Compliant: no role="dialog"/aria-modal) -->
+  <dialog class="dl-dialog" id="download-modal" closedby="any" aria-labelledby="dl-modal-title">
+    <div class="dialog-top">
+      <div>
+        <h1 class="dialog-title" id="dl-modal-title" data-i18n="dlg_title">اختر نظام هاتفك للتحميل المباشر</h1>
+        <p class="dialog-sub" data-i18n="dlg_sub">آخر إصدار رسمي متزامن تلقائياً من GitHub Releases — مجاني 100% وبدون إعلانات.</p>
+      </div>
+      <button class="dialog-close-btn" type="button" data-close-dialog autofocus aria-label="Close">
+        <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+          <line x1="18" y1="6" x2="6" y2="18"/>
+          <line x1="6" y1="6" x2="18" y2="18"/>
         </svg>
-      </div>
-      <div class="sticky-text-wrap">
-        <div class="sticky-title-row">
-          <span class="sticky-app-name">Mo Alarm</span>
-          <span class="sticky-ver-badge" id="sticky-ver-tag">v1.4.9</span>
+      </button>
+    </div>
+
+    <div class="dialog-platforms">
+      <div class="dialog-option" id="dialog-card-android">
+        <div>
+          <div class="platform-head" style="margin-bottom: 8px;">
+            <span class="platform-title" data-i18n="and_title">نسخة الأندرويد (APK)</span>
+            <span class="detected-tag" data-i18n="dlg_detected">جهازك الحالي</span>
+          </div>
+          <p class="platform-meta tnum" style="margin-bottom: 10px;" data-apk-meta>v1.4.9 • 17.8 MB • Android 8–15</p>
+          <p class="dialog-sub" data-i18n="dlg_and_desc">تثبيت فوري بضغطة واحدة عبر ملف APK الرسمي.</p>
         </div>
-        <div class="sticky-sub-text" id="sticky-sub-meta" data-i18n="sticky_sub">أندرويد &amp; أيفون • مجاني ١٠٠٪</div>
+        <a class="btn btn-primary" data-apk-link href="https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.9/MoAlarm-v1.4.9.apk" data-i18n="and_btn">تنزيل للأندرويد (APK)</a>
+      </div>
+
+      <div class="dialog-option" id="dialog-card-ios">
+        <div>
+          <div class="platform-head" style="margin-bottom: 8px;">
+            <span class="platform-title" data-i18n="ios_title">نسخة الآيفون (iOS IPA)</span>
+            <span class="detected-tag" data-i18n="dlg_detected">جهازك الحالي</span>
+          </div>
+          <p class="platform-meta tnum" style="margin-bottom: 10px;" data-ipa-meta>v1.4.9 • 24.9 MB • iOS 17+</p>
+          <p class="dialog-sub" data-i18n="dlg_ios_desc">ملف IPA رسمي للتثبيت المجاني عبر Sideloadly أو AltStore.</p>
+        </div>
+        <a class="btn btn-secondary" data-ipa-link href="https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.9/MoAlarm-iOS-v1.4.9.ipa" data-i18n="ios_btn">تنزيل للآيفون (IPA)</a>
       </div>
     </div>
-    <button class="nav-cta sticky-download-btn" type="button" onclick="openDownloadModal(event)" style="border:none; cursor:pointer; font-family:var(--font-sans);">
-      <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-        <polyline points="7 10 12 15 17 10"/>
-        <line x1="12" y1="15" x2="12" y2="3"/>
-      </svg>
-      <span data-i18n="sticky_btn">تحميل</span>
-    </button>
-  </div>
+  </dialog>
 
-  <!-- Platform Chooser Modal (Android APK vs iPhone iOS IPA) -->
-  <div class="dl-modal-backdrop" id="download-platform-modal" onclick="handleModalBackdropClick(event)" role="dialog" aria-modal="true" aria-labelledby="dl-modal-title">
-    <div class="dl-modal-card">
-      <button type="button" class="dl-modal-close" onclick="closeDownloadModal()" aria-label="Close">&times;</button>
-      <div style="display:inline-flex; align-items:center; gap:8px; padding:5px 12px; border-radius:999px; background:var(--accent-soft); border:1px solid var(--border); color:var(--accent); font-size:0.78rem; font-weight:800; margin-bottom:10px;">
-        <span id="modal-live-tag">v1.4.9</span>
-        <span>•</span>
-        <span data-i18n="modal_badge">تحديث تلقائي لآخر إصدار رسمي</span>
-      </div>
-      <h3 id="dl-modal-title" style="font-family:var(--font-display); font-size:1.45rem; font-weight:900; margin-bottom:6px;" data-i18n="modal_title">
-        اختر نوع هاتفك للتحميل المباشر
-      </h3>
-      <p style="font-size:0.88rem; color:var(--text-secondary); line-height:1.6;" data-i18n="modal_sub">
-        يتوفر Mo Alarm مجاناً بالكامل وبدون أي إعلانات لكل من هواتف الأندرويد والأيفون بآخر إصدار رسمي.
-      </p>
-
-      <div class="dl-platform-grid">
-        <!-- Android Option -->
-        <div class="dl-platform-option" id="modal-card-android">
-          <div>
-            <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:12px;">
-              <div class="dl-platform-icon android" aria-hidden="true">
-                <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M17.523 15.3414c-.5511 0-.9993-.4486-.9993-.9997s.4483-.9993.9993-.9993c.5511 0 .9993.4483.9993.9993.0001.5511-.4482.9997-.9993.9997m-11.046 0c-.5511 0-.9993-.4486-.9993-.9997s.4482-.9993.9993-.9993c.5511 0 .9993.4483.9993.9993 0 .5511-.4483.9997-.9993.9997m11.4045-6.02l1.9973-3.4592a.416.416 0 00-.1521-.5676.416.416 0 00-.5676.1521l-2.0223 3.503C15.5902 8.2439 13.8533 7.8508 12 7.8508s-3.5902.3931-5.1367 1.0989L4.841 5.4467a.4161.4161 0 00-.5677-.1521.4157.4157 0 00-.1521.5676l1.9973 3.4592C2.6889 11.1867.3432 14.6589 0 18.761h24c-.3435-4.1021-2.6892-7.5743-6.1185-9.4396"/>
-                </svg>
-              </div>
-              <span class="dl-detected-pill" data-i18n="modal_detected">✓ جهازك الحالي</span>
-            </div>
-            <div style="font-weight:900; font-size:1.06rem; margin-bottom:4px;" data-i18n="modal_android_title">نسخة الأندرويد (Android)</div>
-            <div style="font-size:0.8rem; color:var(--text-secondary); margin-bottom:8px;" id="modal-apk-meta">v1.4.9 • 17.8 MB • Android 8.0+</div>
-            <div style="font-size:0.78rem; color:var(--text-secondary); line-height:1.5;" data-i18n="modal_android_desc">تثبيت فوري بضغطة واحدة عبر ملف <code>MoAlarm-v1.4.9.apk</code> الرسمي.</div>
-          </div>
-          <a class="dl-platform-btn android" data-apk-link href="https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.9/MoAlarm-v1.4.9.apk" onclick="closeDownloadModalSoon()">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>
-            </svg>
-            <span data-i18n="modal_android_btn">تنزيل للأندرويد (APK)</span>
-          </a>
-        </div>
-
-        <!-- iPhone / iOS Option -->
-        <div class="dl-platform-option" id="modal-card-ios">
-          <div>
-            <div style="display:flex; align-items:center; justify-content:space-between; gap:8px; margin-bottom:12px;">
-              <div class="dl-platform-icon ios" aria-hidden="true">
-                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-                  <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.08-.52 2.72-1.3z"/>
-                </svg>
-              </div>
-              <span class="dl-detected-pill" data-i18n="modal_detected">✓ جهازك الحالي</span>
-            </div>
-            <div style="font-weight:900; font-size:1.06rem; margin-bottom:4px;" data-i18n="modal_ios_title">نسخة الأيفون (iPhone / iOS)</div>
-            <div style="font-size:0.8rem; color:var(--text-secondary); margin-bottom:8px;" id="modal-ipa-meta">v1.4.9 • 24.8 MB • iOS 17+</div>
-            <div style="font-size:0.78rem; color:var(--text-secondary); line-height:1.5;" data-i18n="modal_ios_desc">ملف <code>MoAlarm-iOS.ipa</code> للتثبيت المجاني عبر Sideloadly أو AltStore.</div>
-          </div>
-          <div style="display:flex; flex-direction:column; gap:8px;">
-            <a class="dl-platform-btn ios" data-ipa-link href="https://github.com/Mohamedredaaa/mo-alarm/releases/latest/download/MoAlarm-iOS.ipa" onclick="closeDownloadModalSoon()">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/>
-              </svg>
-              <span data-i18n="modal_ios_btn">تنزيل للأيفون (IPA)</span>
-            </a>
-            <a href="#iphone-install-guide" onclick="closeDownloadModal()" style="font-size:0.75rem; color:var(--accent); text-align:center; text-decoration:underline; font-weight:700;" data-i18n="modal_ios_guide">
-              شرح التثبيت على الأيفون في ٣ خطوات
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <script>
-    function showMockScreen(screenId, btn) {
-      document.querySelectorAll('.screen-view').forEach(el => el.classList.remove('active'));
-      const target = document.getElementById('mock-screen-' + screenId);
-      if (target) target.classList.add('active');
-      document.querySelectorAll('.phone-tab-btn').forEach(b => b.classList.remove('active'));
-      if (btn) btn.classList.add('active');
-    }
-
-    let isEnglish = false;
-    const i18n = {
-      ar: {
-        dir: 'rtl',
-        lang_btn_label: 'English',
-        brand_sub: 'مؤذّن ومنبّه الفجر الذكي',
-        nav_features: 'المميزات الذكية',
-        nav_compare: 'لماذا Mo Alarm؟',
-        nav_install: 'طريقة التثبيت',
-        nav_faq: 'الأسئلة الشائعة',
-        nav_contact: 'تواصل معي',
-        nav_download: 'تحميل التطبيق',
-        hero_badge: '٣ تطبيقات في ١ • أندرويد وآيفون • بدون إعلانات أو سحب بطارية',
-        hero_title: 'صلاتك، أذكارك، <span class="gold-highlight">ومنبّه يومك الذكي</span> في تطبيق واحد خفيف',
-        hero_lead: 'يغنيك <strong>Mo Alarm</strong> عن ٣ تطبيقات منفصلة؛ يجمع مواقيت الصلاة الفلكية بدون إنترنت، وحصن المسلم والسبحة التفاعلية، ومنبّه الفجر والمواعيد الذي يرتّب يومك حول صلاتك دون تعارض—بهدوء تام، وبدون أي إعلانات أو استنزاف وسخونة للبطارية.',
-        cta_primary: 'تحميل التطبيق مجاناً (أندرويد &amp; أيفون)',
-        cta_share: 'مشاركة الرابط مع أصدقائك',
-        trust_1: 'صفر إعلانات وخفيف على البطارية',
-        trust_2: 'دعم شاشات 120Hz وويدجت القفل',
-        trust_3: '٢٩٢ مؤذناً و١٢١ ذكراً موثّقاً',
-        trust_downloads: 'إجمالي التحميلات الرسمية: موثّق على GitHub',
-        mock_loc: 'القاهرة • هيئة المساحة',
-        mock_next_lbl: 'الصلاة القادمة • الفجر',
-        mock_fajr_time: '٠٤:١٨ ص',
-        mock_next_sub: 'تحدي الاستيقاظ + دعاء بعد الأذان مفعّل',
-        p_fajr: 'الفجر',
-        p_fajr_val: '٠٤:١٨ ص • منبّه ذكي',
-        p_sunrise: 'الشروق',
-        p_sunrise_val: '٠٥:٤٩ ص • إشعار',
-        p_dhuhr: 'الظهر',
-        p_dhuhr_val: '١١:٥٤ ص • أذان كامل',
-        p_asr: 'العصر',
-        p_asr_val: '٠٣:٢٩ م • أذان كامل',
-        p_maghrib: 'المغرب',
-        p_maghrib_val: '٠٦:١٩ م • أذان + دعاء',
-        p_isha: 'العشاء',
-        p_isha_val: '٠٧:٣٩ م • أذان كامل',
-        s2_tag: 'منبّه الفجر الذكي',
-        s2_title: 'تحدّي الاستيقاظ',
-        s2_sub: 'لا يتوقف الرنين حتى تحلّ المسألة الحسابية أو تكمل هزّ الهاتف لضمان استيقاظك الكامل',
-        s2_r1_k: 'مسألة: (١٤ × ٣) + ٨ = ؟',
-        s2_r1_v: '٥٠',
-        s2_r2_k: 'صوت متدرّج تصاعدي',
-        s2_r2_v: '٢٥٪ ← ١٠٠٪',
-        s2_r3_k: 'اقلب الهاتف لكتم الصوت المؤقت',
-        s2_r3_v: 'مفعّل',
-        s2_r4_k: 'صامت تلقائي في المسجد',
-        s2_r4_v: '٢٥ دقيقة',
-        s3_tag: '١٢١ ذكراً في ٦ أقسام',
-        s3_title: '٣٠ يوماً من المواظبة',
-        s3_sub: 'سبحة إلكترونية (٠–١٠٠) بتغذية لمسية + إحصائيات شهرية',
-        s3_r1_k: 'أذكار ما بعد الصلاة',
-        s3_r1_v: '٣٣ / ٣٣',
-        s3_r2_k: 'أذكار الصباح والمساء',
-        s3_r2_v: 'تذكير تلقائي',
-        s3_r3_k: 'تذكير صيام الإثنين والخميس',
-        s3_r3_v: 'مع منبّه سحور',
-        s4_tag: 'بوصلة القبلة الفلكية',
-        s4_title: '١٣٦.٢° جنوب شرق',
-        s4_sub: '✓ الهاتف متّجه نحو الكعبة المشرفة',
-        tab_prayers: 'المواقيت',
-        tab_alarm: 'منبّه الفجر',
-        tab_adhkar: 'الأذكار',
-        tab_qibla: 'القبلة',
-        phone_hint: 'اضغط على التبويبات أسفل شاشة الهاتف لمعاينة شاشات التطبيق',
-        feat_tag: 'الإصدار v1.4.9 • ٨ منظومات ذكية',
-        feat_title: 'كل ما يحتاجه المسلم للاستيقاظ والخشوع في تطبيق واحد',
-        feat_sub: 'تم تطوير كل ميزة بعناية فائقة لتعمل بدون إنترنت وبدون استنزاف للبطارية، مع توافق كامل مع أندرويد 8.0 حتى أندرويد 15.',
-        f1_num: '٠١',
-        f1_title: 'منبّه الفجر بـ ٤ تحديات استيقاظ',
-        f1_desc: 'اختر بين المعادلات الحسابية، هزّ الهاتف، تحدي الذكر، أو السحب للاستيقاظ، مع التحقق من الاستيقاظ بعد الفجر بـ ٥ دقائق وصوت تصاعدي هادئ يبدأ من ٢٥٪.',
-        f1_badge: 'لا مزيد من تفويت الفجر',
-        f2_num: '٠٢',
-        f2_title: 'الصامت التلقائي في المسجد والجمعة',
-        f2_desc: 'يحوّل الهاتف للوضع الصامت تلقائياً وقت الصلاة (١٠–٦٠ دقيقة) أو خطبة الجمعة (٢٠–٩٠ دقيقة) ويعيد الصوت فور الانتهاء مع تذكير بدعاء الذهاب للمسجد.',
-        f2_badge: 'خشوع بلا إزعاج',
-        f3_num: '٠٣',
-        f3_title: 'دعاء تلقائي بعد الأذان و٢٩٢ صوت أذان',
-        f3_desc: 'تشغيل دعاء ما بعد الأذان تلقائياً فور انتهاء الأذان، مع مكتبة تضم ٢٩٢ تسجيلاً لأشهر المؤذنين وإمكانية تخصيص مستوى الصوت لكل صلاة من ٢٥٪ إلى ١٠٠٪.',
-        f3_badge: '٢٩٢ صوت أذان نقي',
-        f4_num: '٠٤',
-        f4_title: 'اقلب الهاتف لكتم الصوت المؤقت',
-        f4_desc: 'حسّاس ذكي يتيح لك كتم صوت الأذان أو المنبّه فوراً بمجرد قلب الهاتف على وجهه على الطاولة أو الضغط على أزرار الصوت، مع حماية ذكية أثناء المكالمات.',
-        f4_badge: 'تحكّم طبيعي فوري',
-        f5_num: '٠٥',
-        f5_title: 'تذكير صيام السنّة ومنبّه السحور',
-        f5_desc: 'تنبيهات مسائية ذكية لصيام الإثنين والخميس والأيام البيض وعاشوراء وعرفة، مع جدولة منبّه السحور تلقائياً قبل أذان الفجر بضغطة واحدة.',
-        f5_badge: 'تقويم هجري ذكي',
-        f6_num: '٠٦',
-        f6_title: '١٢١ ذكراً وإحصائيات ٣٠ يوماً',
-        f6_desc: '١٢١ ذكراً موثّقاً في ٦ أقسام (بعد الصلاة، أذكار الصلاة، المسجد، الصباح، المساء، النوم) مع سبحة إلكترونية ولوحة إحصائيات شهرية لآخر ٣٠ يوماً.',
-        f6_badge: '١٢١ ذكراً في ٦ أقسام',
-        f7_num: '٠٧',
-        f7_title: 'منبّهات يومية بلمسة + حارس تعارض الصلاة',
-        f7_desc: '٤ قوالب جاهزة بضغطة واحدة (العمل ٧:٣٠ ص، قيلولة بعد الظهر، دواء بعد العصر، مراجعة مسائية) مع تنبيه ذكي يمنع تعارض منبهك مع وقت الأذان أو الإقامة ويقترح الموعد الأنسب.',
-        f7_badge: 'منبّه يومي بدون تعارض',
-        f8_num: '٠٨',
-        f8_title: 'بطاقات مشاركة فاخرة + صوت مستقل لكل صلاة',
-        f8_desc: 'ولّد بطاقات استوديو 1080×1350 للمواقيت والأذكار وصيام السنّة ويوم الجمعة للمشاركة الفورية، مع تحكم مستقل في مستوى صوت كل صلاة (١٠٪–١٠٠٪) وتدرّج تصاعدي هادئ.',
-        f8_badge: 'ذكّر غيرك ولك الأجر',
-        cmp_tag: 'مقارنة شفافة',
-        sc_tag: 'بطاقات مشاركة استوديو 1080×1350',
-        sc_title: 'ذكّر غيرك ولك الأجر — ٨ تصاميم طبيعية + صورة من اختيارك',
-        sc_sub: 'يولّد التطبيق ٨ خلفيات طبيعية ومعمارية جاهزة ويتيح لك اختيار أي صورة من جهازك مع ضبط تلقائي لمكان الآية أو الحديث وتباين الخط حتى لا تختفي معالم الصورة — بدون شريط إعلاني سفلي.',
-        sc_c1_title: 'مواقيت الصلاة اليومية',
-        sc_c2_title: 'آية الكرسي وأذكار اليوم',
-        sc_c3_title: 'تذكير الصيام وموعد السحور',
-        sc_c4_title: 'حديث وسُنَن يوم الجمعة',
-        sc_c5_title: 'سورة الكهف — كثبان الغروب',
-        sc_c6_title: 'سيّد الاستغفار — أفق السكينة',
-        sc_c7_title: 'قيام الليل — قمر البحيرة',
-        sc_c8_title: 'أذكار النوم — الشفق القطبي',
-        sc_dl_btn: 'تنزيل البطاقة (PNG)',
-        cmp_title: 'لماذا يفضّل المستخدمون Mo Alarm؟',
-        cmp_th1: 'الميزة',
-        cmp_th2: 'تطبيق Mo Alarm',
-        cmp_th3: 'تطبيقات الآذان التقليدية',
-        cmp_r1_c1: 'خلوّ كامل من الإعلانات المزعجة والتتبّع',
-        cmp_r1_c2: '✓ مجاني ١٠٠٪ وبدون أي إعلان',
-        cmp_r1_c3: '✕ إعلانات منبثقة قبل وبعد الأذان',
-        cmp_r2_c1: 'منبّه فجر بـ ٤ تحديات استيقاظ + التحقق بعد ٥ دقائق',
-        cmp_r2_c2: '✓ مدمج ومربوط فلكياً بوقت الفجر والشروق',
-        cmp_r2_c3: '✕ منبّه عادي يسهل إغلاقه أثناء النوم',
-        cmp_r3_c1: '٢٩٢ صوت أذان + دعاء تلقائي بعد الأذان + كتم بقلب الهاتف',
-        cmp_r3_c2: '✓ مدعوم بالكامل في الإصدار v1.4.9',
-        cmp_r3_c3: '✕ غير متوفر',
-        cmp_r4_c1: 'العمل بدون إنترنت وخفّة استهلاك البطارية',
-        cmp_r4_c2: '✓ حساب فلكي محلي بدون سحب بطارية أو سخونة',
-        cmp_r4_c3: '✕ يتطلب اتصالاً دائماً ويستنزف البطارية',
-        cmp_r5_c1: 'منبّهات يومية ذكية تمنع التعارض مع وقت الصلاة + بطاقات مشاركة 1080×1350',
-        cmp_r5_c2: '✓ ٤ قوالب بلمسة واحدة + حارس تعارض الصلاة',
-        cmp_r5_c3: '✕ منبّه منفصل ولا يراعي مواقيت الصلاة',
-        dl_tag: 'جاهز للتحميل الفوري',
-        dl_title: 'حمّل Mo Alarm الآن في أقل من ٣٠ ثانية',
-        dl_sub: 'ملف التثبيت الرسمي مباشر من مستودع GitHub ومفحوص بالكامل. إذا كان لديك إصدار سابق، يمكنك تثبيت التحديث مباشرة فوقه دون حذف بياناتك.',
-        dl_reassure: '<strong style="color:#34D399;">تثبيت مباشر ومطمئن:</strong> يُحمَّل التطبيق مجاناً من صفحتنا الرسمية؛ عند فتح الملف على أندرويد اضغط <strong>«تثبيت»</strong> لمرة واحدة واستمتع بتطبيق هادئ يعمل بالكامل بدون إنترنت وبدون إعلانات أو سحب بطارية.',
-        st1_num: '١',
-        st1_title: 'حمّل ملف APK',
-        st1_desc: 'اضغط على زر التحميل المباشر لتنزيل <code>MoAlarm-v1.4.9.apk</code>.',
-        st2_num: '٢',
-        st2_title: 'افتح الملف وثبّته',
-        st2_desc: 'وافق على التثبيت من المتصفح عندما يطلب نظام أندرويد ذلك.',
-        st3_num: '٣',
-        st3_title: 'حدّد موقعك بلمسة',
-        st3_desc: 'افتح التطبيق من شاشتك الرئيسية واضبط منبّه الفجر.',
-        dl_btn_choose: 'اختر نسختك وحمّل الآن (أندرويد / أيفون)',
-        dl_btn_rel: 'صفحة الإصدار على GitHub',
-        ios_guide_title: 'طريقة التثبيت على الأيفون مجاناً (iOS 17+ — ملف .ipa عبر Sideloadly أو AltStore)',
-        ios_step_1: '<strong>١. حمّل نسخة الأيفون:</strong> اضغط على زر التحميل واختر <strong>نسخة الأيفون (iOS .ipa)</strong> لحفظ آخر إصدار تلقائياً.',
-        ios_step_2: '<strong>٢. ثبّت عبر Sideloadly أو AltStore / SideStore (مجاناً):</strong> افتح برنامج <a href="https://sideloadly.io" target="_blank" rel="noopener" style="color:var(--accent); text-decoration:underline;">Sideloadly</a> (ويندوز/ماك) أو <a href="https://altstore.io" target="_blank" rel="noopener" style="color:var(--accent); text-decoration:underline;">AltStore</a>، وصّل الأيفون، واسحب ملف <code>.ipa</code> مع إدخال حساب Apple ID العادي (المجاني).',
-        ios_step_3: '<strong>٣. وثّق الشهادة على الأيفون:</strong> افتح <code>الإعدادات ← عام ← VPN وإدارة الجهاز</code> (Settings → General → VPN &amp; Device Management) واضغط <strong>الوثوق (Trust)</strong>، مع تفعيل <code>وضع المطور (Developer Mode)</code> في iOS 17+.',
-        qr_title: 'امسح الرمز للتحميل من الهاتف',
-        qr_tab_android: 'أندرويد (APK)',
-        qr_tab_ios: 'أيفون (iOS)',
-        qr_meta: 'الإصدار: <strong>v1.4.9</strong> • Android 8.0+ &amp; iOS 17+',
-        qr_downloads: 'إجمالي التنزيلات: موثّق على GitHub',
-        modal_badge: 'تحديث تلقائي لآخر إصدار رسمي',
-        modal_title: 'اختر نوع هاتفك للتحميل المباشر',
-        modal_sub: 'يتوفر Mo Alarm مجاناً بالكامل وبدون أي إعلانات لكل من هواتف الأندرويد والأيفون بآخر إصدار رسمي.',
-        modal_detected: '✓ جهازك الحالي',
-        modal_android_title: 'نسخة الأندرويد (Android)',
-        modal_android_desc: 'تثبيت فوري بضغطة واحدة عبر ملف <code>MoAlarm-v1.4.9.apk</code> الرسمي.',
-        modal_android_btn: 'تنزيل للأندرويد (APK)',
-        modal_ios_title: 'نسخة الأيفون (iPhone / iOS)',
-        modal_ios_desc: 'ملف <code>MoAlarm-iOS.ipa</code> للتثبيت المجاني عبر Sideloadly أو AltStore.',
-        modal_ios_btn: 'تنزيل للأيفون (IPA)',
-        modal_ios_guide: 'شرح التثبيت على الأيفون في ٣ خطوات',
-        cl_title: 'أبرز تحديثات آخر إصدار (مزامنة تلقائية من GitHub)',
-        cl_item_1: 'شاشة أذان كاملة لجميع الصلوات الخمس مع سحب سلس للإيقاف افتراضياً، وعدّاد ثلاثي المراحل (الأذان ← الإقامة ← انتهاء الصلاة ← الصلاة القادمة).',
-        cl_item_2: 'بطاقات مشاركة استوديو 1080×1350 بـ ٨ خلفيات طبيعية أو أي صورة من هاتفك، ومنبّهات يومية بلمسة واحدة مع حارس تعارض الصلاة.',
-        cl_item_3: 'كتم فوري للأذان بقلب الهاتف (0ms)، ٢٩٢ صوت أذان، وضع الجمعة الذكي، و١٢١ ذكراً موثّقاً بدون إنترنت أو إعلانات.',
-        faq_tag: 'إجابات سريعة',
-        faq_title: 'الأسئلة الشائعة وطريقة الضبط المثالي',
-        faq_sub: 'كل ما تحتاج معرفته حول التثبيت المباشر، خفّة استهلاك البطارية، وضمان عمل الأذان ومنبّه الفجر بدقة ١٠٠٪.',
-        faq_q1: 'هل التطبيق خفيف على البطارية ويحافظ على خصوصيتي بدون إنترنت؟',
-        faq_a1: 'نعم ١٠٠٪. يعمل Mo Alarm بحساب فلكي محلي بالكامل على هاتفك دون الحاجة لاتصال دائم بالإنترنت، مما يمنع استنزاف البطارية أو سخونة الهاتف، وهو خالٍ تماماً من أي إعلانات أو تتبّع للبيانات.',
-        faq_q2: 'ماذا أفعل إذا ظهرت رسالة Google Play Protect أثناء التثبيت؟',
-        faq_a2: 'لأن التطبيق يُحمّل مباشرة من GitHub Releases وليس من متجر بلاي، قد يظهر تنبيه قياسي من أندرويد. اضغط على <strong>«مزيد من التفاصيل / More details»</strong> ثم اختر <strong>«التثبيت على أي حال / Install anyway»</strong>.',
-        faq_q3: 'كيف أضمن عدم تأخر الأذان أو منبّه الفجر في الخلفية؟',
-        faq_a3: 'عند فتح التطبيق لأول مرة، ستظهر لك بطاقة إعداد ذكية تتيح لك بضغطة واحدة منح إذن <strong>المنبهات الدقيقة (Exact Alarms)</strong> واستثناء التطبيق من <strong>قيود البطارية (Unrestricted Battery)</strong> ليعمل بدقة التوقيت الذري.',
-        faq_q4: 'كيف أحصل على التحديثات الجديدة مستقبلاً؟',
-        faq_a4: 'يحتوي التطبيق على نظام تحديث داخلي تلقائي يعرض لك نافذة عند صدور أي إصدار جديد لتحميله وتثبيته مباشرة، كما أن هذه الصفحة تتحدث تلقائياً بآخر إصدار من GitHub.',
-        sticky_sub: 'مجاني ١٠٠٪ • بدون إعلانات',
-        sticky_btn: 'تحميل',
-        contact_tag: 'تطوير: م. محمد رضا عامر (Mohamed Reda Amer)',
-        contact_title: 'تواصل معي مباشرةً',
-        contact_sub: 'يسعدني دائماً استقبال اقتراحاتكم لتطوير التطبيق، أو الإبلاغ عن أي ملاحظة، أو التواصل المهني والتعاون في المشاريع البرمجية والذكاء الاصطناعي.',
-        c_linkedin_lbl: 'حساب LinkedIn',
-        c_github_lbl: 'حساب GitHub',
-        c_email_lbl: 'البريد الإلكتروني',
-        c_issues_lbl: 'اقتراح ميزة أو دعم',
-        c_issues_handle: 'GitHub Issues',
-        footer_title: 'Mo Alarm — مؤذّن ومنبّه الفجر الذكي',
-        footer_sub: 'مجاني بالكامل لوجه الله • تطوير م. محمد رضا عامر © 2026'
-      },
-      en: {
-        dir: 'ltr',
-        lang_btn_label: 'عربي',
-        brand_sub: 'Smart Prayer & Fajr Wake-Up Companion',
-        nav_features: 'Smart Features',
-        nav_compare: 'Why Mo Alarm?',
-        nav_install: 'How to Install',
-        nav_faq: 'FAQ',
-        nav_contact: 'Contact Me',
-        nav_download: 'Download App',
-        hero_badge: '3 Apps in 1 • Android &amp; iPhone • Zero Ads &amp; Zero Battery Drain',
-        hero_title: 'Your Prayers, Adhkar &amp; <span class="gold-highlight">Smart Day Alarm</span> in One Light App',
-        hero_lead: '<strong>Mo Alarm</strong> replaces three separate apps—combining offline astronomical prayer times, Hisn al-Muslim &amp; interactive Tasbih, and smart wake-up &amp; schedule alarms centered around your Salah, with zero ads and zero battery drain.',
-        cta_primary: 'Free Download (Android &amp; iPhone)',
-        cta_share: 'Share Link with Friends',
-        trust_1: 'Zero Ads &amp; Ultra-Low Battery',
-        trust_2: '120Hz UI & Lock-Screen Widgets',
-        trust_3: '292 Adhan Voices & 121 Authentic Adhkar',
-        trust_downloads: 'Official Downloads: Verified on GitHub',
-        mock_loc: 'Cairo • Egyptian Survey',
-        mock_next_lbl: 'Next Prayer • Fajr',
-        mock_fajr_time: '04:18 AM',
-        mock_next_sub: 'Wake-Up Challenge + Post-Adhan Dua Active',
-        p_fajr: 'Fajr',
-        p_fajr_val: '04:18 AM • Wake-Up Alarm',
-        p_sunrise: 'Sunrise',
-        p_sunrise_val: '05:49 AM • Notification',
-        p_dhuhr: 'Dhuhr',
-        p_dhuhr_val: '11:54 AM • Full Adhan',
-        p_asr: 'Asr',
-        p_asr_val: '03:29 PM • Full Adhan',
-        p_maghrib: 'Maghrib',
-        p_maghrib_val: '06:19 PM • Adhan + Dua',
-        p_isha: 'Isha',
-        p_isha_val: '07:39 PM • Full Adhan',
-        s2_tag: 'Smart Fajr Wake-Up',
-        s2_title: 'Wake-Up Challenge',
-        s2_sub: 'Ringing continues until you solve the math equation or shake the phone to ensure you are fully awake.',
-        s2_r1_k: 'Math: (14 × 3) + 8 = ?',
-        s2_r1_v: '50',
-        s2_r2_k: 'Gentle Rising Volume',
-        s2_r2_v: '25% → 100%',
-        s2_r3_k: 'Flip Phone to Mute',
-        s2_r3_v: 'Enabled',
-        s2_r4_k: 'Mosque Auto-Silent',
-        s2_r4_v: '25 mins',
-        s3_tag: '121 Adhkar Across 6 Categories',
-        s3_title: '30-Day Consistency',
-        s3_sub: 'Digital Tasbih (0–100) with Haptic Feedback + Monthly Insights',
-        s3_r1_k: 'Post-Salah Adhkar',
-        s3_r1_v: '33 / 33',
-        s3_r2_k: 'Morning & Evening Adhkar',
-        s3_r2_v: 'Auto Reminder',
-        s3_r3_k: 'Monday & Thursday Fasting',
-        s3_r3_v: 'With Suhoor Alarm',
-        s4_tag: 'Astronomical Qibla Compass',
-        s4_title: '136.2° South-East',
-        s4_sub: '✓ Aligned with the Holy Kaaba in Makkah',
-        tab_prayers: 'Prayers',
-        tab_alarm: 'Fajr Alarm',
-        tab_adhkar: 'Adhkar',
-        tab_qibla: 'Qibla',
-        phone_hint: 'Tap the tabs at the bottom of the phone screen to preview each view',
-        feat_tag: 'Release v1.4.9 • 8 Smart Worship Systems',
-        feat_title: 'Everything You Need for Punctual Prayer & Serenity',
-        feat_sub: 'Engineered for zero background battery drain and complete offline reliability on Android 8.0 through Android 15.',
-        f1_num: '01',
-        f1_title: 'Fajr Alarm with 4 Wake-Up Challenges',
-        f1_desc: 'Choose between Math Equations, Phone Shake, Dhikr Verification, or Slide-to-Wake, with a 5-minute post-Fajr awake check and rising volume from 25% to 100%.',
-        f1_badge: 'Never Oversleep Fajr',
-        f2_num: '02',
-        f2_title: 'Mosque & Jumu\'ah Auto-Silent Mode',
-        f2_desc: 'Automatically switches your phone to Silent/DND during daily prayers (10–60 mins) or Friday Jumu\'ah (20–90 mins) and restores your ringer afterwards.',
-        f2_badge: 'Serene Worship',
-        f3_num: '03',
-        f3_title: 'Auto Post-Adhan Dua & 292 Adhan Voices',
-        f3_desc: 'Automatically plays the authentic Dua after Adhan finishes, with an online/offline library of 292 Muezzin recordings and per-prayer volume control (25%–100%).',
-        f3_badge: '292 Authentic Recordings',
-        f4_num: '04',
-        f4_title: 'Flip-to-Mute & Hardware Key Control',
-        f4_desc: 'Instantly silence Adhan playback by flipping your phone face-down on a table or pressing hardware volume keys, with smart call-state protection.',
-        f4_badge: 'Instant Natural Control',
-        f5_num: '05',
-        f5_title: 'Sunnah Fasting & Auto-Suhoor Alarm',
-        f5_desc: 'Evening reminders for Mondays & Thursdays, White Days (13–15 Hijri), Ashura, and Arafah, plus one-tap automatic Suhoor alarm scheduling before Fajr.',
-        f5_badge: 'Smart Hijri Calendar',
-        f6_num: '06',
-        f6_title: '121 Authentic Adhkar & 30-Day Insights',
-        f6_desc: '121 vocalized Adhkar across 6 categories (Post-Salah, Prayer Duas, Mosque, Morning, Evening, Sleep), digital Tasbih, and a 30-day worship consistency sheet.',
-        f6_badge: '121 Adhkar in 6 Categories',
-        f7_num: '07',
-        f7_title: '1-Tap Daily Alarms + Prayer-Conflict Guard',
-        f7_desc: '4 one-tap everyday presets (Work 7:30 AM, Dhuhr Nap, Asr Medicine, Night Review) paired with a smart conflict guard that warns when an alarm overlaps Adhan or Iqamah.',
-        f7_badge: 'Zero Conflict With Salah',
-        f8_num: '08',
-        f8_title: 'Studio Share Cards & Per-Prayer Volume',
-        f8_desc: 'Generate 1080×1350 studio cards for daily prayers, Ayat al-Kursi, fasting reminders, and Friday Salawat, plus per-prayer volume control (10%–100%) and smooth fade-in.',
-        f8_badge: 'Remind Others & Earn Reward',
-        cmp_tag: 'Transparent Comparison',
-        sc_tag: 'Studio 1080×1350 Share Cards',
-        sc_title: 'Remind Others & Earn Reward — 8 Scenic Designs + Any Custom Photo',
-        sc_sub: 'Generate 8 curated scenic cards or pick any photo from your device — Mo Alarm automatically adapts text placement and contrast so focal subjects stay clear, with zero bottom ad bars.',
-        sc_c1_title: 'Daily Prayer Schedule',
-        sc_c2_title: 'Daily Ayah & Adhkar',
-        sc_c3_title: 'Fasting Reminder & Times',
-        sc_c4_title: 'Jumu\'ah Salawat Hadith',
-        sc_c5_title: 'Surah Al-Kahf — Desert Sunset',
-        sc_c6_title: 'Sayyid Al-Istighfar — Calm Sea',
-        sc_c7_title: 'Qiyam Al-Layl — Moonlit Lake',
-        sc_c8_title: 'Sleep Adhkar — Green Aurora',
-        sc_dl_btn: 'Download Card (PNG)',
-        cmp_title: 'Why Users Prefer Mo Alarm',
-        cmp_th1: 'Feature',
-        cmp_th2: 'Mo Alarm',
-        cmp_th3: 'Typical Prayer Apps',
-        cmp_r1_c1: '100% Free of Ads, Popups & Tracking',
-        cmp_r1_c2: '✓ 100% Free & Zero Ads Forever',
-        cmp_r1_c3: '✕ Intrusive video ads before/after Adhan',
-        cmp_r2_c1: 'Fajr Alarm with 4 Wake-Up Challenges + 5m Awake Check',
-        cmp_r2_c2: '✓ Built-in & astronomically tied to Fajr/Sunrise',
-        cmp_r2_c3: '✕ Basic alarm easily dismissed while half-asleep',
-        cmp_r3_c1: '292 Adhan Voices + Auto Post-Adhan Dua + Flip-to-Mute',
-        cmp_r3_c2: '✓ Fully supported in v1.4.9',
-        cmp_r3_c3: '✕ Not available',
-        cmp_r4_c1: '100% Offline Engine &amp; Ultra-Low Battery Usage',
-        cmp_r4_c2: '✓ Local calculation with zero battery drain or heat',
-        cmp_r4_c3: '✕ Requires constant internet & drains battery',
-        cmp_r5_c1: 'Smart Daily Alarms That Prevent Prayer Conflicts + 1080×1350 Share Cards',
-        cmp_r5_c2: '✓ 4 one-tap presets + live Prayer-Conflict Guard',
-        cmp_r5_c3: '✕ Separate alarm app with no prayer awareness',
-        dl_tag: 'Ready for Instant Download',
-        dl_title: 'Install Mo Alarm in Under 30 Seconds',
-        dl_sub: 'Official release APK served directly from GitHub Releases. If you already have an earlier build installed, you can install this update directly on top without losing data.',
-        dl_reassure: '<strong style="color:#34D399;">Calm Direct Install:</strong> Downloaded directly for free from our official page; when opening the file on Android, tap <strong>"Install"</strong> once and enjoy a serene offline app with zero ads and zero battery drain.',
-        st1_num: '1',
-        st1_title: 'Download the APK',
-        st1_desc: 'Tap the direct download button to save <code>MoAlarm-v1.4.9.apk</code>.',
-        st2_num: '2',
-        st2_title: 'Open & Install',
-        st2_desc: 'Open the downloaded file and allow browser installation if prompted.',
-        st3_num: '3',
-        st3_title: 'One-Tap Location Setup',
-        st3_desc: 'Open Mo Alarm from your home screen, detect your city, and set your Fajr alarm.',
-        dl_btn_choose: 'Choose Your Device &amp; Download (Android / iPhone)',
-        dl_btn_rel: 'View Release on GitHub',
-        ios_guide_title: 'How to Install on iPhone for Free (iOS 17+ — .ipa via Sideloadly or AltStore)',
-        ios_step_1: '<strong>1. Download the iPhone build:</strong> Click the Download button and select <strong>iPhone (iOS .ipa)</strong> to grab the latest release automatically.',
-        ios_step_2: '<strong>2. Sideload for Free via Sideloadly or AltStore / SideStore:</strong> Open <a href="https://sideloadly.io" target="_blank" rel="noopener" style="color:var(--accent); text-decoration:underline;">Sideloadly</a> (Windows/Mac) or <a href="https://altstore.io" target="_blank" rel="noopener" style="color:var(--accent); text-decoration:underline;">AltStore</a>, connect your iPhone, and drag the <code>.ipa</code> file using your free Apple ID.',
-        ios_step_3: '<strong>3. Trust on iPhone:</strong> Go to <code>Settings → General → VPN &amp; Device Management</code>, tap <strong>Trust</strong> on your Apple ID certificate, and enable <code>Developer Mode</code> on iOS 17+.',
-        qr_title: 'Scan QR Code with Your Phone',
-        qr_tab_android: 'Android (APK)',
-        qr_tab_ios: 'iPhone (iOS)',
-        qr_meta: 'Version: <strong>v1.4.9</strong> • Android 8.0+ &amp; iOS 17+',
-        qr_downloads: 'Total Downloads: Verified on GitHub',
-        modal_badge: 'Auto-synced with Latest Official Release',
-        modal_title: 'Choose Your Device to Download',
-        modal_sub: 'Mo Alarm is 100% free and ad-free for both Android and iPhone, always serving the newest official release.',
-        modal_detected: '✓ Your Device',
-        modal_android_title: 'Android Version',
-        modal_android_desc: 'One-tap direct install via the official <code>MoAlarm-v1.4.9.apk</code> package.',
-        modal_android_btn: 'Download for Android (APK)',
-        modal_ios_title: 'iPhone / iOS Version',
-        modal_ios_desc: 'Official <code>MoAlarm-iOS.ipa</code> for free install via Sideloadly or AltStore.',
-        modal_ios_btn: 'Download for iPhone (IPA)',
-        modal_ios_guide: 'View 3-Step Free iPhone Install Guide',
-        cl_title: 'What\'s New in Latest Release (Auto-Synced from GitHub)',
-        cl_item_1: 'Full-screen Adhan across all 5 obligatory prayers with smooth Slide-to-Dismiss default, plus 3-phase live countdown (Adhan → Iqamah → Prayer End → Next Prayer).',
-        cl_item_2: 'Studio 1080×1350 Share Cards with 8 scenic backdrops or any custom gallery photo, plus 1-tap daily alarms with Prayer-Conflict Guard.',
-        cl_item_3: '0ms Flip-to-Mute, 292 Adhan voices, independent Jumu\'ah Smart Mode, and 121 authentic Adhkar—100% offline & zero ads.',
-        faq_tag: 'Quick Answers',
-        faq_title: 'Frequently Asked Questions & Setup Guide',
-        faq_sub: 'Everything you need to know about direct installation, ultra-low battery consumption, and 100% reliable background alarms.',
-        faq_q1: 'Is Mo Alarm light on battery and completely private offline?',
-        faq_a1: 'Yes, 100%. Mo Alarm calculates all prayer times locally on your phone without constant internet access—preventing battery drain or overheating—and contains zero ads, trackers, or personal data collection.',
-        faq_q2: 'What if Google Play Protect shows a prompt during installation?',
-        faq_a2: 'Because the APK is downloaded directly from GitHub Releases rather than the Play Store, Android may show a standard prompt. Tap <strong>"More details"</strong> and then select <strong>"Install anyway"</strong>.',
-        faq_q3: 'How do I ensure Fajr alarms & Adhan never get delayed in the background?',
-        faq_a3: 'On first launch, Mo Alarm shows a one-tap setup card to grant <strong>Exact Alarms</strong> and <strong>Unrestricted Battery</strong> exemption so alarms fire with atomic precision on Samsung, Xiaomi, Oppo, and all Android devices.',
-        faq_q4: 'How do I get future app updates?',
-        faq_a4: 'Mo Alarm includes a built-in auto-updater that notifies you whenever a new release is published on GitHub, and this landing page automatically syncs with the latest release.',
-        sticky_sub: '100% Free • Zero Ads',
-        sticky_btn: 'Download',
-        contact_tag: 'Developed by Eng. Mohamed Reda Amer',
-        contact_title: 'Get in Touch Directly',
-        contact_sub: 'I always welcome your feature suggestions, bug reports, or professional inquiries regarding software engineering, data solutions, and AI projects.',
-        c_linkedin_lbl: 'LinkedIn Profile',
-        c_github_lbl: 'GitHub Profile',
-        c_email_lbl: 'Direct Email',
-        c_issues_lbl: 'Feature Request / Support',
-        c_issues_handle: 'GitHub Issues',
-        footer_title: 'Mo Alarm — Smart Prayer & Fajr Wake-Up Companion',
-        footer_sub: '100% Free for the Muslim Community • By Mohamed Reda Amer © 2026'
-      }
-    };
-
-    function applyLanguage(lang) {
-      isEnglish = (lang === 'en');
-      const dict = i18n[isEnglish ? 'en' : 'ar'];
-      document.documentElement.lang = isEnglish ? 'en' : 'ar';
-      document.documentElement.dir = dict.dir;
-      const btnLabel = document.getElementById('lang-btn-label');
-      if (btnLabel) btnLabel.textContent = dict.lang_btn_label;
-      document.querySelectorAll('[data-i18n]').forEach(el => {
-        const key = el.getAttribute('data-i18n');
-        if (key && dict[key] !== undefined) {
-          el.innerHTML = dict[key];
-        }
-      });
-      try {
-        localStorage.setItem('mo_alarm_landing_lang', isEnglish ? 'en' : 'ar');
-      } catch (e) {}
-    }
-
-    function toggleLanguage() {
-      applyLanguage(isEnglish ? 'ar' : 'en');
-    }
-
-    async function shareApp() {
-      const shareUrl = 'https://mohamedredaaa.github.io/mo-alarm/';
-      const shareData = {
-        title: isEnglish ? 'Mo Alarm — Prayers, Adhkar & Smart Day Alarm' : 'Mo Alarm — صلاتك، أذكارك، ومنبّه يومك الذكي',
-        text: isEnglish
-          ? 'Replaces 3 apps on your phone: offline prayer times, Hisn al-Muslim & Tasbih, and smart alarms centered around Salah (100% Free & Zero Ads):'
-          : 'بدل ٣ تطبيقات على الموبايل، جرّب التطبيق ده جامع مواقيت الصلاة وحصن المسلم ومنبه الفجر والمواعيد في مكان واحد خفيف وبدون ولا إعلان:',
-        url: shareUrl
-      };
-      if (navigator.share) {
-        try { await navigator.share(shareData); return; } catch (e) {}
-      }
-      try {
-        await navigator.clipboard.writeText(shareUrl);
-        const btnText = document.getElementById('share-btn-text');
-        if (btnText) {
-          const old = btnText.textContent;
-          btnText.textContent = isEnglish ? '✓ Link copied to clipboard!' : '✓ تم نسخ الرابط بنجاح!';
-          setTimeout(() => { btnText.textContent = old; }, 2500);
-        }
-      } catch (e) {}
-    }
-
-    // Live countdown ticker in phone preview
-    let remainingSecs = 3 * 3600 + 42 * 60 + 19;
-    setInterval(() => {
-      remainingSecs = remainingSecs > 0 ? remainingSecs - 1 : 13339;
-      const h = String(Math.floor(remainingSecs / 3600)).padStart(2, '0');
-      const m = String(Math.floor((remainingSecs % 3600) / 60)).padStart(2, '0');
-      const s = String(remainingSecs % 60).padStart(2, '0');
-      const el = document.getElementById('live-countdown');
-      if (el) el.textContent = `${h}:${m}:${s}`;
-    }, 1000);
-
-    // Initialize language from URL or localStorage
-    (function initPage() {
-      const params = new URLSearchParams(window.location.search);
-      const langParam = params.get('lang');
-      const savedLang = localStorage.getItem('mo_alarm_landing_lang');
-      if (langParam === 'en' || (!langParam && savedLang === 'en')) {
-        applyLanguage('en');
-      }
-    })();
-
-    let currentQrPlatform = 'android';
-    let latestResolvedState = {
-      tag: 'v1.4.9',
-      apkTag: 'v1.4.9',
-      sizeMB: '17.8 MB',
-      apkUrl: 'https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.9/MoAlarm-v1.4.9.apk',
-      ipaTag: 'v1.4.9',
-      ipaSizeMB: '24.8 MB',
-      ipaUrl: 'https://github.com/Mohamedredaaa/mo-alarm/releases/latest/download/MoAlarm-iOS.ipa',
-      releaseUrl: 'https://github.com/Mohamedredaaa/mo-alarm/releases/latest',
-      totalDownloads: 0,
-      latestDownloads: 0,
-      publishedAt: null,
-      arBullets: [],
-      enBullets: []
-    };
-
-    function detectVisitorPlatform() {
-      const ua = navigator.userAgent || '';
-      const isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
-      if (isIOS) return 'ios';
-      if (/Android/i.test(ua)) return 'android';
-      if (/Macintosh|Mac OS X/i.test(ua)) return 'ios';
-      return null;
-    }
-
-    function openDownloadModal(e) {
-      if (e) e.preventDefault();
-      const modal = document.getElementById('download-platform-modal');
-      if (!modal) return;
-      const detected = detectVisitorPlatform();
-      const androidCard = document.getElementById('modal-card-android');
-      const iosCard = document.getElementById('modal-card-ios');
-      if (androidCard) androidCard.classList.toggle('recommended', detected === 'android');
-      if (iosCard) iosCard.classList.toggle('recommended', detected === 'ios');
-      modal.classList.add('open');
-      document.body.style.overflow = 'hidden';
-    }
-
-    function closeDownloadModal() {
-      const modal = document.getElementById('download-platform-modal');
-      if (modal) modal.classList.remove('open');
-      document.body.style.overflow = '';
-    }
-
-    function closeDownloadModalSoon() {
-      setTimeout(() => {
-        closeDownloadModal();
-        setTimeout(syncLatestRelease, 4000);
-      }, 450);
-    }
-
-    function handleModalBackdropClick(e) {
-      if (e.target && e.target.id === 'download-platform-modal') {
-        closeDownloadModal();
-      }
-    }
-
-    document.addEventListener('keydown', (e) => {
-      if (e.key === 'Escape') closeDownloadModal();
-    });
-
-    function setQrPlatform(platform) {
-      currentQrPlatform = (platform === 'ios') ? 'ios' : 'android';
-      const btnAndroid = document.getElementById('qr-btn-android');
-      const btnIos = document.getElementById('qr-btn-ios');
-      if (btnAndroid) btnAndroid.classList.toggle('active', currentQrPlatform === 'android');
-      if (btnIos) btnIos.classList.toggle('active', currentQrPlatform === 'ios');
-      const targetUrl = currentQrPlatform === 'ios' ? latestResolvedState.ipaUrl : latestResolvedState.apkUrl;
-      const qrLink = document.getElementById('qr-code-link');
-      const qrImg = document.getElementById('qr-code-img');
-      if (qrLink) qrLink.href = targetUrl;
-      if (qrImg) {
-        qrImg.src = 'https://api.qrserver.com/v1/create-qr-code/?size=180x180&bgcolor=0B0F17&color=D4AF37&data=' + encodeURIComponent(targetUrl);
-      }
-    }
-
-    function parseReleaseChangelog(bodyText) {
-      if (!bodyText || typeof bodyText !== 'string') return { ar: [], en: [] };
-      const sections = bodyText.split(/\n---+\n/);
-      const extractBullets = (txt) => (txt || '')
-        .split('\n')
-        .map(l => l.trim())
-        .filter(l => l.startsWith('- ') || l.startsWith('* '))
-        .map(l => l.replace(/^[-*]\s+/, '').trim())
-        .filter(Boolean)
-        .slice(0, 4);
-      return {
-        ar: extractBullets(sections[0] || ''),
-        en: extractBullets(sections[1] || sections[0] || '')
-      };
-    }
-
-    function renderLiveChangelog() {
-      const listEl = document.getElementById('live-changelog-list');
-      if (!listEl) return;
-      const bullets = isEnglish ? latestResolvedState.enBullets : latestResolvedState.arBullets;
-      if (Array.isArray(bullets) && bullets.length > 0) {
-        listEl.innerHTML = '';
-        bullets.forEach(text => {
-          const li = document.createElement('li');
-          li.textContent = text;
-          listEl.appendChild(li);
-        });
-      }
-    }
-
-    function applyReleaseData(data) {
-      if (!data) return;
-      latestResolvedState = Object.assign({}, latestResolvedState, data);
-      const tag = latestResolvedState.tag || 'v1.4.9';
-      const apkTag = latestResolvedState.apkTag || tag;
-      const ipaTag = latestResolvedState.ipaTag || tag;
-      const sizeMB = latestResolvedState.sizeMB || '17.8 MB';
-      const ipaSizeMB = latestResolvedState.ipaSizeMB || '24.8 MB';
-      const totalDownloads = latestResolvedState.totalDownloads || 0;
-      const latestDownloads = latestResolvedState.latestDownloads || 0;
-      const apkUrl = latestResolvedState.apkUrl || 'https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.9/MoAlarm-v1.4.9.apk';
-      const ipaUrl = latestResolvedState.ipaUrl || 'https://github.com/Mohamedredaaa/mo-alarm/releases/latest/download/MoAlarm-iOS.ipa';
-      const releaseUrl = latestResolvedState.releaseUrl || ('https://github.com/Mohamedredaaa/mo-alarm/releases/tag/' + tag);
-
-      document.querySelectorAll('[data-apk-link]').forEach(el => { el.href = apkUrl; });
-      document.querySelectorAll('[data-ipa-link]').forEach(el => { el.href = ipaUrl; });
-      document.querySelectorAll('[data-release-link]').forEach(el => { el.href = releaseUrl; });
-
-      const totalAr = totalDownloads.toLocaleString('ar-EG');
-      const latestAr = latestDownloads.toLocaleString('ar-EG');
-      const totalEn = totalDownloads.toLocaleString('en-US');
-      const latestEn = latestDownloads.toLocaleString('en-US');
-
-      const apkFileName = latestResolvedState.apkFileName || `MoAlarm-${apkTag}.apk`;
-      i18n.ar.st1_desc = `اضغط على زر التحميل المباشر لتنزيل <code>${apkFileName}</code>.`;
-      i18n.ar.modal_android_desc = `تثبيت فوري بضغطة واحدة عبر ملف <code>${apkFileName}</code> الرسمي.`;
-      i18n.en.st1_desc = `Tap the direct download button to save <code>${apkFileName}</code>.`;
-      i18n.en.modal_android_desc = `One-tap direct install via the official <code>${apkFileName}</code> package.`;
-      i18n.ar.hero_badge = `الإصدار الرسمي ${tag} • أندرويد &amp; أيفون • بدون إعلانات`;
-      i18n.ar.cta_primary = `تحميل الإصدار ${tag} مجاناً (أندرويد &amp; أيفون)`;
-      i18n.ar.dl_btn_choose = `اختر نسختك وحمّل ${tag} (أندرويد / أيفون)`;
-      if (totalDownloads > 0) {
-        i18n.ar.trust_downloads = `إجمالي التحميلات الرسمية: ${totalAr} تنزيل (${latestAr} للإصدار ${tag})`;
-        i18n.ar.qr_downloads = `إجمالي التنزيلات: <strong>${totalAr}</strong> (${latestAr} لآخر إصدار)`;
-        i18n.en.trust_downloads = `Official Downloads: ${totalEn} total (${latestEn} on ${tag})`;
-        i18n.en.qr_downloads = `Total Downloads: <strong>${totalEn}</strong> (${latestEn} on latest)`;
-      }
-      i18n.ar.feat_tag = `الإصدار ${tag} • ٨ منظومات ذكية`;
-      i18n.ar.cmp_r3_c2 = `✓ مدعوم بالكامل في الإصدار ${tag}`;
-      i18n.ar.qr_meta = `الإصدار: <strong>${tag}</strong> • Android (${sizeMB}) &amp; iOS (${ipaSizeMB})`;
-      i18n.ar.sticky_sub = `أندرويد &amp; أيفون • مجاني ١٠٠٪`;
-      i18n.ar.modal_android_btn = `تنزيل للأندرويد (${apkTag})`;
-      i18n.ar.modal_ios_btn = `تنزيل للأيفون (${ipaTag})`;
-
-      i18n.en.hero_badge = `Official ${tag} • Android &amp; iPhone • 100% Ad-Free`;
-      i18n.en.cta_primary = `Free Download ${tag} (Android &amp; iPhone)`;
-      i18n.en.dl_btn_choose = `Choose Device &amp; Download ${tag} (Android / iPhone)`;
-      i18n.en.feat_tag = `Release ${tag} • 8 Smart Worship Systems`;
-      i18n.en.cmp_r3_c2 = `✓ Fully supported in ${tag}`;
-      i18n.en.qr_meta = `Version: <strong>${tag}</strong> • Android (${sizeMB}) &amp; iOS (${ipaSizeMB})`;
-      i18n.en.sticky_sub = `Android &amp; iPhone • 100% Free`;
-      i18n.en.modal_android_btn = `Download for Android (${apkTag})`;
-      i18n.en.modal_ios_btn = `Download for iPhone (${ipaTag})`;
-
-      const apkMetaEl = document.getElementById('modal-apk-meta');
-      if (apkMetaEl) apkMetaEl.textContent = `${apkTag} • ${sizeMB} • Android 8.0+`;
-      const ipaMetaEl = document.getElementById('modal-ipa-meta');
-      if (ipaMetaEl) ipaMetaEl.textContent = `${ipaTag} • ${ipaSizeMB} • iOS 17+`;
-      const modalLiveTag = document.getElementById('modal-live-tag');
-      if (modalLiveTag) modalLiveTag.textContent = tag;
-
-      const mockVer = document.getElementById('mock-version-label');
-      if (mockVer) mockVer.textContent = `Mo Alarm ${tag}`;
-      const stickyVer = document.getElementById('sticky-ver-tag');
-      if (stickyVer) stickyVer.textContent = tag;
-      const relBox = document.getElementById('release-path-box');
-      if (relBox) relBox.textContent = `Release: github.com/Mohamedredaaa/mo-alarm/releases/tag/${tag}`;
-      document.title = `Mo Alarm | مؤذّن ومنبّه الفجر الذكي — الإصدار الرسمي ${tag}`;
-
-      if (latestResolvedState.publishedAt) {
-        const dateEl = document.getElementById('live-release-date');
-        if (dateEl) {
-          const d = new Date(latestResolvedState.publishedAt);
-          dateEl.textContent = `${tag} • ${d.toISOString().slice(0, 10)}`;
-        }
-      }
-
-      setQrPlatform(currentQrPlatform);
-      applyLanguage(isEnglish ? 'en' : 'ar');
-      renderLiveChangelog();
-    }
-
-    // Auto-sync latest version, APK & IPA sizes/URLs, changelog, and total downloads across all releases
-    async function syncLatestRelease() {
-      const detected = detectVisitorPlatform();
-      if (detected === 'ios') currentQrPlatform = 'ios';
-
-      // 1. Instant load from localStorage cache
-      try {
-        const cached = localStorage.getItem('mo_alarm_release_cache_v3');
-        if (cached) {
-          applyReleaseData(JSON.parse(cached));
-        }
-      } catch (e) {}
-
-      let data = {
-        tag: 'v1.4.9',
-        apkTag: 'v1.4.9',
-        sizeMB: '17.8 MB',
-        ipaTag: 'v1.4.9',
-        ipaSizeMB: '24.8 MB',
-        totalDownloads: 0,
-        latestDownloads: 0,
-        apkUrl: 'https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.9/MoAlarm-v1.4.9.apk',
-        ipaUrl: 'https://github.com/Mohamedredaaa/mo-alarm/releases/latest/download/MoAlarm-iOS.ipa',
-        releaseUrl: 'https://github.com/Mohamedredaaa/mo-alarm/releases/latest',
-        publishedAt: null,
-        arBullets: [],
-        enBullets: []
-      };
-      let fetchedFromGitHub = false;
-
-      // 2. Fetch from GitHub Releases API (automatically resolves newest APK and newest IPA)
-      try {
-        const res = await fetch('https://api.github.com/repos/Mohamedredaaa/mo-alarm/releases?per_page=100', {
-          headers: { 'Accept': 'application/vnd.github+json' }
-        });
-        if (res.ok) {
-          const releases = await res.json();
-          if (Array.isArray(releases) && releases.length > 0) {
-            const stableReleases = releases.filter(r => !r.draft && !r.prerelease);
-            const pool = stableReleases.length > 0 ? stableReleases : releases;
-
-            let total = 0;
-            releases.forEach(rel => {
-              if (Array.isArray(rel.assets)) {
-                rel.assets.forEach(asset => {
-                  total += Number(asset.download_count || 0);
-                });
-              }
-            });
-
-            const headRelease = pool[0];
-            if (headRelease && headRelease.tag_name) {
-              data.tag = headRelease.tag_name;
-              data.publishedAt = headRelease.published_at;
-              data.releaseUrl = headRelease.html_url || ('https://github.com/Mohamedredaaa/mo-alarm/releases/tag/' + data.tag);
-              const parsed = parseReleaseChangelog(headRelease.body || '');
-              data.arBullets = parsed.ar;
-              data.enBullets = parsed.en;
-              if (Array.isArray(headRelease.assets)) {
-                data.latestDownloads = headRelease.assets.reduce((acc, a) => acc + Number(a.download_count || 0), 0);
-              }
-            }
-
-            // Find newest release with an Android .apk asset (prefer versioned MoAlarm-v*.apk)
-            const apkRelease = pool.find(r => Array.isArray(r.assets) && r.assets.some(a => a.name && a.name.toLowerCase().endsWith('.apk')));
-            if (apkRelease) {
-              const apkAsset = apkRelease.assets.find(a => a.name && /^moalarm-v.+\.apk$/i.test(a.name))
-                || apkRelease.assets.find(a => a.name === 'app-release.apk')
-                || apkRelease.assets.find(a => a.name && a.name.toLowerCase().endsWith('.apk'));
-              if (apkAsset) {
-                data.apkTag = apkRelease.tag_name || data.tag;
-                if (apkAsset.name) data.apkFileName = apkAsset.name;
-                if (apkAsset.browser_download_url) data.apkUrl = apkAsset.browser_download_url;
-                if (apkAsset.size) data.sizeMB = (apkAsset.size / (1024 * 1024)).toFixed(1) + ' MB';
-              }
-            }
-
-            // Find newest release with an iPhone .ipa asset
-            const ipaRelease = pool.find(r => Array.isArray(r.assets) && r.assets.some(a => a.name && a.name.toLowerCase().endsWith('.ipa')));
-            if (ipaRelease) {
-              const ipaAsset = ipaRelease.assets.find(a => a.name === 'MoAlarm-iOS.ipa')
-                || ipaRelease.assets.find(a => a.name && a.name.toLowerCase().endsWith('.ipa'));
-              if (ipaAsset) {
-                data.ipaTag = ipaRelease.tag_name || data.tag;
-                if (ipaAsset.browser_download_url) data.ipaUrl = ipaAsset.browser_download_url;
-                if (ipaAsset.size) data.ipaSizeMB = (ipaAsset.size / (1024 * 1024)).toFixed(1) + ' MB';
-              }
-            }
-
-            data.totalDownloads = total;
-            fetchedFromGitHub = true;
-          }
-        }
-      } catch (e) {}
-
-      // 3. Fallback to Shields.io if GitHub API is rate-limited (HTTP 403) or offline
-      if (!fetchedFromGitHub || data.totalDownloads === 0) {
-        try {
-          const sRes = await fetch('https://img.shields.io/github/downloads/Mohamedredaaa/mo-alarm/total.json');
-          if (sRes.ok) {
-            const sData = await sRes.json();
-            const count = parseInt(sData.value || sData.message, 10);
-            if (!isNaN(count) && count > 0) {
-              data.totalDownloads = count;
-              if (data.latestDownloads === 0) data.latestDownloads = count;
-            }
-          }
-        } catch (e) {}
-      }
-
-      // 4. Apply freshly fetched data and save to cache
-      applyReleaseData(data);
-      try {
-        localStorage.setItem('mo_alarm_release_cache_v3', JSON.stringify(data));
-      } catch (e) {}
-    }
-
-    const origToggleLanguage = toggleLanguage;
-    toggleLanguage = function() {
-      origToggleLanguage();
-      renderLiveChangelog();
-    };
-
-    syncLatestRelease();
-    document.querySelectorAll('[data-apk-link], [data-ipa-link]').forEach(btn => {
-      btn.addEventListener('click', () => {
-        setTimeout(syncLatestRelease, 4000);
-      });
-    });
-
-    // Show/hide mobile sticky download bar on scroll
-    window.addEventListener('scroll', () => {
-      const bar = document.getElementById('mobile-sticky-bar');
-      if (!bar) return;
-      if (window.scrollY > 420) {
-        bar.classList.add('visible');
-      } else {
-        bar.classList.remove('visible');
-      }
-    }, { passive: true });
-  </script>
+  <script src="assets/i18n.js"></script>
+  <script src="assets/site.js"></script>
 </body>
 </html>
