@@ -47,54 +47,9 @@
     return 'android';
   }
 
-  /* ==================== INTERACTIVE REAL-APP PHONE STAGE ==================== */
-  function initPhoneStage() {
-    const tablist = document.querySelector('[data-phone-tablist]');
-    const stageImg = document.getElementById('hero-phone-img');
-    if (!tablist || !stageImg) return;
-    const tabs = Array.from(tablist.querySelectorAll('[role="tab"]'));
-    const captionEl = document.getElementById('stage-caption');
-
-    function activateTab(tab) {
-      const lang = currentLang();
-      tabs.forEach((t) => {
-        const selected = t === tab;
-        t.setAttribute('aria-selected', selected ? 'true' : 'false');
-        t.tabIndex = selected ? 0 : -1;
-      });
-      const nextSrc = (lang === 'en' ? tab.dataset.srcEn : tab.dataset.srcAr) || tab.dataset.srcAr || tab.dataset.srcEn;
-      const nextAlt = (lang === 'en' ? tab.dataset.altEn : tab.dataset.altAr) || stageImg.alt;
-      if (nextSrc && stageImg.getAttribute('src') !== nextSrc) {
-        stageImg.setAttribute('src', nextSrc);
-      }
-      stageImg.setAttribute('alt', nextAlt);
-      if (captionEl) {
-        captionEl.textContent = (lang === 'en' ? tab.dataset.captionEn : tab.dataset.captionAr) || '';
-      }
-    }
-
-    tabs.forEach((tab, idx) => {
-      tab.addEventListener('click', () => activateTab(tab));
-      tab.addEventListener('keydown', (e) => {
-        const isRtl = htmlEl.dir === 'rtl';
-        let next = null;
-        if (e.key === 'ArrowRight') next = isRtl ? idx - 1 : idx + 1;
-        else if (e.key === 'ArrowLeft') next = isRtl ? idx + 1 : idx - 1;
-        else if (e.key === 'Home') next = 0;
-        else if (e.key === 'End') next = tabs.length - 1;
-        if (next !== null) {
-          e.preventDefault();
-          const wrapped = (next + tabs.length) % tabs.length;
-          tabs[wrapped].focus();
-          activateTab(tabs[wrapped]);
-        }
-      });
-    });
-
-    window.__refreshPhoneStageCaption = function () {
-      const active = tabs.find((t) => t.getAttribute('aria-selected') === 'true') || tabs[0];
-      if (active) activateTab(active);
-    };
+  /* ==================== LIVE PHONE SYNC HOOK ==================== */
+  function refreshLivePhone() {
+    if (window.__refreshLivePhoneApp) window.__refreshLivePhoneApp();
   }
 
   /* ==================== NATIVE <dialog> MODAL + MWG closedby FALLBACK ==================== */
@@ -391,7 +346,7 @@
       const label = document.getElementById('lang-toggle-label');
       if (label) label.textContent = lang === 'ar' ? 'English' : 'العربية';
       try { localStorage.setItem('mo_alarm_landing_lang', lang); } catch (_) {}
-      if (window.__refreshPhoneStageCaption) window.__refreshPhoneStageCaption();
+      refreshLivePhone();
       applyReleaseData(releaseState);
     }
 
@@ -419,7 +374,6 @@
     onScroll();
   }
 
-  initPhoneStage();
   initDownloadDialog();
   initQrSwitcher();
   initShare();

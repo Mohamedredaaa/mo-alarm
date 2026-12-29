@@ -180,21 +180,96 @@
         </div>
       </div>
 
-      <div class="hero-stage" aria-label="Live v1.4.9 app preview">
-        <div class="phone-bezel">
-          <div class="phone-viewport">
-            <img class="phone-active-img" id="hero-phone-img" src="../screenshots/09-english-dashboard-ltr.png" alt="Mo Alarm v1.4.9 English Prayer Times Dashboard" width="464" height="981" fetchpriority="high" />
+      <!-- LIVE INTERACTIVE MO ALARM PHONE (REAL LOCAL TIME & LOCATION) -->
+      <div class="hero-stage" id="live-phone-app" aria-label="Mo Alarm interactive app">
+        <div class="phone-device">
+          <div class="phone-screen">
+            <div class="phone-statusbar">
+              <span class="tnum" data-app-clock>--:--</span>
+              <span class="phone-status-icons" aria-hidden="true">
+                <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12.55a11 11 0 0 1 14.08 0"/><path d="M8.53 16.11a6 6 0 0 1 6.95 0"/><line x1="12" y1="20" x2="12.01" y2="20"/></svg>
+                <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="7" width="16" height="10" rx="2"/><line x1="22" y1="11" x2="22" y2="13"/></svg>
+              </span>
+            </div>
+
+            <div class="phone-topbar">
+              <button class="phone-city-btn" type="button" data-open-city-picker>
+                <span class="phone-city-row">
+                  <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                  <span data-app-city-label>Cairo</span>
+                  <svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                </span>
+                <span class="phone-hijri" data-app-hijri>...</span>
+              </button>
+
+              <button class="phone-gps-btn" type="button" data-app-gps-btn aria-label="Detect my location">
+                <svg class="ico" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="12" cy="12" r="3"/>
+                  <path d="M12 2v3m0 14v3M2 12h3m14 0h3"/>
+                  <circle cx="12" cy="12" r="7"/>
+                </svg>
+              </button>
+            </div>
+
+            <div class="phone-body">
+              <div role="tabpanel" id="panel-prayers" aria-labelledby="tab-prayers" data-app-panel="prayers">
+                <div class="phone-panel-inner">
+                  <div class="app-hero-card">
+                    <span class="app-next-label" data-app-next-label>NEXT PRAYER</span>
+                    <div class="app-next-name" data-app-next-name>...</div>
+                    <div class="app-next-time tnum" dir="ltr" data-app-next-time>--:--</div>
+                    <div class="app-countdown tnum" dir="ltr" data-app-countdown>--:--:--</div>
+                    <span class="app-until" data-app-until>until Adhan</span>
+                  </div>
+                  <div class="app-list-hint" data-app-list-hint>Today's schedule</div>
+                  <div class="app-prayer-list" data-app-prayer-list></div>
+                </div>
+              </div>
+
+              <div role="tabpanel" id="panel-alarms" aria-labelledby="tab-alarms" data-app-panel="alarms" hidden>
+                <div class="phone-panel-inner" data-app-alarms-body></div>
+              </div>
+
+              <div role="tabpanel" id="panel-adhkar" aria-labelledby="tab-adhkar" data-app-panel="adhkar" hidden>
+                <div class="phone-panel-inner" data-app-adhkar-body></div>
+              </div>
+
+              <div role="tabpanel" id="panel-qibla" aria-labelledby="tab-qibla" data-app-panel="qibla" hidden>
+                <div class="phone-panel-inner" data-app-qibla-body></div>
+              </div>
+
+              <div role="tabpanel" id="panel-settings" aria-labelledby="tab-settings" data-app-panel="settings" hidden>
+                <div class="phone-panel-inner" data-app-settings-body></div>
+              </div>
+            </div>
+
+            <div class="phone-overlay" data-app-city-overlay hidden></div>
+            <div class="phone-overlay is-wakeup" data-app-wakeup-overlay hidden></div>
+
+            <div class="phone-bottom-nav" role="tablist" aria-label="Mo Alarm tabs">
+              <button class="phone-nav-tab" id="tab-prayers" type="button" role="tab" aria-selected="true" data-app-tab="prayers">
+                <span class="phone-nav-pill"><svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polyline points="12 7 12 12 15 14"/></svg></span>
+                <span class="phone-nav-label" data-app-tab-label>Prayers</span>
+              </button>
+              <button class="phone-nav-tab" id="tab-alarms" type="button" role="tab" aria-selected="false" tabindex="-1" data-app-tab="alarms">
+                <span class="phone-nav-pill"><svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2 2"/><path d="M5 3 2 6"/><path d="m22 6-3-3"/></svg></span>
+                <span class="phone-nav-label" data-app-tab-label>Alarms</span>
+              </button>
+              <button class="phone-nav-tab" id="tab-adhkar" type="button" role="tab" aria-selected="false" tabindex="-1" data-app-tab="adhkar">
+                <span class="phone-nav-pill"><svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3L12 3z"/></svg></span>
+                <span class="phone-nav-label" data-app-tab-label>Adhkar</span>
+              </button>
+              <button class="phone-nav-tab" id="tab-qibla" type="button" role="tab" aria-selected="false" tabindex="-1" data-app-tab="qibla">
+                <span class="phone-nav-pill"><svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg></span>
+                <span class="phone-nav-label" data-app-tab-label>Qibla</span>
+              </button>
+              <button class="phone-nav-tab" id="tab-settings" type="button" role="tab" aria-selected="false" tabindex="-1" data-app-tab="settings">
+                <span class="phone-nav-pill"><svg class="ico-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.6.85 1 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg></span>
+                <span class="phone-nav-label" data-app-tab-label>Settings</span>
+              </button>
+            </div>
           </div>
         </div>
-
-        <div class="screen-tabs" role="tablist" data-phone-tablist aria-label="Preview screens">
-          <button class="screen-tab" type="button" role="tab" aria-selected="true" data-src-en="../screenshots/09-english-dashboard-ltr.png" data-alt-en="Mo Alarm v1.4.9 English Prayer Times Dashboard" data-caption-en="Live v1.4.9 capture • Prayer schedule &amp; live countdown">Prayers</button>
-          <button class="screen-tab" type="button" role="tab" aria-selected="false" tabindex="-1" data-src-en="../screenshots/03-fajr-wakeup-challenge.png" data-alt-en="Mo Alarm v1.4.9 Fajr Wake-Up Lock Screen" data-caption-en="Full-screen Fajr lock screen with Sunrise Guard &amp; Smart Snooze">Fajr</button>
-          <button class="screen-tab" type="button" role="tab" aria-selected="false" tabindex="-1" data-src-en="../screenshots/06-adhkar-and-tasbih.png" data-alt-en="Mo Alarm v1.4.9 121 Adhkar &amp; Hisn Al-Muslim" data-caption-en="121 authentic Hisn Al-Muslim Adhkar, search &amp; haptic Tasbih">Adhkar</button>
-          <button class="screen-tab" type="button" role="tab" aria-selected="false" tabindex="-1" data-src-en="../screenshots/04-qibla-and-streak.png" data-alt-en="Mo Alarm v1.4.9 Offline Qibla Compass" data-caption-en="Offline Qibla compass with live turn guide &amp; distance to Makkah">Qibla</button>
-        </div>
-
-        <p class="stage-caption" id="stage-caption">Live v1.4.9 capture • Prayer schedule &amp; live countdown</p>
       </div>
     </section>
 
@@ -537,6 +612,8 @@
     </div>
   </dialog>
 
+  <script src="../assets/prayer-engine.js"></script>
+  <script src="../assets/phone-app.js"></script>
   <script src="../assets/site.js"></script>
 </body>
 </html>
