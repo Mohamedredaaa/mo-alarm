@@ -12,9 +12,12 @@
   <link rel="alternate" hreflang="ar" href="https://mohamedredaaa.github.io/mo-alarm/" />
   <link rel="alternate" hreflang="en" href="https://mohamedredaaa.github.io/mo-alarm/en/" />
   <link rel="alternate" hreflang="x-default" href="https://mohamedredaaa.github.io/mo-alarm/" />
-  <link rel="icon" type="image/png" href="../screenshots/app-icon.png" />
-  <link rel="apple-touch-icon" href="../screenshots/app-icon.png" />
-  <link rel="manifest" href="../manifest.webmanifest" />
+  <link rel="icon" href="https://mohamedredaaa.github.io/mo-alarm/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="48x48" href="https://mohamedredaaa.github.io/mo-alarm/favicon-48x48.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="https://mohamedredaaa.github.io/mo-alarm/favicon-96x96.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="https://mohamedredaaa.github.io/mo-alarm/favicon-192x192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="https://mohamedredaaa.github.io/mo-alarm/apple-touch-icon.png" />
+  <link rel="manifest" href="https://mohamedredaaa.github.io/mo-alarm/manifest.webmanifest" />
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Mo Alarm" />
@@ -45,6 +48,7 @@
         "@id": "https://mohamedredaaa.github.io/mo-alarm/#website",
         "url": "https://mohamedredaaa.github.io/mo-alarm/en/",
         "name": "Mo Alarm",
+        "alternateName": ["Mo Alarm Prayer & Fajr", "مو الارم"],
         "inLanguage": "en",
         "publisher": { "@id": "https://mohamedredaaa.github.io/mo-alarm/#developer" }
       },
@@ -62,6 +66,7 @@
         "@type": "MobileApplication",
         "@id": "https://mohamedredaaa.github.io/mo-alarm/#app",
         "name": "Mo Alarm",
+        "alternateName": ["Mo Alarm Prayer & Fajr", "مو الارم"],
         "description": "Dual-native Android (Kotlin Jetpack Compose) & iOS (SwiftUI) offline-first Islamic prayer times, un-bypassable Fajr wake-up engine, 292 Adhan voices, 121 Adhkar & Qibla compass.",
         "applicationCategory": "LifestyleApplication",
         "operatingSystem": "Android 8.0+, iOS 17.0+",
@@ -71,8 +76,51 @@
         "url": "https://mohamedredaaa.github.io/mo-alarm/en/",
         "downloadUrl": "https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.9/MoAlarm-v1.4.9.apk",
         "image": "https://mohamedredaaa.github.io/mo-alarm/og-preview.jpg",
+        "screenshot": [
+          "https://mohamedredaaa.github.io/mo-alarm/screenshots/hero-design-showcase.png",
+          "https://mohamedredaaa.github.io/mo-alarm/screenshots/feature-deep-dive-showcase.png"
+        ],
         "author": { "@id": "https://mohamedredaaa.github.io/mo-alarm/#developer" },
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://mohamedredaaa.github.io/mo-alarm/en/#faq",
+        "inLanguage": "en",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Does Mo Alarm work offline without draining battery?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Yes, 100%. All prayer astronomy, Qibla math, 121 Adhkar, and downloaded Adhans run strictly on-device with zero background polling or tracking."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does Play Protect show a prompt on direct GitHub APKs?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Android displays a standard notice for apps installed outside Google Play. Tap More details then Install anyway — every release is published transparently via GitHub Releases."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I guarantee zero-miss Fajr alarms on Samsung, Xiaomi, or Honor?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Mo Alarm includes a built-in 100% Alarm Health card with 3-step Exact Alarm & Unrestricted Battery onboarding, OEM-specific guidance, and a real 10-second lock-screen test."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "How do updates work without losing my settings or streaks?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Mo Alarm checks GitHub Releases inside the app, verifies the package name and SHA-256 signing certificate before installing, and preserves all preferences and prayer streaks."
+            }
+          }
+        ]
       }
     ]
   }

@@ -5,7 +5,7 @@
 - **Arabic Official Page:** https://mohamedredaaa.github.io/mo-alarm/
 - **English Official Page:** https://mohamedredaaa.github.io/mo-alarm/en/
 - **Full Technical & Feature Reference (`llms-full.txt`):** https://mohamedredaaa.github.io/mo-alarm/llms-full.txt
-- **Direct Latest Android APK Download:** https://github.com/Mohamedredaaa/mo-alarm/releases/latest/download/app-release.apk
+- **Direct Latest Android APK Download:** https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.9/MoAlarm-v1.4.9.apk
 - **Direct Latest iPhone iOS IPA Download:** https://github.com/Mohamedredaaa/mo-alarm/releases/latest/download/MoAlarm-iOS.ipa
 - **Official Releases Repository:** https://github.com/Mohamedredaaa/mo-alarm/releases
 

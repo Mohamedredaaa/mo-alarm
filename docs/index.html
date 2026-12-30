@@ -12,9 +12,12 @@
   <link rel="alternate" hreflang="ar" href="https://mohamedredaaa.github.io/mo-alarm/" />
   <link rel="alternate" hreflang="en" href="https://mohamedredaaa.github.io/mo-alarm/en/" />
   <link rel="alternate" hreflang="x-default" href="https://mohamedredaaa.github.io/mo-alarm/" />
-  <link rel="icon" type="image/png" href="screenshots/app-icon.png" />
-  <link rel="apple-touch-icon" href="screenshots/app-icon.png" />
-  <link rel="manifest" href="manifest.webmanifest" />
+  <link rel="icon" href="https://mohamedredaaa.github.io/mo-alarm/favicon.ico" sizes="any" />
+  <link rel="icon" type="image/png" sizes="48x48" href="https://mohamedredaaa.github.io/mo-alarm/favicon-48x48.png" />
+  <link rel="icon" type="image/png" sizes="96x96" href="https://mohamedredaaa.github.io/mo-alarm/favicon-96x96.png" />
+  <link rel="icon" type="image/png" sizes="192x192" href="https://mohamedredaaa.github.io/mo-alarm/favicon-192x192.png" />
+  <link rel="apple-touch-icon" sizes="180x180" href="https://mohamedredaaa.github.io/mo-alarm/apple-touch-icon.png" />
+  <link rel="manifest" href="https://mohamedredaaa.github.io/mo-alarm/manifest.webmanifest" />
 
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="Mo Alarm" />
@@ -45,6 +48,7 @@
         "@id": "https://mohamedredaaa.github.io/mo-alarm/#website",
         "url": "https://mohamedredaaa.github.io/mo-alarm/",
         "name": "Mo Alarm",
+        "alternateName": ["مو الارم", "منبّه الصلاة والفجر"],
         "inLanguage": ["ar", "en"],
         "publisher": { "@id": "https://mohamedredaaa.github.io/mo-alarm/#developer" }
       },
@@ -63,7 +67,8 @@
         "@type": "MobileApplication",
         "@id": "https://mohamedredaaa.github.io/mo-alarm/#app",
         "name": "Mo Alarm",
-        "description": "Dual-native Android (Kotlin Jetpack Compose) & iOS (SwiftUI) offline-first Islamic prayer times, un-bypassable Fajr wake-up engine, 292 Adhan voices, 121 Adhkar & Qibla compass.",
+        "alternateName": ["مو الارم", "Mo Alarm Prayer & Fajr"],
+        "description": "تطبيق أصلي للأندرويد (Kotlin Jetpack Compose) والآيفون (SwiftUI): مواقيت صلاة فلكية بدون إنترنت، منبّه فجر بـ 4 تحديات استيقاظ، 292 صوت أذان، 121 ذكراً من حصن المسلم، وبوصلة قبلة دقيقة — مجاني 100% وبدون إعلانات.",
         "applicationCategory": "LifestyleApplication",
         "operatingSystem": "Android 8.0+, iOS 17.0+",
         "softwareVersion": "1.4.9",
@@ -72,8 +77,51 @@
         "url": "https://mohamedredaaa.github.io/mo-alarm/",
         "downloadUrl": "https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.9/MoAlarm-v1.4.9.apk",
         "image": "https://mohamedredaaa.github.io/mo-alarm/og-preview.jpg",
+        "screenshot": [
+          "https://mohamedredaaa.github.io/mo-alarm/screenshots/hero-design-showcase.png",
+          "https://mohamedredaaa.github.io/mo-alarm/screenshots/feature-deep-dive-showcase.png"
+        ],
         "author": { "@id": "https://mohamedredaaa.github.io/mo-alarm/#developer" },
         "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+      },
+      {
+        "@type": "FAQPage",
+        "@id": "https://mohamedredaaa.github.io/mo-alarm/#faq",
+        "inLanguage": "ar",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "هل يعمل التطبيق بدون إنترنت وهل يستهلك البطارية؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "نعم يعمل أوفلاين 100%. جميع المواقيت الفلكية والقبلة والأذكار والأذان المحفوظ تُعالج محلياً على الجهاز بدون خدمات خلفية مستمرة، مما يحافظ على البطارية والخصوصية."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "لماذا تظهر رسالة Play Protect عند تثبيت APK من خارج المتجر؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "هو تنبيه قياسي من أندرويد لأي ملف يُحمّل مباشرة من GitHub. اضغط «مزيد من التفاصيل» ثم «التثبيت على أي حال»، ويمكنك مراجعة سجل الإصدارات المباشر في المستودع."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "كيف أضمن رنين الفجر بدقة على سامسونج وشاومي وهونر؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "يوفر التطبيق شاشة «جاهزية المنبّه 100%» بإعداد من 3 خطوات تمنح المنبّهات الدقيقة واستثناء البطارية وتعرض إرشادات مخصصة لكل شركة هاتف وتجربة حقيقية على شاشة القفل."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "كيف تصلني التحديثات القادمة بدون فقدان الإعدادات؟",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "يحتوي التطبيق على نظام تحديث داخلي يتحقق من الإصدارات الرسمية على GitHub ويفحص شهادة التوقيع SHA-256 قبل التثبيت فوق النسخة الحالية مع الحفاظ على كل بياناتك."
+            }
+          }
+        ]
       }
     ]
   }

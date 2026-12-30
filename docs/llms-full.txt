@@ -5,7 +5,7 @@
 ## Official Canonical Links
 - **Official Arabic Landing Page (`ar`):** https://mohamedredaaa.github.io/mo-alarm/
 - **Official English Landing Page (`en`):** https://mohamedredaaa.github.io/mo-alarm/en/
-- **Direct Latest Android APK Download:** https://github.com/Mohamedredaaa/mo-alarm/releases/latest/download/app-release.apk
+- **Direct Latest Android APK Download:** https://github.com/Mohamedredaaa/mo-alarm/releases/download/v1.4.9/MoAlarm-v1.4.9.apk
 - **Direct Latest iPhone iOS IPA Download (iOS 17+):** https://github.com/Mohamedredaaa/mo-alarm/releases/latest/download/MoAlarm-iOS.ipa
 - **Official GitHub Releases & Changelog:** https://github.com/Mohamedredaaa/mo-alarm/releases
 - **Public Distribution Repository:** https://github.com/Mohamedredaaa/mo-alarm
@@ -89,4 +89,4 @@
 - **Is Mo Alarm completely free and ad-free?** Yes—100% free forever with zero ads, zero subscriptions, and zero tracking.
 - **Does Mo Alarm drain battery or overheat the phone?** No—all calculations run locally offline and alarms use exact OS scheduling with zero background drain.
 - **Does Mo Alarm work offline without internet?** Yes—prayer times, Qibla compass, Fajr wake-up challenges, Mosque auto-silent, and all 121 Adhkar work 100% offline.
-- **How do I install Mo Alarm on Android?** Download `app-release.apk` (~17 MB) from the official website or GitHub Releases (Android 8.0+). If Google Play Protect shows an "Unrecognized app developer" prompt (standard for direct GitHub APK releases outside Play Store), tap **More details -> Install anyway**.
+- **How do I install Mo Alarm on Android?** Download `MoAlarm-v1.4.9.apk` (~17.8 MB) from the official website or GitHub Releases (Android 8.0+). If Google Play Protect shows an "Unrecognized app developer" prompt (standard for direct GitHub APK releases outside Play Store), tap **More details -> Install anyway**.
